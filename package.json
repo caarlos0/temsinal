@@ -6,8 +6,8 @@
     "update": "cd updater && uv run anatel.py && uv run ibge.py && uv run municipalities.py && uv run pmtiles.py"
   },
   "dependencies": {
-    "chart.js": "4.6.1",
-    "maplibre-gl": "6.16.0",
+    "chart.js": "4.6.2",
+    "maplibre-gl": "6.20.0",
     "pmtiles": "4.5.0"
   }
 }
