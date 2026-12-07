@@ -25,6 +25,7 @@ from urllib import request, parse
 from urllib.error import URLError
 
 BASE_URL = "https://sistemas.anatel.gov.br/se/public/view/b"
+USER_AGENT = "TemSinal/1.0 (+https://github.com/caarlos0/temsinal)"
 
 DATA_DIR = Path(__file__).parent.parent / "data" / "antennas"
 
@@ -151,7 +152,9 @@ def infer_tech(row: dict) -> str:
 
 
 def get_session_cookie() -> str:
-    req = request.Request(f"{BASE_URL}/licenciamento.php")
+    req = request.Request(
+        f"{BASE_URL}/licenciamento.php", headers={"User-Agent": USER_AGENT}
+    )
     with request.urlopen(req, timeout=30) as resp:
         for header, value in resp.headers.items():
             if header.lower() == "set-cookie" and "PHPSESSID" in value:
@@ -167,6 +170,7 @@ def _prime_session(cookie: str, uf: str) -> None:
         headers={
             "Cookie": cookie,
             "Referer": f"{BASE_URL}/licenciamento.php",
+            "User-Agent": USER_AGENT,
         },
     )
     with request.urlopen(req, timeout=30) as resp:
@@ -194,6 +198,7 @@ def export_state_csv(cookie: str, uf: str) -> str:
             "Cookie": cookie,
             "Referer": f"{BASE_URL}/licenciamento.php",
             "Content-Type": "application/x-www-form-urlencoded",
+            "User-Agent": USER_AGENT,
         },
     )
     with request.urlopen(req, timeout=300) as resp:
@@ -208,7 +213,7 @@ def export_state_csv(cookie: str, uf: str) -> str:
 def download_csv(cookie: str, path: str) -> list[dict]:
     req = request.Request(
         f"https://sistemas.anatel.gov.br{path}",
-        headers={"Cookie": cookie},
+        headers={"Cookie": cookie, "User-Agent": USER_AGENT},
     )
     with request.urlopen(req, timeout=300) as resp:
         raw = resp.read()

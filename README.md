@@ -33,12 +33,12 @@ npm run build
 
 ### Atualizando dados
 
-Os dados são coletados e processados por scripts Python no diretório `updater/`:
+Os dados são coletados e processados por scripts Python no diretório `updater/`.
+Instale [uv](https://docs.astral.sh/uv/) e [tippecanoe](https://github.com/felt/tippecanoe)
+antes de executar:
 
 ```bash
-uv run updater/anatel.py         # Baixa dados de torres da ANATEL
-uv run updater/municipalities.py  # Gera índice de municípios com dados do IBGE
-uv run updater/tile.py            # Gera tiles espaciais para o mapa
+npm run update
 ```
 
 Depois, abra `index.html` para ver o mapa.
