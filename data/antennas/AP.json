@@ -405,6 +405,42 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.01769,
+    "lon": -51.07594,
+    "data": "03/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.04419,
+    "lon": -51.04939,
+    "data": "03/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.01769,
+    "lon": -51.07594,
+    "data": "03/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.04419,
+    "lon": -51.04939,
+    "data": "03/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Macapá",
@@ -699,7 +735,7 @@
     "lat": 1.38273,
     "lon": -50.99155,
     "data": "04/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -708,7 +744,7 @@
     "lat": 1.38273,
     "lon": -50.99155,
     "data": "04/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -717,7 +753,7 @@
     "lat": 0.61136,
     "lon": -51.76711,
     "data": "04/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -726,7 +762,7 @@
     "lat": 0.61136,
     "lon": -51.76711,
     "data": "04/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -819,6 +855,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Calçoene",
+    "lat": 2.30978,
+    "lon": -51.63693,
+    "data": "05/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Calçoene",
+    "lat": 2.30978,
+    "lon": -51.63693,
+    "data": "05/06/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Macapá",
@@ -861,7 +915,7 @@
     "lat": 0.09447,
     "lon": -51.06217,
     "data": "05/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -870,7 +924,7 @@
     "lat": 0.09447,
     "lon": -51.06217,
     "data": "05/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -1244,6 +1298,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Ferreira Gomes",
+    "lat": 0.85194,
+    "lon": -51.17583,
+    "data": "06/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Ferreira Gomes",
     "lat": 0.85194,
     "lon": -51.17583,
@@ -1387,6 +1450,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Santana",
+    "lat": -0.04741,
+    "lon": -51.14435,
+    "data": "06/11/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Macapá",
     "lat": -0.054139,
@@ -1419,6 +1491,24 @@
     "lat": -0.903056,
     "lon": -52.383056,
     "data": "07/07/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.09627,
+    "lon": -51.08559,
+    "data": "07/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.09627,
+    "lon": -51.08559,
+    "data": "07/07/2026",
     "nova": true
   },
   {
@@ -2085,7 +2175,7 @@
     "lat": 0.02665,
     "lon": -51.07265,
     "data": "09/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -2094,7 +2184,7 @@
     "lat": 0.02665,
     "lon": -51.07265,
     "data": "09/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -2103,7 +2193,7 @@
     "lat": -0.06922,
     "lon": -51.17413,
     "data": "09/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -2112,7 +2202,7 @@
     "lat": -0.03444,
     "lon": -51.18633,
     "data": "09/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -2121,7 +2211,7 @@
     "lat": -0.06922,
     "lon": -51.17413,
     "data": "09/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -2130,286 +2220,304 @@
     "lat": -0.03444,
     "lon": -51.18633,
     "data": "09/09/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": 0.02972,
+    "lon": -51.06083,
+    "data": "09/11/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": 0.02972,
+    "lon": -51.06083,
+    "data": "09/11/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.02972,
+    "lon": -51.06083,
+    "data": "09/11/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.02972,
+    "lon": -51.06083,
+    "data": "09/11/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": -0.02474,
+    "lon": -51.07916,
+    "data": "10/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": -0.02474,
+    "lon": -51.07916,
+    "data": "10/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": -0.02474,
+    "lon": -51.07916,
+    "data": "10/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": -0.02474,
+    "lon": -51.07916,
+    "data": "10/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": -0.04417,
+    "lon": -51.130028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": 0.028333,
+    "lon": -51.117222,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": 0.083139,
+    "lon": -51.074806,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": 0.087567,
+    "lon": -51.060619,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": 0.10025,
+    "lon": -51.083028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": -0.04417,
+    "lon": -51.130028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": 0.028333,
+    "lon": -51.117222,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": 0.083139,
+    "lon": -51.074806,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": 0.087567,
+    "lon": -51.060619,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": 0.10025,
+    "lon": -51.083028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": -0.04417,
+    "lon": -51.130028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.028333,
+    "lon": -51.117222,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.083139,
+    "lon": -51.074806,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.087567,
+    "lon": -51.060619,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.10025,
+    "lon": -51.083028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": -0.04417,
+    "lon": -51.130028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.083139,
+    "lon": -51.074806,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.087567,
+    "lon": -51.060619,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.10025,
+    "lon": -51.083028,
+    "data": "10/02/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": 0.04582,
+    "lon": -51.12257,
+    "data": "10/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Macapá",
+    "lat": 0.04582,
+    "lon": -51.12257,
+    "data": "10/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.04582,
+    "lon": -51.12257,
+    "data": "10/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.04582,
+    "lon": -51.12257,
+    "data": "10/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Mazagão",
+    "lat": -0.18011,
+    "lon": -51.73721,
+    "data": "10/11/2026",
     "nova": true
   },
   {
     "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.02972,
-    "lon": -51.06083,
-    "data": "09/11/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.02972,
-    "lon": -51.06083,
-    "data": "09/11/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
     "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.02972,
-    "lon": -51.06083,
-    "data": "09/11/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.02972,
-    "lon": -51.06083,
-    "data": "09/11/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": -0.02474,
-    "lon": -51.07916,
-    "data": "10/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": -0.02474,
-    "lon": -51.07916,
-    "data": "10/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": -0.02474,
-    "lon": -51.07916,
-    "data": "10/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": -0.02474,
-    "lon": -51.07916,
-    "data": "10/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.028333,
-    "lon": -51.117222,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.083139,
-    "lon": -51.074806,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.087567,
-    "lon": -51.060619,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.10025,
-    "lon": -51.083028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.028333,
-    "lon": -51.117222,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.083139,
-    "lon": -51.074806,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.087567,
-    "lon": -51.060619,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.10025,
-    "lon": -51.083028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.028333,
-    "lon": -51.117222,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.083139,
-    "lon": -51.074806,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.087567,
-    "lon": -51.060619,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.10025,
-    "lon": -51.083028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.083139,
-    "lon": -51.074806,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.087567,
-    "lon": -51.060619,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.10025,
-    "lon": -51.083028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.04582,
-    "lon": -51.12257,
-    "data": "10/02/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.04582,
-    "lon": -51.12257,
-    "data": "10/02/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.04582,
-    "lon": -51.12257,
-    "data": "10/02/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.04582,
-    "lon": -51.12257,
-    "data": "10/02/2020",
-    "nova": false
+    "municipio": "Mazagão",
+    "lat": -0.18011,
+    "lon": -51.73721,
+    "data": "10/11/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -2432,6 +2540,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Porto Grande",
+    "lat": 0.70639,
+    "lon": -51.395,
+    "data": "11/01/2002",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Porto Grande",
     "lat": 0.70639,
     "lon": -51.395,
@@ -3291,7 +3408,7 @@
     "lat": -0.06841,
     "lon": -51.25811,
     "data": "13/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -3300,6 +3417,33 @@
     "lat": -0.06841,
     "lon": -51.25811,
     "data": "13/11/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Laranjal do Jari",
+    "lat": -0.82326,
+    "lon": -52.50244,
+    "data": "13/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Laranjal do Jari",
+    "lat": -0.82326,
+    "lon": -52.50244,
+    "data": "13/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Laranjal do Jari",
+    "lat": -0.82326,
+    "lon": -52.50244,
+    "data": "13/11/2026",
     "nova": true
   },
   {
@@ -3964,7 +4108,7 @@
     "tecnologia": "2G",
     "municipio": "Santana",
     "lat": -0.048367,
-    "lon": -51.152861,
+    "lon": -51.152858,
     "data": "14/08/2023",
     "nova": false
   },
@@ -3973,7 +4117,7 @@
     "tecnologia": "3G",
     "municipio": "Santana",
     "lat": -0.048367,
-    "lon": -51.152861,
+    "lon": -51.152858,
     "data": "14/08/2023",
     "nova": false
   },
@@ -3982,7 +4126,16 @@
     "tecnologia": "4G",
     "municipio": "Santana",
     "lat": -0.048367,
-    "lon": -51.152861,
+    "lon": -51.152858,
+    "data": "14/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Santana",
+    "lat": -0.048367,
+    "lon": -51.152858,
     "data": "14/08/2023",
     "nova": false
   },
@@ -4020,6 +4173,24 @@
     "lat": -0.92263,
     "lon": -52.40437,
     "data": "14/08/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.021056,
+    "lon": -51.057889,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.021056,
+    "lon": -51.057889,
+    "data": "14/09/2026",
     "nova": true
   },
   {
@@ -4345,6 +4516,60 @@
     "lon": -51.05744,
     "data": "16/10/2024",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Itaubal",
+    "lat": 0.58069,
+    "lon": -50.80082,
+    "data": "16/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Itaubal",
+    "lat": 0.58069,
+    "lon": -50.80082,
+    "data": "16/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Macapá",
+    "lat": 0.82796,
+    "lon": -50.63103,
+    "data": "16/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.06187,
+    "lon": -51.05427,
+    "data": "16/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.82796,
+    "lon": -50.63103,
+    "data": "16/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.06187,
+    "lon": -51.05427,
+    "data": "16/10/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -5221,6 +5446,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.08141,
+    "lon": -51.05022,
+    "data": "18/10/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Macapá",
     "lat": -0.00542,
@@ -5380,6 +5614,24 @@
     "lon": -51.28583,
     "data": "19/11/2021",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Mazagão",
+    "lat": -0.11389,
+    "lon": -51.28583,
+    "data": "19/11/2021",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Ferreira Gomes",
+    "lat": 0.897369,
+    "lon": -51.259713,
+    "data": "19/11/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -5586,7 +5838,7 @@
     "lat": 0.07197,
     "lon": -51.44047,
     "data": "21/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5595,7 +5847,7 @@
     "lat": 0.07197,
     "lon": -51.44047,
     "data": "21/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -5631,7 +5883,7 @@
     "lat": 0.03378,
     "lon": -51.09792,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5640,7 +5892,7 @@
     "lat": 0.03378,
     "lon": -51.09792,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -6459,7 +6711,7 @@
     "lat": 0.093187,
     "lon": -51.064842,
     "data": "25/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -7186,7 +7438,7 @@
     "tecnologia": "2G",
     "municipio": "Santana",
     "lat": 0.00167,
-    "lon": -51.18028,
+    "lon": -51.180472,
     "data": "27/02/2003",
     "nova": false
   },
@@ -7213,7 +7465,7 @@
     "tecnologia": "3G",
     "municipio": "Santana",
     "lat": 0.00167,
-    "lon": -51.18028,
+    "lon": -51.180472,
     "data": "27/02/2003",
     "nova": false
   },
@@ -7240,7 +7492,7 @@
     "tecnologia": "4G",
     "municipio": "Santana",
     "lat": 0.00167,
-    "lon": -51.18028,
+    "lon": -51.180472,
     "data": "27/02/2003",
     "nova": false
   },
@@ -7267,7 +7519,7 @@
     "tecnologia": "5G",
     "municipio": "Santana",
     "lat": 0.00167,
-    "lon": -51.18028,
+    "lon": -51.180472,
     "data": "27/02/2003",
     "nova": false
   },
@@ -7527,6 +7779,15 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Santana",
+    "lat": -0.05222,
+    "lon": -51.15417,
+    "data": "27/04/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Santana",
     "lat": -0.02194,
     "lon": -51.17056,
     "data": "27/04/2016",
@@ -7567,6 +7828,24 @@
     "lon": -51.05278,
     "data": "27/05/2025",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Santana",
+    "lat": -0.05696,
+    "lon": -51.16322,
+    "data": "27/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Santana",
+    "lat": -0.05696,
+    "lon": -51.16322,
+    "data": "27/07/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -7875,6 +8154,60 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Calçoene",
+    "lat": 2.69377,
+    "lon": -51.36015,
+    "data": "28/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Calçoene",
+    "lat": 2.69377,
+    "lon": -51.36015,
+    "data": "28/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Cutias",
+    "lat": 0.89866,
+    "lon": -50.78441,
+    "data": "28/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Cutias",
+    "lat": 0.89866,
+    "lon": -50.78441,
+    "data": "28/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Itaubal",
+    "lat": 0.51214,
+    "lon": -50.74638,
+    "data": "28/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Itaubal",
+    "lat": 0.51214,
+    "lon": -50.74638,
+    "data": "28/10/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Macapá",
@@ -8205,7 +8538,7 @@
     "lat": 0.8878,
     "lon": -51.25804,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8214,7 +8547,7 @@
     "lat": 0.8878,
     "lon": -51.25804,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8223,7 +8556,7 @@
     "lat": 0.27076,
     "lon": -50.91244,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8232,7 +8565,7 @@
     "lat": 0.27076,
     "lon": -50.91244,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8241,7 +8574,7 @@
     "lat": 1.66234,
     "lon": -50.91935,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8250,7 +8583,7 @@
     "lat": 1.66234,
     "lon": -50.91935,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8259,7 +8592,7 @@
     "lat": 1.58059,
     "lon": -50.90359,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8268,7 +8601,7 @@
     "lat": 1.58059,
     "lon": -50.90359,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8314,6 +8647,24 @@
     "lon": -51.04502,
     "data": "29/10/2024",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.00655,
+    "lon": -51.07345,
+    "data": "29/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.00655,
+    "lon": -51.07345,
+    "data": "29/10/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -8556,7 +8907,7 @@
     "lat": 0.036916,
     "lon": -51.068805,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -8565,7 +8916,7 @@
     "lat": 0.053222,
     "lon": -51.055417,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8826,6 +9177,24 @@
     "lat": 3.83961,
     "lon": -51.82164,
     "data": "30/10/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.039686,
+    "lon": -51.132562,
+    "data": "30/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
+    "lat": 0.039686,
+    "lon": -51.132562,
+    "data": "30/10/2026",
     "nova": true
   },
   {
@@ -8904,8 +9273,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Oiapoque",
-    "lat": 3.83944,
-    "lon": -51.82139,
+    "lat": 3.839611,
+    "lon": -51.821639,
     "data": "31/10/2022",
     "nova": false
   }

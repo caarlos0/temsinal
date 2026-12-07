@@ -1099,6 +1099,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.24683,
+    "lon": -41.73356,
+    "data": "02/02/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Parnaíba",
     "lat": -2.89971,
@@ -1262,6 +1271,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Buriti dos Montes",
+    "lat": -5.31194,
+    "lon": -41.09472,
+    "data": "02/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Buriti dos Montes",
     "lat": -5.31194,
     "lon": -41.09472,
@@ -2233,6 +2251,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.93282,
+    "lon": -41.7645,
+    "data": "03/05/2006",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Capitão de Campos",
     "lat": -4.4628,
@@ -2755,6 +2782,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.267306,
+    "lon": -41.776222,
+    "data": "03/09/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.24778,
+    "lon": -41.73361,
+    "data": "03/09/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Raimundo Nonato",
     "lat": -9.01556,
@@ -2953,6 +2998,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.89811,
+    "lon": -41.78637,
+    "data": "03/11/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Pedro II",
     "lat": -4.43753,
@@ -3049,6 +3103,15 @@
     "lon": -42.81741,
     "data": "03/11/2011",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.960055,
+    "lon": -41.763722,
+    "data": "03/11/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -4413,8 +4476,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.083167,
-    "lon": -42.780639,
+    "lat": -5.083744,
+    "lon": -42.780778,
     "data": "04/09/2009",
     "nova": false
   },
@@ -4422,8 +4485,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Teresina",
-    "lat": -5.083167,
-    "lon": -42.780639,
+    "lat": -5.083744,
+    "lon": -42.780778,
     "data": "04/09/2009",
     "nova": false
   },
@@ -4431,8 +4494,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Teresina",
-    "lat": -5.083167,
-    "lon": -42.780639,
+    "lat": -5.083744,
+    "lon": -42.780778,
     "data": "04/09/2009",
     "nova": false
   },
@@ -4440,8 +4503,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Teresina",
-    "lat": -5.083167,
-    "lon": -42.780639,
+    "lat": -5.083744,
+    "lon": -42.780778,
     "data": "04/09/2009",
     "nova": false
   },
@@ -4799,6 +4862,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Campo Maior",
+    "lat": -4.84229,
+    "lon": -42.17207,
+    "data": "05/05/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Campo Maior",
     "lat": -4.84229,
     "lon": -42.17207,
@@ -5538,8 +5610,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Parnaíba",
-    "lat": -2.919478,
-    "lon": -41.768093,
+    "lat": -2.919556,
+    "lon": -41.76825,
     "data": "06/03/2024",
     "nova": false
   },
@@ -5547,8 +5619,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Parnaíba",
-    "lat": -2.919478,
-    "lon": -41.768093,
+    "lat": -2.919556,
+    "lon": -41.76825,
     "data": "06/03/2024",
     "nova": false
   },
@@ -5556,8 +5628,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
-    "lat": -2.919478,
-    "lon": -41.768093,
+    "lat": -2.919556,
+    "lon": -41.76825,
+    "data": "06/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.919556,
+    "lon": -41.76825,
     "data": "06/03/2024",
     "nova": false
   },
@@ -5677,6 +5758,96 @@
     "lon": -41.799778,
     "data": "06/07/2022",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Barras",
+    "lat": -4.28975,
+    "lon": -42.377542,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Beneditinos",
+    "lat": -5.45375,
+    "lon": -42.361469,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Esperantina",
+    "lat": -3.83874,
+    "lon": -42.32223,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Floresta do Piauí",
+    "lat": -7.467669,
+    "lon": -41.799489,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Francisco Ayres",
+    "lat": -6.625111,
+    "lon": -42.694647,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Jerumenha",
+    "lat": -7.0894,
+    "lon": -43.506861,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Luzilândia",
+    "lat": -3.630469,
+    "lon": -42.394128,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.815719,
+    "lon": -41.73375,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Sigefredo Pacheco",
+    "lat": -4.990056,
+    "lon": -41.746,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.227437,
+    "lon": -42.667248,
+    "data": "06/07/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -6049,6 +6220,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Morro Cabeça no Tempo",
+    "lat": -9.786033,
+    "lon": -43.98755,
+    "data": "06/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Campo Maior",
     "lat": -4.83333,
@@ -6068,6 +6248,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Campo Maior",
+    "lat": -4.83333,
+    "lon": -42.17944,
+    "data": "06/12/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Campo Maior",
     "lat": -4.83333,
     "lon": -42.17944,
@@ -6360,7 +6549,7 @@
     "lat": -2.9051,
     "lon": -41.56635,
     "data": "07/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -6369,6 +6558,51 @@
     "lat": -2.9051,
     "lon": -41.56635,
     "data": "07/07/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Piripiri",
+    "lat": -4.27083,
+    "lon": -41.78861,
+    "data": "07/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Piripiri",
+    "lat": -4.27083,
+    "lon": -41.78861,
+    "data": "07/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Piripiri",
+    "lat": -4.25899,
+    "lon": -41.76575,
+    "data": "07/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.27083,
+    "lon": -41.78861,
+    "data": "07/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.25899,
+    "lon": -41.76575,
+    "data": "07/07/2026",
     "nova": true
   },
   {
@@ -6510,8 +6744,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Parnaíba",
-    "lat": -2.908953,
-    "lon": -41.746969,
+    "lat": -2.908917,
+    "lon": -41.746806,
     "data": "08/01/2018",
     "nova": false
   },
@@ -6519,8 +6753,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
-    "lat": -2.908953,
-    "lon": -41.746969,
+    "lat": -2.908917,
+    "lon": -41.746806,
+    "data": "08/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.908917,
+    "lon": -41.746806,
     "data": "08/01/2018",
     "nova": false
   },
@@ -6663,8 +6906,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Palmeirais",
-    "lat": -5.97269,
-    "lon": -43.05565,
+    "lat": -5.97266,
+    "lon": -43.05583,
     "data": "08/03/2022",
     "nova": false
   },
@@ -6672,8 +6915,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Palmeirais",
-    "lat": -5.97269,
-    "lon": -43.05565,
+    "lat": -5.97266,
+    "lon": -43.05583,
     "data": "08/03/2022",
     "nova": false
   },
@@ -6681,8 +6924,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Palmeirais",
-    "lat": -5.97269,
-    "lon": -43.05565,
+    "lat": -5.97266,
+    "lon": -43.05583,
     "data": "08/03/2022",
     "nova": false
   },
@@ -7452,6 +7695,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Palmeirais",
+    "lat": -5.80237,
+    "lon": -43.01691,
+    "data": "08/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Palmeirais",
+    "lat": -5.80237,
+    "lon": -43.01691,
+    "data": "08/10/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Teresina",
@@ -7948,6 +8209,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Bom Jesus",
+    "lat": -9.08306,
+    "lon": -44.32333,
+    "data": "09/05/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Raimundo Nonato",
     "lat": -9.0225,
@@ -7967,11 +8237,20 @@
   {
     "operadora": "Vivo",
     "tecnologia": "5G",
+    "municipio": "São Raimundo Nonato",
+    "lat": -9.0225,
+    "lon": -42.68694,
+    "data": "09/05/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Teresina",
     "lat": -5.091911,
     "lon": -42.818583,
     "data": "09/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -7995,8 +8274,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
-    "lat": -2.9446388,
-    "lon": -41.7756388,
+    "lat": -2.944639,
+    "lon": -41.775611,
+    "data": "09/09/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.944639,
+    "lon": -41.775611,
     "data": "09/09/2022",
     "nova": false
   },
@@ -8007,7 +8295,16 @@
     "lat": -2.9207,
     "lon": -41.71729,
     "data": "09/09/2025",
-    "nova": true
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.9207,
+    "lon": -41.71729,
+    "data": "09/09/2025",
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -8075,6 +8372,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "José de Freitas",
+    "lat": -4.758889,
+    "lon": -42.574167,
+    "data": "09/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "José de Freitas",
     "lat": -4.758889,
     "lon": -42.574167,
@@ -9615,8 +9921,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.13639,
-    "lon": -42.80611,
+    "lat": -5.136611,
+    "lon": -42.806111,
     "data": "10/07/2012",
     "nova": false
   },
@@ -9633,8 +9939,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Teresina",
-    "lat": -5.13639,
-    "lon": -42.80611,
+    "lat": -5.136611,
+    "lon": -42.806111,
     "data": "10/07/2012",
     "nova": false
   },
@@ -9651,8 +9957,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Teresina",
-    "lat": -5.13639,
-    "lon": -42.80611,
+    "lat": -5.136611,
+    "lon": -42.806111,
     "data": "10/07/2012",
     "nova": false
   },
@@ -9662,6 +9968,15 @@
     "municipio": "Teresina",
     "lat": -5.150831,
     "lon": -42.791381,
+    "data": "10/07/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.136611,
+    "lon": -42.806111,
     "data": "10/07/2012",
     "nova": false
   },
@@ -9749,6 +10064,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Altos",
+    "lat": -5.03832,
+    "lon": -42.46247,
+    "data": "10/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Altos",
     "lat": -5.03832,
     "lon": -42.46247,
@@ -10341,6 +10665,33 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Uruçuí",
+    "lat": -7.237808,
+    "lon": -44.557881,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Uruçuí",
+    "lat": -7.237808,
+    "lon": -44.557881,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Uruçuí",
+    "lat": -7.237808,
+    "lon": -44.557881,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Luís Correia",
@@ -10590,7 +10941,7 @@
     "lat": -9.74883,
     "lon": -45.30483,
     "data": "11/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -10851,7 +11202,7 @@
     "lat": -4.237574,
     "lon": -42.416613,
     "data": "11/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -11326,7 +11677,7 @@
     "tecnologia": "2G",
     "municipio": "União",
     "lat": -4.58958,
-    "lon": -42.86067,
+    "lon": -42.86068,
     "data": "12/08/2002",
     "nova": false
   },
@@ -11335,7 +11686,7 @@
     "tecnologia": "3G",
     "municipio": "União",
     "lat": -4.58958,
-    "lon": -42.86067,
+    "lon": -42.86068,
     "data": "12/08/2002",
     "nova": false
   },
@@ -11344,7 +11695,16 @@
     "tecnologia": "4G",
     "municipio": "União",
     "lat": -4.58958,
-    "lon": -42.86067,
+    "lon": -42.86068,
+    "data": "12/08/2002",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "União",
+    "lat": -4.58958,
+    "lon": -42.86068,
     "data": "12/08/2002",
     "nova": false
   },
@@ -11401,6 +11761,15 @@
     "lon": -42.23101,
     "data": "12/08/2021",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Esperantina",
+    "lat": -3.866269,
+    "lon": -42.309239,
+    "data": "12/08/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -11534,33 +11903,6 @@
     "municipio": "Miguel Alves",
     "lat": -4.170911,
     "lon": -42.89878,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Parnaíba",
-    "lat": -2.917889,
-    "lon": -41.747139,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Parnaíba",
-    "lat": -2.917889,
-    "lon": -41.747139,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Parnaíba",
-    "lat": -2.917889,
-    "lon": -41.747139,
     "data": "12/12/2024",
     "nova": false
   },
@@ -11810,6 +12152,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Currais",
+    "lat": -9.00611,
+    "lon": -44.40944,
+    "data": "13/01/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Currais",
     "lat": -9.00611,
     "lon": -44.40944,
@@ -12448,6 +12799,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Altos",
+    "lat": -5.038639,
+    "lon": -42.46075,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Floriano",
     "lat": -6.778083,
@@ -12494,6 +12854,24 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Floriano",
+    "lat": -6.77389,
+    "lon": -43.02167,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Floriano",
+    "lat": -6.778083,
+    "lon": -43.006472,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Floriano",
     "lat": -6.77389,
     "lon": -43.02167,
@@ -13439,6 +13817,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.089611,
+    "lon": -42.775278,
+    "data": "13/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Teresina",
     "lat": -5.089611,
     "lon": -42.775278,
@@ -14580,6 +14967,78 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Parnaíba",
+    "lat": -2.93316,
+    "lon": -41.74406,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.93316,
+    "lon": -41.74406,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.93316,
+    "lon": -41.74406,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Picos",
+    "lat": -7.08414,
+    "lon": -41.50203,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Picos",
+    "lat": -7.08414,
+    "lon": -41.50203,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Picos",
+    "lat": -7.08414,
+    "lon": -41.50203,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.06354,
+    "lon": -42.79663,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.06354,
+    "lon": -42.79663,
+    "data": "14/10/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Joca Marques",
@@ -15553,6 +16012,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.2932,
+    "lon": -41.7739,
+    "data": "16/01/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Teresina",
     "lat": -5.13747,
@@ -15741,6 +16209,33 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Altos",
+    "lat": -5.03487,
+    "lon": -42.44673,
+    "data": "16/09/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Corrente",
+    "lat": -10.52849,
+    "lon": -45.19615,
+    "data": "16/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Corrente",
+    "lat": -10.52849,
+    "lon": -45.19615,
+    "data": "16/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Marcolândia",
@@ -15878,6 +16373,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Bom Jesus",
+    "lat": -9.06519,
+    "lon": -44.36713,
+    "data": "16/11/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Bom Jesus",
     "lat": -9.06519,
     "lon": -44.36713,
@@ -16392,7 +16896,7 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Campo Maior",
-    "lat": -4.83333,
+    "lat": -4.83343,
     "lon": -42.17944,
     "data": "17/06/2011",
     "nova": false
@@ -16401,7 +16905,7 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Campo Maior",
-    "lat": -4.83333,
+    "lat": -4.83343,
     "lon": -42.17944,
     "data": "17/06/2011",
     "nova": false
@@ -16410,7 +16914,16 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Campo Maior",
-    "lat": -4.83333,
+    "lat": -4.83343,
+    "lon": -42.17944,
+    "data": "17/06/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Campo Maior",
+    "lat": -4.83343,
     "lon": -42.17944,
     "data": "17/06/2011",
     "nova": false
@@ -16471,6 +16984,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.25917,
+    "lon": -41.79833,
+    "data": "17/06/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Capitão Gervásio Oliveira",
     "lat": -8.49556,
@@ -16481,6 +17003,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.92125,
+    "lon": -41.730861,
+    "data": "17/07/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Parnaíba",
     "lat": -2.92125,
     "lon": -41.730861,
@@ -16638,7 +17169,7 @@
     "lat": -6.248189,
     "lon": -42.84725,
     "data": "17/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -16647,7 +17178,7 @@
     "lat": -8.074167,
     "lon": -42.048611,
     "data": "17/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -16656,7 +17187,7 @@
     "lat": -7.601658,
     "lon": -40.818719,
     "data": "17/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -16665,7 +17196,7 @@
     "lat": -7.601658,
     "lon": -40.818719,
     "data": "17/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -16769,6 +17300,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Bom Jesus",
+    "lat": -9.07889,
+    "lon": -44.36556,
+    "data": "17/12/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Bom Jesus",
     "lat": -9.07889,
     "lon": -44.36556,
@@ -17389,7 +17929,25 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Buriti dos Lopes",
+    "lat": -3.17722,
+    "lon": -41.87111,
+    "data": "18/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Buriti dos Lopes",
+    "lat": -3.17722,
+    "lon": -41.87111,
+    "data": "18/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Buriti dos Lopes",
     "lat": -3.17722,
     "lon": -41.87111,
@@ -17592,7 +18150,7 @@
     "lat": -9.238778,
     "lon": -45.484611,
     "data": "18/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -18344,6 +18902,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Floriano",
+    "lat": -6.76722,
+    "lon": -43.02417,
+    "data": "19/07/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Floriano",
     "lat": -6.76722,
     "lon": -43.02417,
@@ -19458,6 +20025,168 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Altos",
+    "lat": -5.041189,
+    "lon": -42.479467,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Altos",
+    "lat": -5.041189,
+    "lon": -42.479467,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.898114,
+    "lon": -41.786375,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.898114,
+    "lon": -41.786375,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Picos",
+    "lat": -7.0758,
+    "lon": -41.480899,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Picos",
+    "lat": -7.07224,
+    "lon": -41.4699,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Picos",
+    "lat": -7.0758,
+    "lon": -41.480899,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Picos",
+    "lat": -7.07224,
+    "lon": -41.4699,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.096377,
+    "lon": -42.736276,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.074598,
+    "lon": -42.761324,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.042222,
+    "lon": -42.805917,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.033053,
+    "lon": -42.766199,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.018869,
+    "lon": -42.77816,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.096377,
+    "lon": -42.736276,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.074598,
+    "lon": -42.761324,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.042222,
+    "lon": -42.805917,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.033053,
+    "lon": -42.766199,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.018869,
+    "lon": -42.77816,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Amarante",
@@ -19524,8 +20253,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Corrente",
-    "lat": -10.44056,
-    "lon": -45.16333,
+    "lat": -10.440583,
+    "lon": -45.163333,
     "data": "20/08/1999",
     "nova": false
   },
@@ -19533,8 +20262,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Corrente",
-    "lat": -10.44056,
-    "lon": -45.16333,
+    "lat": -10.440583,
+    "lon": -45.163333,
     "data": "20/08/1999",
     "nova": false
   },
@@ -19542,8 +20271,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Corrente",
-    "lat": -10.44056,
-    "lon": -45.16333,
+    "lat": -10.440583,
+    "lon": -45.163333,
     "data": "20/08/1999",
     "nova": false
   },
@@ -19807,6 +20536,24 @@
     "lon": -42.8325,
     "data": "20/08/2013",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Manoel Emídio",
+    "lat": -8.07804,
+    "lon": -43.81124,
+    "data": "20/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Manoel Emídio",
+    "lat": -8.07804,
+    "lon": -43.81124,
+    "data": "20/08/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -20415,6 +21162,15 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Parnaíba",
+    "lat": -2.905,
+    "lon": -41.75944,
+    "data": "20/12/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
     "lat": -2.90472,
     "lon": -41.77778,
     "data": "20/12/2011",
@@ -20739,8 +21495,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.06167,
-    "lon": -42.69306,
+    "lat": -5.06194,
+    "lon": -42.6933,
     "data": "21/02/2005",
     "nova": false
   },
@@ -20784,8 +21540,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Teresina",
-    "lat": -5.06167,
-    "lon": -42.69306,
+    "lat": -5.06194,
+    "lon": -42.6933,
     "data": "21/02/2005",
     "nova": false
   },
@@ -20829,8 +21585,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Teresina",
-    "lat": -5.06167,
-    "lon": -42.69306,
+    "lat": -5.06194,
+    "lon": -42.6933,
     "data": "21/02/2005",
     "nova": false
   },
@@ -21287,6 +22043,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Piripiri",
+    "lat": -4.2814,
+    "lon": -41.77676,
+    "data": "22/04/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Piripiri",
     "lat": -4.2814,
     "lon": -41.77676,
@@ -22105,6 +22870,33 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Teresina",
+    "lat": -5.07861,
+    "lon": -42.7949,
+    "data": "22/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.07861,
+    "lon": -42.7949,
+    "data": "22/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.07861,
+    "lon": -42.7949,
+    "data": "22/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "União",
     "lat": -4.57726,
@@ -22124,6 +22916,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "União",
+    "lat": -4.57726,
+    "lon": -42.85157,
+    "data": "22/06/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "União",
     "lat": -4.57726,
     "lon": -42.85157,
@@ -22268,6 +23069,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Bom Jesus",
+    "lat": -9.07139,
+    "lon": -44.36833,
+    "data": "22/06/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Bom Jesus",
     "lat": -9.07139,
     "lon": -44.36833,
@@ -22380,7 +23190,7 @@
     "lat": -5.067819,
     "lon": -42.723934,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -22389,7 +23199,7 @@
     "lat": -5.067819,
     "lon": -42.723934,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -22529,6 +23339,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.92121,
+    "lon": -41.76884,
+    "data": "22/09/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Parnaíba",
     "lat": -2.92121,
     "lon": -41.76884,
@@ -22664,6 +23483,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Miguel Alves",
+    "lat": -4.1717,
+    "lon": -42.89796,
+    "data": "22/12/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Miguel Alves",
     "lat": -4.1717,
     "lon": -42.89796,
@@ -23313,8 +24141,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Parnaíba",
-    "lat": -2.91789,
-    "lon": -41.74714,
+    "lat": -2.917889,
+    "lon": -41.747139,
     "data": "23/07/2013",
     "nova": false
   },
@@ -23331,8 +24159,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Parnaíba",
-    "lat": -2.91789,
-    "lon": -41.74714,
+    "lat": -2.917889,
+    "lon": -41.747139,
     "data": "23/07/2013",
     "nova": false
   },
@@ -23349,8 +24177,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
-    "lat": -2.91789,
-    "lon": -41.74714,
+    "lat": -2.917889,
+    "lon": -41.747139,
     "data": "23/07/2013",
     "nova": false
   },
@@ -23360,6 +24188,15 @@
     "municipio": "Parnaíba",
     "lat": -2.91611,
     "lon": -41.77028,
+    "data": "23/07/2013",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.917889,
+    "lon": -41.747139,
     "data": "23/07/2013",
     "nova": false
   },
@@ -23761,6 +24598,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Campo Maior",
+    "lat": -4.82861,
+    "lon": -42.17389,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Floriano",
     "lat": -6.78389,
@@ -23932,6 +24778,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.29306,
+    "lon": -41.77389,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.27417,
+    "lon": -41.7875,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Raimundo Nonato",
     "lat": -9.01333,
@@ -23942,6 +24806,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "São Raimundo Nonato",
+    "lat": -9.01333,
+    "lon": -42.68806,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "São Raimundo Nonato",
     "lat": -9.01333,
     "lon": -42.68806,
@@ -24499,6 +25372,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.281331,
+    "lon": -41.776822,
+    "data": "24/04/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Teresina",
     "lat": -5.031666,
@@ -24733,6 +25615,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Bom Jesus",
+    "lat": -9.07,
+    "lon": -44.36028,
+    "data": "24/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Campinas do Piauí",
     "lat": -7.660472,
@@ -24805,6 +25696,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Barras",
+    "lat": -4.25694,
+    "lon": -42.28722,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Barras",
+    "lat": -4.22361,
+    "lon": -42.2975,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Bom Jesus",
     "lat": -9.07389,
@@ -24815,6 +25724,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Bom Jesus",
+    "lat": -9.07389,
+    "lon": -44.35472,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Bom Jesus",
     "lat": -9.07389,
     "lon": -44.35472,
@@ -24872,6 +25790,24 @@
     "municipio": "Floriano",
     "lat": -6.764555,
     "lon": -43.008111,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Floriano",
+    "lat": -6.78667,
+    "lon": -43.01528,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Floriano",
+    "lat": -6.76639,
+    "lon": -43.03083,
     "data": "24/11/2014",
     "nova": false
   },
@@ -25124,6 +26060,15 @@
     "municipio": "Picos",
     "lat": -7.08889,
     "lon": -41.47444,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Picos",
+    "lat": -7.08167,
+    "lon": -41.43222,
     "data": "24/11/2014",
     "nova": false
   },
@@ -25157,6 +26102,24 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "São Raimundo Nonato",
+    "lat": -8.997167,
+    "lon": -42.693333,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Raimundo Nonato",
+    "lat": -9.01139,
+    "lon": -42.71306,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "São Raimundo Nonato",
     "lat": -8.997167,
     "lon": -42.693333,
@@ -25389,6 +26352,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Picos",
+    "lat": -7.08219,
+    "lon": -41.49619,
+    "data": "25/05/2023",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Teresina",
@@ -25416,6 +26388,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Ribeiro Gonçalves",
+    "lat": -8.029164,
+    "lon": -45.299519,
+    "data": "25/06/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Monte Alegre do Piauí",
@@ -25423,6 +26404,24 @@
     "lon": -44.80486,
     "data": "25/07/2024",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Piripiri",
+    "lat": -4.27931,
+    "lon": -41.792,
+    "data": "25/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.27931,
+    "lon": -41.792,
+    "data": "25/08/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -25527,8 +26526,17 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Itaueira",
-    "lat": -7.38889,
-    "lon": -43.12528,
+    "lat": -7.38911,
+    "lon": -43.12533,
+    "data": "25/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Itaueira",
+    "lat": -7.38911,
+    "lon": -43.12533,
     "data": "25/10/2011",
     "nova": false
   },
@@ -26262,6 +27270,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Oeiras",
+    "lat": -7.02305,
+    "lon": -42.12943,
+    "data": "26/11/2011",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Santo Antônio dos Milagres",
@@ -26471,6 +27488,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "José de Freitas",
+    "lat": -4.75908,
+    "lon": -42.5748,
+    "data": "27/04/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "José de Freitas",
     "lat": -4.75908,
     "lon": -42.5748,
@@ -27315,6 +28341,42 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.9,
+    "lon": -41.718425,
+    "data": "27/04/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.9,
+    "lon": -41.718425,
+    "data": "27/04/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.1872,
+    "lon": -42.735742,
+    "data": "27/04/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.1872,
+    "lon": -42.735742,
+    "data": "27/04/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Beneditinos",
@@ -27430,6 +28492,33 @@
     "lon": -45.23584,
     "data": "27/06/2024",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Teresina",
+    "lat": -5.08036,
+    "lon": -42.77808,
+    "data": "27/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.08036,
+    "lon": -42.77808,
+    "data": "27/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.08036,
+    "lon": -42.77808,
+    "data": "27/07/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -28108,6 +29197,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Oeiras",
+    "lat": -7.00234,
+    "lon": -42.11513,
+    "data": "28/05/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Teresina",
     "lat": -5.06948,
@@ -28360,6 +29458,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.91128,
+    "lon": -41.73592,
+    "data": "28/12/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Picos",
     "lat": -7.07826,
@@ -28695,8 +29802,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Parnaíba",
-    "lat": -2.93556,
-    "lon": -41.75472,
+    "lat": -2.935667,
+    "lon": -41.755056,
     "data": "28/12/2010",
     "nova": false
   },
@@ -28704,8 +29811,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Parnaíba",
-    "lat": -2.93556,
-    "lon": -41.75472,
+    "lat": -2.935667,
+    "lon": -41.755056,
     "data": "28/12/2010",
     "nova": false
   },
@@ -28713,8 +29820,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
-    "lat": -2.93556,
-    "lon": -41.75472,
+    "lat": -2.935667,
+    "lon": -41.755056,
+    "data": "28/12/2010",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.935667,
+    "lon": -41.755056,
     "data": "28/12/2010",
     "nova": false
   },
@@ -28722,8 +29838,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Piripiri",
-    "lat": -4.26722,
-    "lon": -41.77556,
+    "lat": -4.267222,
+    "lon": -41.775583,
     "data": "28/12/2010",
     "nova": false
   },
@@ -28731,8 +29847,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Piripiri",
-    "lat": -4.26722,
-    "lon": -41.77556,
+    "lat": -4.267222,
+    "lon": -41.775583,
     "data": "28/12/2010",
     "nova": false
   },
@@ -28740,8 +29856,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Piripiri",
-    "lat": -4.26722,
-    "lon": -41.77556,
+    "lat": -4.267222,
+    "lon": -41.775583,
+    "data": "28/12/2010",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.267222,
+    "lon": -41.775583,
     "data": "28/12/2010",
     "nova": false
   },
@@ -29080,6 +30205,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.100556,
+    "lon": -42.815,
+    "data": "29/03/2006",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Uruçuí",
     "lat": -7.288336,
@@ -29224,6 +30358,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.158447,
+    "lon": -42.78945,
+    "data": "29/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.158447,
+    "lon": -42.78945,
+    "data": "29/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Teresina",
     "lat": -4.99194,
@@ -30043,6 +31195,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.90555,
+    "lon": -41.75098,
+    "data": "30/05/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Teresina",
     "lat": -5.11379,
@@ -30156,7 +31317,7 @@
     "lat": -2.9446,
     "lon": -41.7756,
     "data": "30/05/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -30165,7 +31326,7 @@
     "lat": -2.9446,
     "lon": -41.7756,
     "data": "30/05/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -30412,6 +31573,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Piripiri",
+    "lat": -4.26719,
+    "lon": -41.7757,
+    "data": "30/11/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Teresina",
     "lat": -5.10001,
@@ -30539,6 +31709,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Floriano",
+    "lat": -6.76551,
+    "lon": -43.03385,
+    "data": "31/03/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Floriano",
     "lat": -6.76551,
     "lon": -43.03385,

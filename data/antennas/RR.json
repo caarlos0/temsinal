@@ -515,6 +515,33 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
+    "municipio": "S?o Luiz do Anau?",
+    "lat": 1.0161,
+    "lon": -60.0402,
+    "data": "03/03/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "S?o Luiz do Anau?",
+    "lat": 1.0161,
+    "lon": -60.0402,
+    "data": "03/03/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "S?o Luiz do Anau?",
+    "lat": 1.0161,
+    "lon": -60.0402,
+    "data": "03/03/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
     "municipio": "São João da Baliza",
     "lat": 0.94632,
     "lon": -59.91385,
@@ -545,33 +572,6 @@
     "municipio": "São João da Baliza",
     "lat": 0.94632,
     "lon": -59.91385,
-    "data": "03/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "São Luiz",
-    "lat": 1.0161,
-    "lon": -60.0402,
-    "data": "03/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "São Luiz",
-    "lat": 1.0161,
-    "lon": -60.0402,
-    "data": "03/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "São Luiz",
-    "lat": 1.0161,
-    "lon": -60.0402,
     "data": "03/03/2015",
     "nova": false
   },
@@ -1063,6 +1063,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Caracaraí",
+    "lat": 1.82528,
+    "lon": -61.125,
+    "data": "07/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Boa Vista",
     "lat": 2.75762,
@@ -1081,15 +1090,6 @@
   },
   {
     "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Boa Vista",
-    "lat": 2.80587,
-    "lon": -60.75886,
-    "data": "07/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Boa Vista",
     "lat": 2.75762,
@@ -1103,15 +1103,6 @@
     "municipio": "Boa Vista",
     "lat": 2.79023,
     "lon": -60.74684,
-    "data": "07/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "Boa Vista",
-    "lat": 2.80587,
-    "lon": -60.75886,
     "data": "07/10/2024",
     "nova": false
   },
@@ -1139,15 +1130,6 @@
     "municipio": "Boa Vista",
     "lat": 2.79023,
     "lon": -60.74684,
-    "data": "07/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "5G",
-    "municipio": "Boa Vista",
-    "lat": 2.80587,
-    "lon": -60.75886,
     "data": "07/10/2024",
     "nova": false
   },
@@ -1698,7 +1680,7 @@
     "lat": 2.808039,
     "lon": -60.698939,
     "data": "11/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -1707,7 +1689,7 @@
     "lat": 2.808039,
     "lon": -60.698939,
     "data": "11/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -1996,6 +1978,24 @@
     "lon": -60.725053,
     "data": "11/11/2010",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Cantá",
+    "lat": 2.79974,
+    "lon": -60.62517,
+    "data": "11/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Cantá",
+    "lat": 2.79974,
+    "lon": -60.62517,
+    "data": "11/11/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -2820,6 +2820,33 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Boa Vista",
+    "lat": 2.82125,
+    "lon": -60.76339,
+    "data": "15/01/1901",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Boa Vista",
+    "lat": 2.82125,
+    "lon": -60.76339,
+    "data": "15/01/1901",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Boa Vista",
+    "lat": 2.82125,
+    "lon": -60.76339,
+    "data": "15/01/1901",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Boa Vista",
     "lat": 2.81284,
     "lon": -60.70818,
     "data": "15/05/2024",
@@ -2985,6 +3012,33 @@
     "lat": 2.845611,
     "lon": -60.672056,
     "data": "15/10/2019",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Boa Vista",
+    "lat": 2.80587,
+    "lon": -60.75886,
+    "data": "16/01/1901",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Boa Vista",
+    "lat": 2.80587,
+    "lon": -60.75886,
+    "data": "16/01/1901",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Boa Vista",
+    "lat": 2.80587,
+    "lon": -60.75886,
+    "data": "16/01/1901",
     "nova": false
   },
   {
@@ -3157,6 +3211,33 @@
     "lon": -60.64472,
     "data": "16/09/2015",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Boa Vista",
+    "lat": 2.849528,
+    "lon": -60.706722,
+    "data": "16/09/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Amajari",
+    "lat": 3.77611,
+    "lon": -61.73522,
+    "data": "16/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Amajari",
+    "lat": 3.77611,
+    "lon": -61.73522,
+    "data": "16/09/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -3405,15 +3486,6 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Boa Vista",
-    "lat": 2.8163,
-    "lon": -60.76273,
-    "data": "17/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Boa Vista",
     "lat": 2.81669,
     "lon": -60.66842,
     "data": "17/10/2024",
@@ -3486,15 +3558,6 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Boa Vista",
-    "lat": 2.8163,
-    "lon": -60.76273,
-    "data": "17/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "Boa Vista",
     "lat": 2.81669,
     "lon": -60.66842,
     "data": "17/10/2024",
@@ -3560,15 +3623,6 @@
     "municipio": "Boa Vista",
     "lat": 2.80898,
     "lon": -60.72259,
-    "data": "17/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "5G",
-    "municipio": "Boa Vista",
-    "lat": 2.8163,
-    "lon": -60.76273,
     "data": "17/10/2024",
     "nova": false
   },
@@ -4086,6 +4140,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Alto Alegre",
+    "lat": 3.28653,
+    "lon": -61.08892,
+    "data": "20/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Alto Alegre",
+    "lat": 3.28653,
+    "lon": -61.08892,
+    "data": "20/08/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Rorainópolis",
@@ -4200,7 +4272,7 @@
     "lat": 2.77621,
     "lon": -60.7448,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -4209,7 +4281,7 @@
     "lat": 2.7977,
     "lon": -60.75017,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -4218,7 +4290,7 @@
     "lat": 2.85439,
     "lon": -60.66151,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -4227,7 +4299,7 @@
     "lat": 2.77621,
     "lon": -60.7448,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -4236,7 +4308,7 @@
     "lat": 2.7977,
     "lon": -60.75017,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -4245,7 +4317,7 @@
     "lat": 2.85439,
     "lon": -60.66151,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -4497,7 +4569,7 @@
     "lat": 2.79608,
     "lon": -60.624,
     "data": "23/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -5331,19 +5403,19 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Caracaraí",
-    "lat": 1.56362,
-    "lon": -60.98658,
+    "lat": 1.56428,
+    "lon": -60.9873,
     "data": "28/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Caracaraí",
-    "lat": 1.56362,
-    "lon": -60.98658,
+    "lat": 1.56428,
+    "lon": -60.9873,
     "data": "28/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -5604,7 +5676,7 @@
     "lat": 2.23346,
     "lon": -60.67882,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5613,7 +5685,7 @@
     "lat": 2.23346,
     "lon": -60.67882,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5622,7 +5694,7 @@
     "lat": 1.73504,
     "lon": -61.14016,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5631,7 +5703,7 @@
     "lat": 1.73504,
     "lon": -61.14016,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5640,7 +5712,7 @@
     "lat": 2.55211,
     "lon": -61.30663,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5649,7 +5721,7 @@
     "lat": 2.55211,
     "lon": -61.30663,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5658,7 +5730,7 @@
     "lat": -0.20838,
     "lon": -60.69512,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5667,7 +5739,7 @@
     "lat": 0.13302,
     "lon": -60.56943,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5676,7 +5748,7 @@
     "lat": 1.05377,
     "lon": -60.38616,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5685,7 +5757,7 @@
     "lat": -0.20838,
     "lon": -60.69512,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5694,7 +5766,7 @@
     "lat": 0.13302,
     "lon": -60.56943,
     "data": "29/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -5703,6 +5775,24 @@
     "lat": 1.05377,
     "lon": -60.38616,
     "data": "29/07/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Boa Vista",
+    "lat": 2.84121,
+    "lon": -60.71318,
+    "data": "29/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Boa Vista",
+    "lat": 2.84121,
+    "lon": -60.71318,
+    "data": "29/10/2026",
     "nova": true
   },
   {
@@ -5887,26 +5977,8 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "São João da Baliza",
-    "lat": 0.94788056,
-    "lon": -59.91246944,
-    "data": "30/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "São João da Baliza",
-    "lat": 0.94788056,
-    "lon": -59.91246944,
-    "data": "30/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "São Luiz",
+    "municipio": "S?o Luiz do Anau?",
     "lat": 1.015077,
     "lon": -60.041371,
     "data": "30/04/2022",
@@ -5915,7 +5987,7 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "São Luiz",
+    "municipio": "S?o Luiz do Anau?",
     "lat": 1.015077,
     "lon": -60.041371,
     "data": "30/04/2022",
@@ -5924,9 +5996,27 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "São Luiz",
+    "municipio": "S?o Luiz do Anau?",
     "lat": 1.015077,
     "lon": -60.041371,
+    "data": "30/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "São João da Baliza",
+    "lat": 0.94788056,
+    "lon": -59.91246944,
+    "data": "30/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São João da Baliza",
+    "lat": 0.94788056,
+    "lon": -59.91246944,
     "data": "30/04/2022",
     "nova": false
   },
@@ -5937,7 +6027,7 @@
     "lat": 2.7802,
     "lon": -60.72297,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -5946,16 +6036,16 @@
     "lat": 2.786944,
     "lon": -60.732778,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Boa Vista",
-    "lat": 2.803,
-    "lon": -60.68155,
+    "lat": 2.803094,
+    "lon": -60.681536,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -5964,7 +6054,7 @@
     "lat": 2.821111,
     "lon": -60.668611,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -5973,7 +6063,7 @@
     "lat": 2.823544,
     "lon": -60.673113,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -5982,7 +6072,7 @@
     "lat": 2.7802,
     "lon": -60.72297,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -5991,16 +6081,16 @@
     "lat": 2.786944,
     "lon": -60.732778,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Boa Vista",
-    "lat": 2.803,
-    "lon": -60.68155,
+    "lat": 2.803094,
+    "lon": -60.681536,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -6378,7 +6468,7 @@
     "lat": 0.58539,
     "lon": -60.45919,
     "data": "30/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -6387,7 +6477,7 @@
     "lat": 0.58539,
     "lon": -60.45919,
     "data": "30/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",

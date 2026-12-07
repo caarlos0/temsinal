@@ -64,6 +64,42 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Paraíso",
+    "lat": -9.672328,
+    "lon": -63.099842,
+    "data": "01/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Paraíso",
+    "lat": -9.647389,
+    "lon": -63.075217,
+    "data": "01/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.76516,
+    "lon": -63.81365,
+    "data": "01/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.76516,
+    "lon": -63.81365,
+    "data": "01/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Porto Velho",
     "lat": -8.80556,
@@ -105,7 +141,7 @@
     "lat": -12.60372,
     "lon": -62.17539,
     "data": "01/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -114,7 +150,7 @@
     "lat": -12.60372,
     "lon": -62.17539,
     "data": "01/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -294,7 +330,7 @@
     "lat": -11.80011,
     "lon": -61.47615,
     "data": "01/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -303,7 +339,7 @@
     "lat": -11.80011,
     "lon": -61.47615,
     "data": "01/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -378,13 +414,130 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Paraíso",
+    "lat": -9.472361,
+    "lon": -63.1021,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -10.245586,
+    "lon": -62.741308,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Cacaulândia",
+    "lat": -10.204767,
+    "lon": -62.785175,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Castanheiras",
+    "lat": -11.49979,
+    "lon": -61.88895,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Castanheiras",
+    "lat": -11.49979,
+    "lon": -61.88895,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.847629,
+    "lon": -61.968589,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.847629,
+    "lon": -61.968589,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.620883,
+    "lon": -62.328775,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Presidente Médici",
+    "lat": -11.12916,
+    "lon": -61.97405,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Presidente Médici",
+    "lat": -11.07822,
+    "lon": -61.91914,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -11.12916,
+    "lon": -61.97405,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -11.07822,
+    "lon": -61.91914,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -11.336297,
+    "lon": -61.869047,
+    "data": "02/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Ariquemes",
     "lat": -9.80796,
     "lon": -63.53246,
     "data": "02/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -393,7 +546,7 @@
     "lat": -9.80796,
     "lon": -63.53246,
     "data": "02/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -402,7 +555,7 @@
     "lat": -9.27968,
     "lon": -63.46635,
     "data": "02/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -411,7 +564,7 @@
     "lat": -9.27968,
     "lon": -63.46635,
     "data": "02/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -420,7 +573,7 @@
     "lat": -10.36692,
     "lon": -64.80999,
     "data": "02/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -429,7 +582,7 @@
     "lat": -10.36692,
     "lon": -64.80999,
     "data": "02/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -775,10 +928,19 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ariquemes",
+    "lat": -9.91345,
+    "lon": -63.06229,
+    "data": "03/07/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Porto Velho",
-    "lat": -8.72957,
-    "lon": -63.80622,
+    "lat": -8.73305,
+    "lon": -63.80669,
     "data": "03/07/2024",
     "nova": false
   },
@@ -786,8 +948,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Porto Velho",
-    "lat": -8.72957,
-    "lon": -63.80622,
+    "lat": -8.73305,
+    "lon": -63.80669,
+    "data": "03/07/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.73305,
+    "lon": -63.80669,
     "data": "03/07/2024",
     "nova": false
   },
@@ -1144,6 +1315,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Jaru",
+    "lat": -10.44268,
+    "lon": -62.48,
+    "data": "04/08/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Porto Velho",
     "lat": -8.74858,
@@ -1185,7 +1365,7 @@
     "lat": -11.0325,
     "lon": -62.669225,
     "data": "04/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -1194,6 +1374,24 @@
     "lat": -11.0325,
     "lon": -62.669225,
     "data": "04/08/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Porto Velho",
+    "lat": -8.17147,
+    "lon": -62.77873,
+    "data": "04/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.17147,
+    "lon": -62.77873,
+    "data": "04/08/2026",
     "nova": true
   },
   {
@@ -1212,7 +1410,7 @@
     "lat": -11.50966,
     "lon": -62.45969,
     "data": "04/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -1221,7 +1419,7 @@
     "lat": -11.50966,
     "lon": -62.45969,
     "data": "04/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -1315,6 +1513,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Guajará-Mirim",
+    "lat": -10.77889,
+    "lon": -65.33222,
+    "data": "04/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaru",
     "lat": -10.43459,
@@ -2408,6 +2615,15 @@
     "municipio": "Porto Velho",
     "lat": -8.7529,
     "lon": -63.8247,
+    "data": "05/01/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.73186,
+    "lon": -63.913,
     "data": "05/01/2005",
     "nova": false
   },
@@ -2562,7 +2778,7 @@
     "lat": -10.78602,
     "lon": -65.34212,
     "data": "05/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -2571,7 +2787,7 @@
     "lat": -10.78602,
     "lon": -65.34212,
     "data": "05/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -2616,7 +2832,7 @@
     "lat": -9.775177,
     "lon": -66.35965,
     "data": "05/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -2966,6 +3182,15 @@
     "municipio": "Porto Velho",
     "lat": -8.74086,
     "lon": -63.89528,
+    "data": "05/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.71866,
+    "lon": -63.87942,
     "data": "05/11/2014",
     "nova": false
   },
@@ -3535,6 +3760,33 @@
     "lon": -62.71556,
     "data": "06/08/2021",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Jaru",
+    "lat": -10.535847,
+    "lon": -62.396989,
+    "data": "06/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -11.11125,
+    "lon": -61.901903,
+    "data": "06/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.434833,
+    "lon": -60.572008,
+    "data": "06/08/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -4339,6 +4591,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.89006,
+    "lon": -61.97409,
+    "data": "08/05/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Vilhena",
     "lat": -12.7567,
@@ -4538,6 +4799,24 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.71006,
+    "lon": -62.26244,
+    "data": "08/09/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.7302,
+    "lon": -62.24764,
+    "data": "08/09/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Ouro Preto do Oeste",
     "lat": -10.71006,
     "lon": -62.26244,
@@ -4726,6 +5005,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Buritis",
+    "lat": -10.21764,
+    "lon": -63.83179,
+    "data": "08/11/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Candeias do Jamari",
     "lat": -8.79185,
@@ -4799,6 +5087,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.88157,
+    "lon": -61.91884,
+    "data": "08/11/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Ji-Paraná",
     "lat": -10.88157,
     "lon": -61.91884,
@@ -5292,6 +5589,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.72052,
+    "lon": -63.86179,
+    "data": "09/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.72052,
+    "lon": -63.86179,
+    "data": "09/10/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Alvorada D'Oeste",
@@ -5391,6 +5706,42 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -10.095492,
+    "lon": -62.96345,
+    "data": "10/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Jaru",
+    "lat": -10.485178,
+    "lon": -62.439417,
+    "data": "10/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -12.113983,
+    "lon": -60.7444,
+    "data": "10/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.323106,
+    "lon": -60.634797,
+    "data": "10/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "São Francisco do Guaporé",
@@ -5454,6 +5805,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.84763,
+    "lon": -61.96859,
+    "data": "11/01/2018",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Porto Velho",
@@ -5502,7 +5862,7 @@
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Santa Luzia D'Oeste",
-    "lat": -11.90972,
+    "lat": -11.90971,
     "lon": -61.78191,
     "data": "11/04/2016",
     "nova": false
@@ -5643,6 +6003,96 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Cacoal",
+    "lat": -11.442121,
+    "lon": -61.430224,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Cacoal",
+    "lat": -11.442121,
+    "lon": -61.430224,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Corumbiara",
+    "lat": -12.892527,
+    "lon": -61.263478,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Corumbiara",
+    "lat": -12.868608,
+    "lon": -61.454772,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.761631,
+    "lon": -62.139822,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.665622,
+    "lon": -62.292039,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.781905,
+    "lon": -60.084864,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.598722,
+    "lon": -60.344889,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.504189,
+    "lon": -60.485483,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Vilhena",
+    "lat": -12.781905,
+    "lon": -60.084864,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Porto Velho",
@@ -5889,8 +6339,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ariquemes",
-    "lat": -9.8958,
-    "lon": -63.0292,
+    "lat": -9.895833,
+    "lon": -63.029167,
     "data": "11/08/2022",
     "nova": false
   },
@@ -5916,8 +6366,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Ariquemes",
-    "lat": -9.8958,
-    "lon": -63.0292,
+    "lat": -9.895833,
+    "lon": -63.029167,
     "data": "11/08/2022",
     "nova": false
   },
@@ -6369,7 +6819,7 @@
     "lat": -8.77863,
     "lon": -63.82787,
     "data": "12/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -6378,7 +6828,7 @@
     "lat": -8.77863,
     "lon": -63.82787,
     "data": "12/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -6536,6 +6986,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.8623,
+    "lon": -61.9398,
+    "data": "12/07/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Ji-Paraná",
     "lat": -10.8623,
     "lon": -61.9398,
@@ -6563,6 +7022,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.733956,
+    "lon": -62.222742,
+    "data": "12/11/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Ouro Preto do Oeste",
     "lat": -10.733956,
     "lon": -62.222742,
@@ -7317,6 +7785,141 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.713013,
+    "lon": -63.897816,
+    "data": "13/07/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Paraíso",
+    "lat": -9.556147,
+    "lon": -63.075322,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Paraíso",
+    "lat": -9.510353,
+    "lon": -63.078611,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -10.12669,
+    "lon": -62.886484,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Jaru",
+    "lat": -10.509206,
+    "lon": -62.407661,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.589728,
+    "lon": -62.355075,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.581747,
+    "lon": -61.264194,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.820861,
+    "lon": -63.924083,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.758399,
+    "lon": -63.859894,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.74369,
+    "lon": -63.9037,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.820861,
+    "lon": -63.924083,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.758399,
+    "lon": -63.859894,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.74369,
+    "lon": -63.9037,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -11.285989,
+    "lon": -61.900878,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.449011,
+    "lon": -60.515672,
+    "data": "13/07/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Ariquemes",
@@ -7599,8 +8202,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Buritis",
-    "lat": -10.19806,
-    "lon": -63.83361,
+    "lat": -10.19816,
+    "lon": -63.83371,
     "data": "14/03/2018",
     "nova": false
   },
@@ -7608,8 +8211,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Buritis",
-    "lat": -10.19806,
-    "lon": -63.83361,
+    "lat": -10.19816,
+    "lon": -63.83371,
+    "data": "14/03/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Buritis",
+    "lat": -10.19816,
+    "lon": -63.83371,
     "data": "14/03/2018",
     "nova": false
   },
@@ -7917,7 +8529,7 @@
     "lat": -11.19903,
     "lon": -61.519,
     "data": "14/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -7926,7 +8538,7 @@
     "lat": -11.19903,
     "lon": -61.519,
     "data": "14/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -7935,7 +8547,7 @@
     "lat": -11.19903,
     "lon": -61.519,
     "data": "14/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -7974,6 +8586,105 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Paraíso",
+    "lat": -9.597003,
+    "lon": -63.072733,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -10.273939,
+    "lon": -62.688282,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -10.057472,
+    "lon": -62.973106,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Candeias do Jamari",
+    "lat": -8.887761,
+    "lon": -63.439706,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Candeias do Jamari",
+    "lat": -8.786217,
+    "lon": -63.594692,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Candeias do Jamari",
+    "lat": -8.780839,
+    "lon": -63.545658,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Chupinguaia",
+    "lat": -12.17396,
+    "lon": -60.711306,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.938667,
+    "lon": -61.929883,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.542861,
+    "lon": -61.303172,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -11.054611,
+    "lon": -61.930253,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Rio Crespo",
+    "lat": -9.750202,
+    "lon": -63.112183,
+    "data": "14/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Porto Velho",
@@ -7998,7 +8709,7 @@
     "lat": -11.067167,
     "lon": -62.008917,
     "data": "14/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -8007,7 +8718,7 @@
     "lat": -11.067167,
     "lon": -62.008917,
     "data": "14/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -8016,7 +8727,7 @@
     "lat": -8.43625,
     "lon": -63.500055,
     "data": "14/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -8025,7 +8736,7 @@
     "lat": -8.43625,
     "lon": -63.500055,
     "data": "14/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -8034,7 +8745,7 @@
     "lat": -8.436235,
     "lon": -63.500062,
     "data": "14/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -8043,7 +8754,7 @@
     "lat": -8.43625,
     "lon": -63.500055,
     "data": "14/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -8542,6 +9253,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Cacoal",
+    "lat": -11.4235,
+    "lon": -61.4376,
+    "data": "15/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Ji-Paraná",
     "lat": -10.89778,
@@ -8591,6 +9311,15 @@
     "municipio": "Ji-Paraná",
     "lat": -10.87889,
     "lon": -61.96139,
+    "data": "15/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.89778,
+    "lon": -61.91639,
     "data": "15/12/2008",
     "nova": false
   },
@@ -8647,6 +9376,33 @@
     "lon": -62.2557,
     "data": "16/03/2016",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.8438,
+    "lon": -62.00047,
+    "data": "16/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.8438,
+    "lon": -62.00047,
+    "data": "16/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.8438,
+    "lon": -62.00047,
+    "data": "16/07/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -9109,6 +9865,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.88468,
+    "lon": -61.95674,
+    "data": "17/04/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Rolim de Moura",
     "lat": -11.71839,
@@ -9155,6 +9920,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.77403,
+    "lon": -63.79931,
+    "data": "17/07/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Porto Velho",
     "lat": -8.77403,
     "lon": -63.79931,
@@ -9173,6 +9947,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -9.87394,
+    "lon": -63.0388,
+    "data": "17/07/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Ariquemes",
     "lat": -9.87394,
     "lon": -63.0388,
@@ -9470,6 +10253,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Rolim de Moura",
+    "lat": -11.73312,
+    "lon": -61.78193,
+    "data": "18/05/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Rolim de Moura",
     "lat": -11.73312,
     "lon": -61.78193,
@@ -9578,6 +10370,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Jaru",
+    "lat": -10.434,
+    "lon": -62.4707,
+    "data": "18/07/2001",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Jaru",
     "lat": -10.434,
     "lon": -62.4707,
@@ -9745,6 +10546,159 @@
     "lon": -61.013575,
     "data": "18/10/2022",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -9.926094,
+    "lon": -63.030616,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Ariquemes",
+    "lat": -9.926094,
+    "lon": -63.030616,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Candeias do Jamari",
+    "lat": -9.064817,
+    "lon": -63.398553,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.425562,
+    "lon": -63.113951,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.167966,
+    "lon": -63.212929,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.139764,
+    "lon": -63.240508,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.116428,
+    "lon": -63.264364,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.078678,
+    "lon": -63.359064,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.860167,
+    "lon": -61.953972,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.860167,
+    "lon": -61.953972,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -12.015853,
+    "lon": -60.839708,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.80476,
+    "lon": -63.887,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.741,
+    "lon": -63.865583,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.80476,
+    "lon": -63.887,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.741,
+    "lon": -63.865583,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.653004,
+    "lon": -60.315402,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.263317,
+    "lon": -60.646661,
+    "data": "18/11/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -9941,6 +10895,15 @@
     "municipio": "Porto Velho",
     "lat": -8.6921,
     "lon": -63.83701,
+    "data": "19/05/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.75374,
+    "lon": -63.81397,
     "data": "19/05/2017",
     "nova": false
   },
@@ -10145,6 +11108,159 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -10.118286,
+    "lon": -62.932572,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -9.90539,
+    "lon": -63.029479,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Ariquemes",
+    "lat": -9.90539,
+    "lon": -63.029479,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Cacoal",
+    "lat": -11.385378,
+    "lon": -61.741592,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Chupinguaia",
+    "lat": -12.226028,
+    "lon": -60.685553,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Guajará-Mirim",
+    "lat": -10.77866,
+    "lon": -65.31486,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Guajará-Mirim",
+    "lat": -10.77866,
+    "lon": -65.31486,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Guajará-Mirim",
+    "lat": -10.77866,
+    "lon": -65.31486,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -12.043683,
+    "lon": -60.761153,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -12.010442,
+    "lon": -60.911644,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.968511,
+    "lon": -60.956158,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.896275,
+    "lon": -60.979669,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.771619,
+    "lon": -63.884361,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.76153,
+    "lon": -63.83413,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.771619,
+    "lon": -63.884361,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.76153,
+    "lon": -63.83413,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.517758,
+    "lon": -60.422018,
+    "data": "19/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
     "municipio": "Cacoal",
     "lat": -11.46105,
     "lon": -61.423131,
@@ -10248,7 +11364,7 @@
     "lat": -9.255,
     "lon": -64.40639,
     "data": "19/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -10257,61 +11373,115 @@
     "lat": -9.255,
     "lon": -64.40639,
     "data": "19/09/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Alta Floresta D'Oeste",
+    "lat": -11.93298,
+    "lon": -62.00861,
+    "data": "19/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Alta Floresta D'Oeste",
+    "lat": -11.93298,
+    "lon": -62.00861,
+    "data": "19/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Alta Floresta D'Oeste",
+    "lat": -11.93298,
+    "lon": -62.00861,
+    "data": "19/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Cacoal",
+    "lat": -11.43462,
+    "lon": -61.43544,
+    "data": "19/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Cacoal",
+    "lat": -11.43462,
+    "lon": -61.43544,
+    "data": "19/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Cacoal",
+    "lat": -11.43462,
+    "lon": -61.43544,
+    "data": "19/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Cacoal",
+    "lat": -11.43462,
+    "lon": -61.43544,
+    "data": "19/10/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ariquemes",
+    "lat": -10.155793,
+    "lon": -62.837835,
+    "data": "19/10/2026",
     "nova": true
   },
   {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Alta Floresta D'Oeste",
-    "lat": -11.93298,
-    "lon": -62.00861,
-    "data": "19/10/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Alta Floresta D'Oeste",
-    "lat": -11.93298,
-    "lon": -62.00861,
-    "data": "19/10/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
+    "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Alta Floresta D'Oeste",
-    "lat": -11.93298,
-    "lon": -62.00861,
-    "data": "19/10/2011",
-    "nova": false
+    "municipio": "Ji-Paraná",
+    "lat": -10.800478,
+    "lon": -62.025425,
+    "data": "19/10/2026",
+    "nova": true
   },
   {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Cacoal",
-    "lat": -11.43462,
-    "lon": -61.43544,
-    "data": "19/10/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Cacoal",
-    "lat": -11.43462,
-    "lon": -61.43544,
-    "data": "19/10/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
+    "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Cacoal",
-    "lat": -11.43462,
-    "lon": -61.43544,
-    "data": "19/10/2011",
-    "nova": false
+    "municipio": "Presidente Médici",
+    "lat": -11.227507,
+    "lon": -61.901539,
+    "data": "19/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -10.996483,
+    "lon": -61.91668,
+    "data": "19/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.536192,
+    "lon": -60.367028,
+    "data": "19/10/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -10361,6 +11531,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.7343,
+    "lon": -63.81504,
+    "data": "19/12/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Porto Velho",
     "lat": -8.7343,
     "lon": -63.81504,
@@ -10690,6 +11869,33 @@
     "lon": -60.54101,
     "data": "20/07/2020",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Corumbiara",
+    "lat": -12.766628,
+    "lon": -61.405968,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.776583,
+    "lon": -62.078722,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.388433,
+    "lon": -60.616828,
+    "data": "20/07/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -11331,6 +12537,42 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.631472,
+    "lon": -61.201947,
+    "data": "21/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.75868,
+    "lon": -63.8443,
+    "data": "21/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.75868,
+    "lon": -63.8443,
+    "data": "21/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Presidente Médici",
+    "lat": -11.375969,
+    "lon": -61.819322,
+    "data": "21/08/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Buritis",
@@ -11502,6 +12744,33 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.70589,
+    "lon": -63.878,
+    "data": "21/09/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "São Francisco do Guaporé",
+    "lat": -12.29399,
+    "lon": -63.39703,
+    "data": "21/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São Francisco do Guaporé",
+    "lat": -12.29399,
+    "lon": -63.39703,
+    "data": "21/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Nova Mamoré",
@@ -11530,6 +12799,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Nova Mamoré",
+    "lat": -10.408439,
+    "lon": -65.334228,
+    "data": "21/10/2003",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Guajará-Mirim",
     "lat": -10.76806,
@@ -11553,7 +12831,7 @@
     "lat": -10.60178,
     "lon": -62.73035,
     "data": "21/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -11562,7 +12840,7 @@
     "lat": -10.60178,
     "lon": -62.73035,
     "data": "21/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -11629,6 +12907,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ariquemes",
+    "lat": -9.92609,
+    "lon": -63.03062,
+    "data": "22/04/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Vilhena",
     "lat": -12.75324,
@@ -11670,6 +12957,24 @@
     "lat": -11.438364,
     "lon": -61.552078,
     "data": "22/04/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Porto Velho",
+    "lat": -9.29165,
+    "lon": -64.55191,
+    "data": "22/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -9.29165,
+    "lon": -64.55191,
+    "data": "22/05/2026",
     "nova": true
   },
   {
@@ -11773,6 +13078,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Jaru",
+    "lat": -10.45475,
+    "lon": -62.45814,
+    "data": "22/11/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Ji-Paraná",
     "lat": -10.88497,
@@ -11813,6 +13127,15 @@
     "municipio": "Ji-Paraná",
     "lat": -10.86017,
     "lon": -61.95397,
+    "data": "22/11/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.88497,
+    "lon": -61.89383,
     "data": "22/11/2018",
     "nova": false
   },
@@ -12123,6 +13446,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Cacoal",
+    "lat": -11.43461,
+    "lon": -61.48786,
+    "data": "23/03/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Cacoal",
+    "lat": -11.42075,
+    "lon": -61.41454,
+    "data": "23/03/2018",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teixeirópolis",
@@ -12386,6 +13727,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.90202,
+    "lon": -61.88734,
+    "data": "24/02/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Ji-Paraná",
     "lat": -10.90202,
     "lon": -61.88734,
@@ -12921,7 +14271,7 @@
     "lat": -10.31704,
     "lon": -62.23852,
     "data": "24/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -12930,7 +14280,7 @@
     "lat": -10.31704,
     "lon": -62.23852,
     "data": "24/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -13204,12 +14554,39 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Vilhena",
+    "lat": -12.7124,
+    "lon": -60.15319,
+    "data": "25/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Vilhena",
+    "lat": -12.7124,
+    "lon": -60.15319,
+    "data": "25/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Vilhena",
+    "lat": -12.7124,
+    "lon": -60.15319,
+    "data": "25/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Nova Mamoré",
     "lat": -10.2685,
     "lon": -64.28606,
     "data": "25/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -13218,7 +14595,7 @@
     "lat": -10.2685,
     "lon": -64.28606,
     "data": "25/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -13268,6 +14645,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Jaru",
+    "lat": -10.42833,
+    "lon": -62.47861,
+    "data": "25/09/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Jaru",
     "lat": -10.42833,
     "lon": -62.47861,
@@ -13331,6 +14717,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Ji-Paraná",
+    "lat": -10.87757,
+    "lon": -61.95367,
+    "data": "26/01/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Ji-Paraná",
     "lat": -10.87757,
     "lon": -61.95367,
@@ -13470,15 +14865,6 @@
     "lat": -9.70825,
     "lon": -62.06828,
     "data": "26/02/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ariquemes",
-    "lat": -9.895833,
-    "lon": -63.029167,
-    "data": "26/02/2024",
     "nova": false
   },
   {
@@ -13672,6 +15058,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Buritis",
+    "lat": -10.20813,
+    "lon": -63.83957,
+    "data": "26/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Pimenta Bueno",
     "lat": -11.6849,
@@ -13718,6 +15113,33 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.65439,
+    "lon": -61.1876,
+    "data": "26/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.6849,
+    "lon": -61.1693,
+    "data": "26/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Pimenta Bueno",
+    "lat": -11.67072,
+    "lon": -61.19867,
+    "data": "26/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Pimenta Bueno",
     "lat": -11.65439,
     "lon": -61.1876,
@@ -14358,6 +15780,15 @@
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Porto Velho",
+    "lat": -8.7789,
+    "lon": -63.8031,
+    "data": "28/01/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
     "lat": -8.74282,
     "lon": -63.84696,
     "data": "28/01/2011",
@@ -14529,8 +15960,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Jaru",
-    "lat": -10.43722,
-    "lon": -62.49194,
+    "lat": -10.4373,
+    "lon": -62.49202,
     "data": "28/03/2018",
     "nova": false
   },
@@ -14538,8 +15969,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Jaru",
-    "lat": -10.43722,
-    "lon": -62.49194,
+    "lat": -10.4373,
+    "lon": -62.49202,
+    "data": "28/03/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Jaru",
+    "lat": -10.4373,
+    "lon": -62.49202,
     "data": "28/03/2018",
     "nova": false
   },
@@ -14887,6 +16327,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Rolim de Moura",
+    "lat": -11.72434,
+    "lon": -61.8043,
+    "data": "28/12/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Ariquemes",
     "lat": -9.88967,
@@ -14933,6 +16382,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Cacoal",
+    "lat": -11.41899,
+    "lon": -61.4738,
+    "data": "29/03/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Cacoal",
     "lat": -11.41899,
     "lon": -61.4738,
@@ -15666,7 +17124,7 @@
     "lat": -8.739036,
     "lon": -63.887078,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -15842,6 +17300,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Jaru",
+    "lat": -10.44105,
+    "lon": -62.46569,
+    "data": "30/12/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Jaru",
     "lat": -10.44105,
     "lon": -62.46569,
@@ -16224,7 +17691,7 @@
     "lat": -10.05595,
     "lon": -65.3197,
     "data": "31/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -16233,7 +17700,7 @@
     "lat": -10.05595,
     "lon": -65.3197,
     "data": "31/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",

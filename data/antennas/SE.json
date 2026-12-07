@@ -315,6 +315,60 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aracaju",
+    "lat": -10.966889,
+    "lon": -37.053769,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aracaju",
+    "lat": -10.8954,
+    "lon": -37.08096,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aracaju",
+    "lat": -10.966889,
+    "lon": -37.053769,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aracaju",
+    "lat": -10.8954,
+    "lon": -37.08096,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Barra dos Coqueiros",
+    "lat": -10.88173,
+    "lon": -36.99597,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
+    "lat": -10.88173,
+    "lon": -36.99597,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Aracaju",
@@ -920,6 +974,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Laranjeiras",
+    "lat": -10.804861,
+    "lon": -37.159889,
+    "data": "02/02/2001",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Laranjeiras",
     "lat": -10.804861,
     "lon": -37.159889,
@@ -1620,6 +1683,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Tobias Barreto",
+    "lat": -11.190333,
+    "lon": -37.988806,
+    "data": "03/03/2016",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Barra dos Coqueiros",
@@ -2214,6 +2286,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Itabaianinha",
+    "lat": -11.30907,
+    "lon": -37.72171,
+    "data": "04/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Itabaianinha",
+    "lat": -11.30907,
+    "lon": -37.72171,
+    "data": "04/08/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Itaporanga d'Ajuda",
@@ -2225,6 +2315,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Itaporanga d'Ajuda",
+    "lat": -10.99819,
+    "lon": -37.30594,
+    "data": "04/09/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Itaporanga d'Ajuda",
     "lat": -10.99819,
     "lon": -37.30594,
@@ -2345,6 +2444,15 @@
     "municipio": "Barra dos Coqueiros",
     "lat": -10.88353,
     "lon": -36.99821,
+    "data": "04/09/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
+    "lat": -10.90342,
+    "lon": -37.03021,
     "data": "04/09/2024",
     "nova": false
   },
@@ -2462,6 +2570,15 @@
     "municipio": "São Cristóvão",
     "lat": -10.93519,
     "lon": -37.10699,
+    "data": "04/09/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "São Cristóvão",
+    "lat": -11.00491,
+    "lon": -37.21353,
     "data": "04/09/2024",
     "nova": false
   },
@@ -2817,11 +2934,20 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Propriá",
+    "lat": -10.214389,
+    "lon": -36.825806,
+    "data": "04/11/2015",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Canindé de São Francisco",
-    "lat": -9.663528,
-    "lon": -37.785056,
+    "lat": -9.663638,
+    "lon": -37.785,
     "data": "05/01/2005",
     "nova": false
   },
@@ -2829,8 +2955,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Canindé de São Francisco",
-    "lat": -9.663528,
-    "lon": -37.785056,
+    "lat": -9.663638,
+    "lon": -37.785,
     "data": "05/01/2005",
     "nova": false
   },
@@ -2838,8 +2964,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Canindé de São Francisco",
-    "lat": -9.663528,
-    "lon": -37.785056,
+    "lat": -9.663638,
+    "lon": -37.785,
+    "data": "05/01/2005",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Canindé de São Francisco",
+    "lat": -9.663638,
+    "lon": -37.785,
     "data": "05/01/2005",
     "nova": false
   },
@@ -3345,7 +3480,7 @@
     "lat": -10.93745,
     "lon": -37.66693,
     "data": "05/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -3354,7 +3489,7 @@
     "lat": -10.93745,
     "lon": -37.66693,
     "data": "05/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -3769,6 +3904,24 @@
     "lon": -37.83833,
     "data": "06/07/2022",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Indiaroba",
+    "lat": -11.497643,
+    "lon": -37.603873,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itabaiana",
+    "lat": -10.687917,
+    "lon": -37.43025,
+    "data": "06/07/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -4206,8 +4359,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itaporanga d'Ajuda",
-    "lat": -11.00472,
-    "lon": -37.31056,
+    "lat": -11.004722,
+    "lon": -37.310666,
     "data": "07/05/2003",
     "nova": false
   },
@@ -4215,8 +4368,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Itaporanga d'Ajuda",
-    "lat": -11.00472,
-    "lon": -37.31056,
+    "lat": -11.004722,
+    "lon": -37.310666,
     "data": "07/05/2003",
     "nova": false
   },
@@ -4224,8 +4377,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itaporanga d'Ajuda",
-    "lat": -11.00472,
-    "lon": -37.31056,
+    "lat": -11.004722,
+    "lon": -37.310666,
+    "data": "07/05/2003",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Itaporanga d'Ajuda",
+    "lat": -11.004722,
+    "lon": -37.310666,
     "data": "07/05/2003",
     "nova": false
   },
@@ -4277,6 +4439,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Itaporanga d'Ajuda",
+    "lat": -11.21361,
+    "lon": -37.205,
+    "data": "07/07/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Itaporanga d'Ajuda",
     "lat": -11.21361,
     "lon": -37.205,
@@ -4348,6 +4519,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Pirambu",
+    "lat": -10.73361,
+    "lon": -36.85194,
+    "data": "07/07/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Ilha das Flores",
     "lat": -10.44883,
@@ -4394,6 +4574,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Monte Alegre de Sergipe",
+    "lat": -10.028417,
+    "lon": -37.561611,
+    "data": "07/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Monte Alegre de Sergipe",
     "lat": -10.028417,
     "lon": -37.561611,
@@ -4906,6 +5095,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itabaianinha",
+    "lat": -11.32806,
+    "lon": -37.75028,
+    "data": "08/08/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itabaianinha",
+    "lat": -11.24694,
+    "lon": -37.8825,
+    "data": "08/08/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Itaporanga d'Ajuda",
     "lat": -10.9733,
@@ -5142,8 +5349,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itabaianinha",
-    "lat": -11.27556,
-    "lon": -37.78861,
+    "lat": -11.275777,
+    "lon": -37.788805,
     "data": "08/11/1999",
     "nova": false
   },
@@ -5151,8 +5358,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Itabaianinha",
-    "lat": -11.27556,
-    "lon": -37.78861,
+    "lat": -11.275777,
+    "lon": -37.788805,
     "data": "08/11/1999",
     "nova": false
   },
@@ -5160,8 +5367,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itabaianinha",
-    "lat": -11.27556,
-    "lon": -37.78861,
+    "lat": -11.275777,
+    "lon": -37.788805,
+    "data": "08/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Itabaianinha",
+    "lat": -11.275777,
+    "lon": -37.788805,
     "data": "08/11/1999",
     "nova": false
   },
@@ -5170,7 +5386,7 @@
     "tecnologia": "2G",
     "municipio": "Simão Dias",
     "lat": -10.739472,
-    "lon": -37.806278,
+    "lon": -37.806277,
     "data": "08/11/1999",
     "nova": false
   },
@@ -5179,7 +5395,7 @@
     "tecnologia": "3G",
     "municipio": "Simão Dias",
     "lat": -10.739472,
-    "lon": -37.806278,
+    "lon": -37.806277,
     "data": "08/11/1999",
     "nova": false
   },
@@ -5188,7 +5404,16 @@
     "tecnologia": "4G",
     "municipio": "Simão Dias",
     "lat": -10.739472,
-    "lon": -37.806278,
+    "lon": -37.806277,
+    "data": "08/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Simão Dias",
+    "lat": -10.739472,
+    "lon": -37.806277,
     "data": "08/11/1999",
     "nova": false
   },
@@ -5196,7 +5421,7 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Tobias Barreto",
-    "lat": -11.185139,
+    "lat": -11.185138,
     "lon": -38.003111,
     "data": "08/11/1999",
     "nova": false
@@ -5205,7 +5430,7 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Tobias Barreto",
-    "lat": -11.185139,
+    "lat": -11.185138,
     "lon": -38.003111,
     "data": "08/11/1999",
     "nova": false
@@ -5214,7 +5439,16 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Tobias Barreto",
-    "lat": -11.185139,
+    "lat": -11.185138,
+    "lon": -38.003111,
+    "data": "08/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Tobias Barreto",
+    "lat": -11.185138,
     "lon": -38.003111,
     "data": "08/11/1999",
     "nova": false
@@ -5787,6 +6021,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Propriá",
+    "lat": -10.20667,
+    "lon": -36.84,
+    "data": "09/07/2015",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Feira Nova",
@@ -6184,6 +6427,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
+    "lat": -10.824878,
+    "lon": -36.946144,
+    "data": "10/01/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Rosário do Catete",
     "lat": -10.655736,
@@ -6345,6 +6597,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Simão Dias",
+    "lat": -10.73944,
+    "lon": -37.80611,
+    "data": "11/04/2017",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Carira",
@@ -6499,6 +6760,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Estância",
+    "lat": -11.24889,
+    "lon": -37.43306,
+    "data": "11/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Itabaiana",
     "lat": -10.823717,
@@ -6536,6 +6806,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Itabaiana",
+    "lat": -10.713531,
+    "lon": -37.420489,
+    "data": "11/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Itabaiana",
     "lat": -10.713531,
     "lon": -37.420489,
@@ -6649,6 +6928,33 @@
     "lon": -36.8554,
     "data": "11/06/2021",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Pirambu",
+    "lat": -10.739181,
+    "lon": -36.8554,
+    "data": "11/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Estância",
+    "lat": -11.31575,
+    "lon": -37.30152,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Estância",
+    "lat": -11.31575,
+    "lon": -37.30152,
+    "data": "11/06/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -6877,6 +7183,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itabaiana",
+    "lat": -10.669833,
+    "lon": -37.447667,
+    "data": "12/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Porto da Folha",
     "lat": -9.917803,
@@ -7000,6 +7315,15 @@
     "lon": -37.11211,
     "data": "12/08/2024",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itaporanga d'Ajuda",
+    "lat": -11.097155,
+    "lon": -37.263798,
+    "data": "12/08/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -8112,8 +8436,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Estância",
-    "lat": -11.264881,
-    "lon": -37.437614,
+    "lat": -11.264111,
+    "lon": -37.437111,
     "data": "14/06/1999",
     "nova": false
   },
@@ -8121,8 +8445,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Estância",
-    "lat": -11.264881,
-    "lon": -37.437614,
+    "lat": -11.264111,
+    "lon": -37.437111,
     "data": "14/06/1999",
     "nova": false
   },
@@ -8130,8 +8454,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Estância",
-    "lat": -11.264881,
-    "lon": -37.437614,
+    "lat": -11.264111,
+    "lon": -37.437111,
+    "data": "14/06/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Estância",
+    "lat": -11.264111,
+    "lon": -37.437111,
     "data": "14/06/1999",
     "nova": false
   },
@@ -8884,6 +9217,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Canindé de São Francisco",
+    "lat": -9.64194,
+    "lon": -37.92528,
+    "data": "15/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Frei Paulo",
     "lat": -10.54752,
@@ -8930,6 +9272,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Itabaiana",
+    "lat": -10.69111,
+    "lon": -37.43806,
+    "data": "15/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Itabaiana",
     "lat": -10.69111,
     "lon": -37.43806,
@@ -8957,6 +9308,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Japaratuba",
+    "lat": -10.59361,
+    "lon": -36.93972,
+    "data": "15/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Japaratuba",
     "lat": -10.59361,
     "lon": -36.93972,
@@ -9015,6 +9375,24 @@
     "lat": -10.901722,
     "lon": -37.341306,
     "data": "15/09/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Lagarto",
+    "lat": -11.016869,
+    "lon": -37.637231,
+    "data": "15/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Lagarto",
+    "lat": -11.016869,
+    "lon": -37.637231,
+    "data": "15/09/2026",
     "nova": true
   },
   {
@@ -9024,7 +9402,7 @@
     "lat": -10.96233333,
     "lon": -37.25797222,
     "data": "15/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -9033,7 +9411,7 @@
     "lat": -10.96233333,
     "lon": -37.25797222,
     "data": "15/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -9227,6 +9605,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Estância",
+    "lat": -11.12806,
+    "lon": -37.38,
+    "data": "16/05/2002",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Estância",
     "lat": -11.12806,
     "lon": -37.38,
@@ -10234,6 +10621,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Lagarto",
+    "lat": -10.905899,
+    "lon": -37.63075,
+    "data": "16/11/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Aracaju",
     "lat": -10.941962,
@@ -10587,8 +10983,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Poço Redondo",
-    "lat": -9.809322,
-    "lon": -37.678644,
+    "lat": -9.808333,
+    "lon": -37.6825,
     "data": "18/06/2019",
     "nova": false
   },
@@ -10596,8 +10992,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Poço Redondo",
-    "lat": -9.809322,
-    "lon": -37.678644,
+    "lat": -9.808333,
+    "lon": -37.6825,
+    "data": "18/06/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Poço Redondo",
+    "lat": -9.808333,
+    "lon": -37.6825,
     "data": "18/06/2019",
     "nova": false
   },
@@ -10704,8 +11109,26 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Barra dos Coqueiros",
+    "lat": -10.920556,
+    "lon": -37.027389,
+    "data": "18/09/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
     "lat": -10.924333,
     "lon": -37.019833,
+    "data": "18/09/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
+    "lat": -10.920556,
+    "lon": -37.027389,
     "data": "18/09/2024",
     "nova": false
   },
@@ -11314,6 +11737,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Simão Dias",
+    "lat": -10.74167,
+    "lon": -37.81556,
+    "data": "19/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Tobias Barreto",
     "lat": -11.18874,
@@ -11509,6 +11941,78 @@
     "lon": -37.93889,
     "data": "20/07/2021",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aracaju",
+    "lat": -11.10945,
+    "lon": -37.15165,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aracaju",
+    "lat": -10.975764,
+    "lon": -37.03855,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aracaju",
+    "lat": -10.973075,
+    "lon": -37.077539,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aracaju",
+    "lat": -10.893187,
+    "lon": -37.084306,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aracaju",
+    "lat": -11.10945,
+    "lon": -37.15165,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aracaju",
+    "lat": -10.975764,
+    "lon": -37.03855,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aracaju",
+    "lat": -10.973075,
+    "lon": -37.077539,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aracaju",
+    "lat": -10.893187,
+    "lon": -37.084306,
+    "data": "20/07/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -12227,15 +12731,6 @@
     "municipio": "Estância",
     "lat": -11.2709,
     "lon": -37.442,
-    "data": "21/10/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Lagarto",
-    "lat": -10.9128,
-    "lon": -37.6704,
     "data": "21/10/2022",
     "nova": false
   },
@@ -13428,6 +13923,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Tobias Barreto",
+    "lat": -11.18083,
+    "lon": -38.00444,
+    "data": "23/04/2014",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Aracaju",
@@ -14005,6 +14509,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
+    "lat": -10.908889,
+    "lon": -37.037222,
+    "data": "23/08/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Nossa Senhora do Socorro",
     "lat": -10.904083,
@@ -14232,8 +14745,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Lagarto",
-    "lat": -10.91278,
-    "lon": -37.67028,
+    "lat": -10.9128,
+    "lon": -37.6704,
     "data": "23/08/2004",
     "nova": false
   },
@@ -14241,8 +14754,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Lagarto",
-    "lat": -10.91278,
-    "lon": -37.67028,
+    "lat": -10.9128,
+    "lon": -37.6704,
     "data": "23/08/2004",
     "nova": false
   },
@@ -14250,8 +14763,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Lagarto",
-    "lat": -10.91278,
-    "lon": -37.67028,
+    "lat": -10.9128,
+    "lon": -37.6704,
+    "data": "23/08/2004",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Lagarto",
+    "lat": -10.9128,
+    "lon": -37.6704,
     "data": "23/08/2004",
     "nova": false
   },
@@ -14699,6 +15221,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Itabaiana",
+    "lat": -10.67806,
+    "lon": -37.44136,
+    "data": "23/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Itabaiana",
     "lat": -10.67806,
     "lon": -37.44136,
@@ -15121,6 +15652,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itabaianinha",
+    "lat": -11.27527,
+    "lon": -37.78874,
+    "data": "24/09/1999",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Japoatã",
     "lat": -10.34793,
@@ -15247,6 +15787,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Nossa Senhora das Dores",
+    "lat": -10.492375,
+    "lon": -37.193919,
+    "data": "24/09/1999",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Pacatuba",
     "lat": -10.45402,
@@ -15274,6 +15823,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Pacatuba",
+    "lat": -10.45402,
+    "lon": -36.64419,
+    "data": "24/09/1999",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Propriá",
     "lat": -10.21259,
@@ -15293,6 +15851,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Propriá",
+    "lat": -10.21259,
+    "lon": -36.83681,
+    "data": "24/09/1999",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Propriá",
     "lat": -10.21259,
     "lon": -36.83681,
@@ -15387,7 +15954,7 @@
     "lat": -10.29533,
     "lon": -37.02159,
     "data": "24/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -15396,7 +15963,7 @@
     "lat": -10.29533,
     "lon": -37.02159,
     "data": "24/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -15405,7 +15972,7 @@
     "lat": -10.454017,
     "lon": -36.644189,
     "data": "24/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -15414,7 +15981,7 @@
     "lat": -10.454017,
     "lon": -36.644189,
     "data": "24/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -15558,7 +16125,7 @@
     "lat": -10.909272,
     "lon": -37.073382,
     "data": "25/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -15567,6 +16134,24 @@
     "lat": -10.320889,
     "lon": -37.412917,
     "data": "25/08/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Santa Luzia do Itanhy",
+    "lat": -11.33389,
+    "lon": -37.59022,
+    "data": "25/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Santa Luzia do Itanhy",
+    "lat": -11.33389,
+    "lon": -37.59022,
+    "data": "25/09/2026",
     "nova": true
   },
   {
@@ -15932,6 +16517,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Laranjeiras",
+    "lat": -10.799747,
+    "lon": -37.170119,
+    "data": "26/02/2002",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Laranjeiras",
     "lat": -10.799747,
     "lon": -37.170119,
@@ -16310,6 +16904,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Poço Redondo",
+    "lat": -9.92694,
+    "lon": -37.62167,
+    "data": "26/08/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Poço Redondo",
     "lat": -9.92694,
     "lon": -37.62167,
@@ -16328,6 +16931,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Rosário do Catete",
+    "lat": -10.69806,
+    "lon": -37.03167,
+    "data": "26/08/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Rosário do Catete",
     "lat": -10.69806,
     "lon": -37.03167,
@@ -16346,6 +16958,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Simão Dias",
+    "lat": -10.73842,
+    "lon": -37.88733,
+    "data": "26/08/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Simão Dias",
     "lat": -10.73842,
     "lon": -37.88733,
@@ -16404,7 +17025,7 @@
     "lat": -10.987492,
     "lon": -37.052787,
     "data": "26/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -16413,7 +17034,7 @@
     "lat": -10.904917,
     "lon": -37.064233,
     "data": "26/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -16422,7 +17043,7 @@
     "lat": -10.897403,
     "lon": -37.081012,
     "data": "26/08/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -17004,8 +17625,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Nossa Senhora da Glória",
-    "lat": -10.21778,
-    "lon": -37.42056,
+    "lat": -10.21792,
+    "lon": -37.42065,
     "data": "27/09/2004",
     "nova": false
   },
@@ -17013,8 +17634,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Nossa Senhora da Glória",
-    "lat": -10.21778,
-    "lon": -37.42056,
+    "lat": -10.21792,
+    "lon": -37.42065,
     "data": "27/09/2004",
     "nova": false
   },
@@ -17022,8 +17643,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Nossa Senhora da Glória",
-    "lat": -10.21778,
-    "lon": -37.42056,
+    "lat": -10.21792,
+    "lon": -37.42065,
     "data": "27/09/2004",
     "nova": false
   },
@@ -18087,7 +18708,7 @@
     "lat": -10.96456,
     "lon": -37.05432,
     "data": "27/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -18096,7 +18717,7 @@
     "lat": -10.96456,
     "lon": -37.05432,
     "data": "27/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -18128,6 +18749,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Lagarto",
+    "lat": -10.8946,
+    "lon": -37.687569,
+    "data": "28/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Lagarto",
     "lat": -10.8946,
     "lon": -37.687569,
@@ -18201,8 +18831,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Areia Branca",
-    "lat": -10.75944,
-    "lon": -37.31583,
+    "lat": -10.759556,
+    "lon": -37.315889,
     "data": "28/03/2005",
     "nova": false
   },
@@ -18210,8 +18840,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Areia Branca",
-    "lat": -10.75944,
-    "lon": -37.31583,
+    "lat": -10.759556,
+    "lon": -37.315889,
     "data": "28/03/2005",
     "nova": false
   },
@@ -18219,8 +18849,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Areia Branca",
-    "lat": -10.75944,
-    "lon": -37.31583,
+    "lat": -10.759556,
+    "lon": -37.315889,
     "data": "28/03/2005",
     "nova": false
   },
@@ -18371,6 +19001,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Itaporanga d'Ajuda",
+    "lat": -11.00038,
+    "lon": -37.31798,
+    "data": "28/05/2002",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Itaporanga d'Ajuda",
     "lat": -11.00038,
     "lon": -37.31798,
@@ -18570,6 +19209,24 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Barra dos Coqueiros",
+    "lat": -10.910638,
+    "lon": -37.028833,
+    "data": "28/11/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
+    "lat": -10.910638,
+    "lon": -37.028833,
+    "data": "28/11/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Barra dos Coqueiros",
     "lat": -10.910632,
     "lon": -37.028832,
     "data": "28/11/2022",
@@ -18729,11 +19386,29 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itaporanga d'Ajuda",
+    "lat": -11.026,
+    "lon": -37.33064,
+    "data": "29/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itaporanga d'Ajuda",
+    "lat": -11.026,
+    "lon": -37.33064,
+    "data": "29/05/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Nossa Senhora da Glória",
-    "lat": -10.218028,
-    "lon": -37.420667,
+    "lat": -10.217888,
+    "lon": -37.420694,
     "data": "29/10/2004",
     "nova": false
   },
@@ -18741,8 +19416,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Nossa Senhora da Glória",
-    "lat": -10.218028,
-    "lon": -37.420667,
+    "lat": -10.217888,
+    "lon": -37.420694,
     "data": "29/10/2004",
     "nova": false
   },
@@ -18750,8 +19425,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Nossa Senhora da Glória",
-    "lat": -10.218028,
-    "lon": -37.420667,
+    "lat": -10.217888,
+    "lon": -37.420694,
+    "data": "29/10/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Nossa Senhora da Glória",
+    "lat": -10.217888,
+    "lon": -37.420694,
     "data": "29/10/2004",
     "nova": false
   },
@@ -18789,7 +19473,7 @@
     "lat": -11.06717,
     "lon": -37.13736,
     "data": "29/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -18798,7 +19482,7 @@
     "lat": -11.08924,
     "lon": -37.12038,
     "data": "29/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -18807,7 +19491,7 @@
     "lat": -11.06717,
     "lon": -37.13736,
     "data": "29/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -18816,7 +19500,7 @@
     "lat": -11.40922,
     "lon": -37.31752,
     "data": "29/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -18825,7 +19509,7 @@
     "lat": -11.40922,
     "lon": -37.31752,
     "data": "29/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -20773,6 +21457,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Propriá",
+    "lat": -10.22464,
+    "lon": -36.84106,
+    "data": "30/03/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Cristóvão",
     "lat": -11.00944,
@@ -20819,6 +21512,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Tobias Barreto",
+    "lat": -11.18214,
+    "lon": -37.99786,
+    "data": "30/03/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Tobias Barreto",
     "lat": -11.18214,
     "lon": -37.99786,
@@ -20846,6 +21548,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Umbaúba",
+    "lat": -11.380222,
+    "lon": -37.662556,
+    "data": "30/03/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Umbaúba",
     "lat": -11.380222,
     "lon": -37.662556,
@@ -20994,7 +21705,7 @@
     "lat": -10.91408,
     "lon": -37.05469,
     "data": "30/05/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -21003,7 +21714,7 @@
     "lat": -10.91408,
     "lon": -37.05469,
     "data": "30/05/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -21093,7 +21804,7 @@
     "lat": -10.8733,
     "lon": -37.0764,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -21161,6 +21872,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Canindé de São Francisco",
+    "lat": -9.66345,
+    "lon": -37.7851,
+    "data": "30/07/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Canindé de São Francisco",
     "lat": -9.66345,
     "lon": -37.7851,
@@ -21399,7 +22119,7 @@
     "lat": -11.21328,
     "lon": -37.20509,
     "data": "30/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -21408,7 +22128,7 @@
     "lat": -11.21328,
     "lon": -37.20509,
     "data": "30/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",

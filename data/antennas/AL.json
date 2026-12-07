@@ -1161,6 +1161,69 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.79944,
+    "lon": -36.10222,
+    "data": "01/09/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.52611,
+    "lon": -35.790607,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.52611,
+    "lon": -35.790607,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.727101,
+    "lon": -35.827306,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.700112,
+    "lon": -35.801538,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.727101,
+    "lon": -35.827306,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.700112,
+    "lon": -35.801538,
+    "data": "01/09/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Rio Largo",
@@ -1191,8 +1254,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Maragogi",
-    "lat": -9.02556,
-    "lon": -35.22614,
+    "lat": -9.02545,
+    "lon": -35.2263,
     "data": "01/10/2024",
     "nova": false
   },
@@ -1200,8 +1263,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Maragogi",
-    "lat": -9.02556,
-    "lon": -35.22614,
+    "lat": -9.02545,
+    "lon": -35.2263,
+    "data": "01/10/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maragogi",
+    "lat": -9.02545,
+    "lon": -35.2263,
     "data": "01/10/2024",
     "nova": false
   },
@@ -1253,6 +1325,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Maragogi",
+    "lat": -8.97281,
+    "lon": -35.18371,
+    "data": "02/01/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Maragogi",
     "lat": -8.97281,
     "lon": -35.18371,
@@ -1374,7 +1455,7 @@
     "lat": -9.451269,
     "lon": -36.388439,
     "data": "02/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -1784,6 +1865,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.777267,
+    "lon": -36.103278,
+    "data": "03/03/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "São Miguel dos Campos",
     "lat": -9.777267,
     "lon": -36.103278,
@@ -3988,6 +4078,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.76778,
+    "lon": -35.84639,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Rio Largo",
     "lat": -9.524722,
@@ -4179,8 +4278,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Rio Largo",
-    "lat": -9.48667,
-    "lon": -35.85111,
+    "lat": -9.48698,
+    "lon": -35.8512,
     "data": "04/03/2008",
     "nova": false
   },
@@ -4197,8 +4296,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Rio Largo",
-    "lat": -9.48667,
-    "lon": -35.85111,
+    "lat": -9.48698,
+    "lon": -35.8512,
     "data": "04/03/2008",
     "nova": false
   },
@@ -4215,8 +4314,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Rio Largo",
-    "lat": -9.48667,
-    "lon": -35.85111,
+    "lat": -9.48698,
+    "lon": -35.8512,
     "data": "04/03/2008",
     "nova": false
   },
@@ -4226,6 +4325,15 @@
     "municipio": "Rio Largo",
     "lat": -9.52025,
     "lon": -35.80678,
+    "data": "04/03/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Rio Largo",
+    "lat": -9.48698,
+    "lon": -35.8512,
     "data": "04/03/2008",
     "nova": false
   },
@@ -4629,6 +4737,15 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "São Miguel dos Milagres",
+    "lat": -9.26778,
+    "lon": -35.37778,
+    "data": "04/12/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Miguel dos Milagres",
     "lat": -9.23667,
     "lon": -35.35306,
     "data": "04/12/2018",
@@ -5313,8 +5430,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.60531,
-    "lon": -35.73505,
+    "lat": -9.605444,
+    "lon": -35.739528,
     "data": "05/05/2009",
     "nova": false
   },
@@ -5322,8 +5439,26 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.60531,
-    "lon": -35.73505,
+    "lat": -9.605444,
+    "lon": -35.739528,
+    "data": "05/05/2009",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.605444,
+    "lon": -35.739528,
+    "data": "05/05/2009",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.605444,
+    "lon": -35.739528,
     "data": "05/05/2009",
     "nova": false
   },
@@ -5923,6 +6058,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.77611,
+    "lon": -35.85389,
+    "data": "06/07/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Teotônio Vilela",
     "lat": -9.905272,
@@ -5938,6 +6082,42 @@
     "lon": -36.353703,
     "data": "06/07/2016",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Barra de São Miguel",
+    "lat": -9.829953,
+    "lon": -35.911025,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Boca da Mata",
+    "lat": -9.661958,
+    "lon": -36.135042,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto de Pedras",
+    "lat": -9.1613,
+    "lon": -35.3,
+    "data": "06/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Tanque d'Arca",
+    "lat": -9.534387,
+    "lon": -36.435279,
+    "data": "06/07/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -6157,6 +6337,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.802017,
+    "lon": -36.114481,
+    "data": "06/12/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
     "lat": -9.61861,
@@ -6336,6 +6525,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Palmeira dos Índios",
+    "lat": -9.41924,
+    "lon": -36.6379,
+    "data": "07/04/2025",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Pilar",
@@ -6387,7 +6585,7 @@
     "lat": -9.824939,
     "lon": -36.536281,
     "data": "07/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -6447,8 +6645,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Rio Largo",
-    "lat": -9.52861,
-    "lon": -35.79722,
+    "lat": -9.52867,
+    "lon": -35.79727,
     "data": "07/12/2017",
     "nova": false
   },
@@ -6456,8 +6654,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Rio Largo",
-    "lat": -9.52861,
-    "lon": -35.79722,
+    "lat": -9.52867,
+    "lon": -35.79727,
+    "data": "07/12/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Rio Largo",
+    "lat": -9.52867,
+    "lon": -35.79727,
     "data": "07/12/2017",
     "nova": false
   },
@@ -6554,6 +6761,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Pilar",
+    "lat": -9.58958,
+    "lon": -35.95675,
+    "data": "08/05/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Pilar",
     "lat": -9.58958,
     "lon": -35.95675,
@@ -6860,6 +7076,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "São Luís do Quitunde",
+    "lat": -9.32029,
+    "lon": -35.56586,
+    "data": "08/10/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "São Luís do Quitunde",
     "lat": -9.32029,
     "lon": -35.56586,
@@ -7293,8 +7518,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Pilar",
-    "lat": -9.599667,
-    "lon": -35.956111,
+    "lat": -9.599472,
+    "lon": -35.955861,
     "data": "08/12/1999",
     "nova": false
   },
@@ -7302,8 +7527,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Pilar",
-    "lat": -9.599667,
-    "lon": -35.956111,
+    "lat": -9.599472,
+    "lon": -35.955861,
     "data": "08/12/1999",
     "nova": false
   },
@@ -7311,8 +7536,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Pilar",
-    "lat": -9.599667,
-    "lon": -35.956111,
+    "lat": -9.599472,
+    "lon": -35.955861,
+    "data": "08/12/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Pilar",
+    "lat": -9.599472,
+    "lon": -35.955861,
     "data": "08/12/1999",
     "nova": false
   },
@@ -7409,6 +7643,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.750388,
+    "lon": -35.879277,
+    "data": "09/06/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Marechal Deodoro",
     "lat": -9.750388,
     "lon": -35.879277,
@@ -7565,6 +7808,15 @@
     "municipio": "Maceió",
     "lat": -9.6435,
     "lon": -35.70619,
+    "data": "10/01/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.62694,
+    "lon": -35.69917,
     "data": "10/01/2025",
     "nova": false
   },
@@ -7733,6 +7985,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Palmeira dos Índios",
+    "lat": -9.41061,
+    "lon": -36.65452,
+    "data": "10/04/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Palmeira dos Índios",
     "lat": -9.41061,
     "lon": -36.65452,
@@ -7931,6 +8192,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.79908,
+    "lon": -36.10726,
+    "data": "10/06/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "São Miguel dos Campos",
     "lat": -9.79908,
     "lon": -36.10726,
@@ -8983,6 +9253,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.64866,
+    "lon": -35.71571,
+    "data": "11/02/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Mar Vermelho",
     "lat": -9.4511,
@@ -9218,6 +9497,24 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
+    "municipio": "Arapiraca",
+    "lat": -9.69375,
+    "lon": -36.69415,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Arapiraca",
+    "lat": -9.69375,
+    "lon": -36.69415,
+    "data": "11/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
     "municipio": "Maceió",
     "lat": -9.65326,
     "lon": -35.72479,
@@ -9267,7 +9564,16 @@
     "lat": -9.74962,
     "lon": -36.64898,
     "data": "11/08/2025",
-    "nova": true
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Arapiraca",
+    "lat": -9.74962,
+    "lon": -36.64898,
+    "data": "11/08/2025",
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -9290,6 +9596,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.52524,
+    "lon": -35.60194,
+    "data": "11/09/2007",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Maceió",
     "lat": -9.52524,
     "lon": -35.60194,
@@ -10873,6 +11188,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.69556,
+    "lon": -35.78778,
+    "data": "12/02/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Messias",
     "lat": -9.38722,
@@ -11165,6 +11489,15 @@
     "municipio": "Rio Largo",
     "lat": -9.48028,
     "lon": -35.84028,
+    "data": "12/02/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Rio Largo",
+    "lat": -9.48472,
+    "lon": -35.90167,
     "data": "12/02/2009",
     "nova": false
   },
@@ -12118,7 +12451,16 @@
     "tecnologia": "4G",
     "municipio": "Palmeira dos Índios",
     "lat": -9.42377,
-    "lon": -36.64753,
+    "lon": -36.64752,
+    "data": "13/01/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Palmeira dos Índios",
+    "lat": -9.42377,
+    "lon": -36.64752,
     "data": "13/01/2025",
     "nova": false
   },
@@ -12315,8 +12657,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Colônia Leopoldina",
-    "lat": -8.914289,
-    "lon": -35.719578,
+    "lat": -8.91425,
+    "lon": -35.719472,
     "data": "13/04/2006",
     "nova": false
   },
@@ -12324,8 +12666,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Colônia Leopoldina",
-    "lat": -8.914289,
-    "lon": -35.719578,
+    "lat": -8.91425,
+    "lon": -35.719472,
     "data": "13/04/2006",
     "nova": false
   },
@@ -12432,8 +12774,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Arapiraca",
-    "lat": -9.759384,
-    "lon": -36.669805,
+    "lat": -9.763444,
+    "lon": -36.67025,
     "data": "13/06/2023",
     "nova": false
   },
@@ -12441,8 +12783,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Arapiraca",
-    "lat": -9.759384,
-    "lon": -36.669805,
+    "lat": -9.763444,
+    "lon": -36.67025,
     "data": "13/06/2023",
     "nova": false
   },
@@ -12450,10 +12792,91 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Arapiraca",
-    "lat": -9.759384,
-    "lon": -36.669805,
+    "lat": -9.763444,
+    "lon": -36.67025,
     "data": "13/06/2023",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Arapiraca",
+    "lat": -9.763444,
+    "lon": -36.67025,
+    "data": "13/06/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Maceió",
+    "lat": -9.57156,
+    "lon": -35.79198,
+    "data": "13/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Maceió",
+    "lat": -9.53754,
+    "lon": -35.62216,
+    "data": "13/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.6766,
+    "lon": -35.75517,
+    "data": "13/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.57156,
+    "lon": -35.79198,
+    "data": "13/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.53754,
+    "lon": -35.62216,
+    "data": "13/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.6766,
+    "lon": -35.75517,
+    "data": "13/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.57156,
+    "lon": -35.79198,
+    "data": "13/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.53754,
+    "lon": -35.62216,
+    "data": "13/08/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -13573,6 +13996,60 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Maragogi",
+    "lat": -9.05476,
+    "lon": -35.24056,
+    "data": "14/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maragogi",
+    "lat": -9.05476,
+    "lon": -35.24056,
+    "data": "14/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Paripueira",
+    "lat": -9.45605,
+    "lon": -35.54013,
+    "data": "14/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Paripueira",
+    "lat": -9.45605,
+    "lon": -35.54013,
+    "data": "14/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Piranhas",
+    "lat": -9.60869,
+    "lon": -37.76122,
+    "data": "14/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Piranhas",
+    "lat": -9.60869,
+    "lon": -37.76122,
+    "data": "14/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Arapiraca",
     "lat": -9.76177,
@@ -14556,8 +15033,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Marechal Deodoro",
-    "lat": -9.72,
-    "lon": -35.90972,
+    "lat": -9.72016,
+    "lon": -35.90985,
     "data": "16/01/2013",
     "nova": false
   },
@@ -14565,8 +15042,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Marechal Deodoro",
-    "lat": -9.72,
-    "lon": -35.90972,
+    "lat": -9.72016,
+    "lon": -35.90985,
     "data": "16/01/2013",
     "nova": false
   },
@@ -14574,8 +15051,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Marechal Deodoro",
-    "lat": -9.72,
-    "lon": -35.90972,
+    "lat": -9.72016,
+    "lon": -35.90985,
+    "data": "16/01/2013",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.72016,
+    "lon": -35.90985,
     "data": "16/01/2013",
     "nova": false
   },
@@ -14852,11 +15338,47 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
+    "municipio": "Satuba",
+    "lat": -9.59545,
+    "lon": -35.86714,
+    "data": "16/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Satuba",
+    "lat": -9.59545,
+    "lon": -35.86714,
+    "data": "16/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.80202,
+    "lon": -36.1144,
+    "data": "16/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.80202,
+    "lon": -36.1144,
+    "data": "16/09/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
     "municipio": "Marechal Deodoro",
     "lat": -9.70322,
     "lon": -35.79874,
     "data": "16/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -14865,7 +15387,7 @@
     "lat": -9.70322,
     "lon": -35.79874,
     "data": "16/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -14874,7 +15396,7 @@
     "lat": -9.70322,
     "lon": -35.79874,
     "data": "16/10/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -14915,6 +15437,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.733894,
+    "lon": -35.832944,
+    "data": "16/11/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Marechal Deodoro",
     "lat": -9.733894,
     "lon": -35.832944,
@@ -15203,6 +15734,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Palmeira dos Índios",
+    "lat": -9.4182,
+    "lon": -36.63144,
+    "data": "17/06/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Palmeira dos Índios",
     "lat": -9.4182,
     "lon": -36.63144,
@@ -15333,7 +15873,7 @@
     "lat": -9.58227,
     "lon": -35.7186,
     "data": "17/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -15342,7 +15882,7 @@
     "lat": -9.58227,
     "lon": -35.7186,
     "data": "17/11/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -15747,7 +16287,7 @@
     "lat": -9.614536,
     "lon": -35.720364,
     "data": "18/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -15756,7 +16296,7 @@
     "lat": -9.614536,
     "lon": -35.720364,
     "data": "18/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -15789,8 +16329,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Marechal Deodoro",
-    "lat": -9.69611,
-    "lon": -35.78583,
+    "lat": -9.69632,
+    "lon": -35.7861,
     "data": "18/07/2002",
     "nova": false
   },
@@ -15798,8 +16338,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Marechal Deodoro",
-    "lat": -9.69611,
-    "lon": -35.78583,
+    "lat": -9.69632,
+    "lon": -35.7861,
     "data": "18/07/2002",
     "nova": false
   },
@@ -15807,8 +16347,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Marechal Deodoro",
-    "lat": -9.69611,
-    "lon": -35.78583,
+    "lat": -9.69632,
+    "lon": -35.7861,
+    "data": "18/07/2002",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.69632,
+    "lon": -35.7861,
     "data": "18/07/2002",
     "nova": false
   },
@@ -15852,8 +16401,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Rio Largo",
-    "lat": -9.4975,
-    "lon": -35.81417,
+    "lat": -9.49762,
+    "lon": -35.81421,
     "data": "18/09/2017",
     "nova": false
   },
@@ -15861,8 +16410,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Rio Largo",
-    "lat": -9.4975,
-    "lon": -35.81417,
+    "lat": -9.49762,
+    "lon": -35.81421,
+    "data": "18/09/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Rio Largo",
+    "lat": -9.49762,
+    "lon": -35.81421,
     "data": "18/09/2017",
     "nova": false
   },
@@ -15954,7 +16512,7 @@
     "lat": -9.00269,
     "lon": -35.22028,
     "data": "18/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -15963,7 +16521,16 @@
     "lat": -9.00269,
     "lon": -35.22028,
     "data": "18/09/2025",
-    "nova": true
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maragogi",
+    "lat": -9.00269,
+    "lon": -35.22028,
+    "data": "18/09/2025",
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -15972,7 +16539,7 @@
     "lat": -9.53381,
     "lon": -37.52143,
     "data": "18/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -15981,7 +16548,7 @@
     "lat": -9.53381,
     "lon": -37.52143,
     "data": "18/09/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -17345,42 +17912,6 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
-    "municipio": "Maragogi",
-    "lat": -9.00877,
-    "lon": -35.2218,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Maragogi",
-    "lat": -9.00877,
-    "lon": -35.2218,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "Maragogi",
-    "lat": -9.00877,
-    "lon": -35.2218,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "5G",
-    "municipio": "Maragogi",
-    "lat": -9.00877,
-    "lon": -35.2218,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
     "municipio": "Marechal Deodoro",
     "lat": -9.76886,
     "lon": -35.8413,
@@ -17413,6 +17944,15 @@
     "lon": -35.8413,
     "data": "19/11/1999",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Arapiraca",
+    "lat": -9.70277,
+    "lon": -36.68805,
+    "data": "19/11/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -18082,6 +18622,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.78111,
+    "lon": -36.09361,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Teotônio Vilela",
     "lat": -9.9095,
@@ -18200,6 +18749,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.77845,
+    "lon": -36.10168,
+    "data": "20/04/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "São Miguel dos Campos",
     "lat": -9.77845,
     "lon": -36.10168,
@@ -18432,6 +18990,60 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.565077,
+    "lon": -35.646034,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.543601,
+    "lon": -35.622464,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.565077,
+    "lon": -35.646034,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.543601,
+    "lon": -35.622464,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "São Miguel dos Milagres",
+    "lat": -9.25372,
+    "lon": -35.35923,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Miguel dos Milagres",
+    "lat": -9.25372,
+    "lon": -35.35923,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Arapiraca",
@@ -18473,6 +19085,15 @@
     "municipio": "Arapiraca",
     "lat": -9.641267,
     "lon": -36.680303,
+    "data": "20/08/2013",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Arapiraca",
+    "lat": -9.7846,
+    "lon": -36.654747,
     "data": "20/08/2013",
     "nova": false
   },
@@ -19117,6 +19738,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.71916,
+    "lon": -35.8962,
+    "data": "21/02/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Matriz de Camaragibe",
     "lat": -9.14596,
@@ -19303,6 +19933,42 @@
     "lon": -36.54665,
     "data": "21/05/2025",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.55921,
+    "lon": -35.73036,
+    "data": "21/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.55921,
+    "lon": -35.73036,
+    "data": "21/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Maragogi",
+    "lat": -8.92137,
+    "lon": -35.1627,
+    "data": "21/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maragogi",
+    "lat": -8.92137,
+    "lon": -35.1627,
+    "data": "21/05/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -21144,8 +21810,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Craíbas",
-    "lat": -9.61556,
-    "lon": -36.76778,
+    "lat": -9.615556,
+    "lon": -36.767778,
     "data": "21/06/2011",
     "nova": false
   },
@@ -21153,8 +21819,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Craíbas",
-    "lat": -9.61556,
-    "lon": -36.76778,
+    "lat": -9.615556,
+    "lon": -36.767778,
     "data": "21/06/2011",
     "nova": false
   },
@@ -21162,8 +21828,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Craíbas",
-    "lat": -9.61556,
-    "lon": -36.76778,
+    "lat": -9.615556,
+    "lon": -36.767778,
     "data": "21/06/2011",
     "nova": false
   },
@@ -21422,6 +22088,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Penedo",
+    "lat": -10.281139,
+    "lon": -36.557528,
+    "data": "21/06/2011",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Penedo",
     "lat": -10.281139,
     "lon": -36.557528,
@@ -21589,6 +22264,33 @@
     "lon": -36.223361,
     "data": "21/06/2022",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Arapiraca",
+    "lat": -9.80016,
+    "lon": -36.62556,
+    "data": "21/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Arapiraca",
+    "lat": -9.80016,
+    "lon": -36.62556,
+    "data": "21/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Arapiraca",
+    "lat": -9.80016,
+    "lon": -36.62556,
+    "data": "21/07/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -22284,13 +22986,31 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Arapiraca",
+    "lat": -9.72337,
+    "lon": -36.69241,
+    "data": "22/06/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Arapiraca",
+    "lat": -9.72337,
+    "lon": -36.69241,
+    "data": "22/06/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
     "lat": -9.58825,
     "lon": -35.668472,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -22299,7 +23019,7 @@
     "lat": -9.58825,
     "lon": -35.668472,
     "data": "22/07/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -22484,6 +23204,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "União dos Palmares",
+    "lat": -9.1611,
+    "lon": -36.02747,
+    "data": "22/11/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "União dos Palmares",
     "lat": -9.1611,
     "lon": -36.02747,
@@ -24526,6 +25255,42 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maragogi",
+    "lat": -8.98218,
+    "lon": -35.19458,
+    "data": "26/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maragogi",
+    "lat": -8.98218,
+    "lon": -35.19458,
+    "data": "26/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.78525,
+    "lon": -36.10404,
+    "data": "26/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.78525,
+    "lon": -36.10404,
+    "data": "26/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Santana do Ipanema",
     "lat": -9.36661,
@@ -24590,6 +25355,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Maragogi",
+    "lat": -9.05972,
+    "lon": -35.2406,
+    "data": "26/06/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Maragogi",
     "lat": -9.05972,
     "lon": -35.2406,
@@ -25760,65 +26534,47 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
-    "municipio": "Maragogi",
-    "lat": -9.01845,
-    "lon": -35.22574,
+    "municipio": "São Brás",
+    "lat": -10.12193,
+    "lon": -36.89786,
     "data": "27/04/2009",
     "nova": false
   },
   {
     "operadora": "Claro",
     "tecnologia": "3G",
-    "municipio": "Maragogi",
-    "lat": -9.01845,
-    "lon": -35.22574,
+    "municipio": "São Brás",
+    "lat": -10.12193,
+    "lon": -36.89786,
     "data": "27/04/2009",
     "nova": false
   },
   {
     "operadora": "Claro",
     "tecnologia": "4G",
-    "municipio": "Maragogi",
-    "lat": -9.01845,
-    "lon": -35.22574,
+    "municipio": "São Brás",
+    "lat": -10.12193,
+    "lon": -36.89786,
     "data": "27/04/2009",
     "nova": false
   },
   {
-    "operadora": "Claro",
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.736808,
+    "lon": -35.890878,
+    "data": "27/04/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "5G",
-    "municipio": "Maragogi",
-    "lat": -9.01845,
-    "lon": -35.22574,
-    "data": "27/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "São Brás",
-    "lat": -10.12193,
-    "lon": -36.89786,
-    "data": "27/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "São Brás",
-    "lat": -10.12193,
-    "lon": -36.89786,
-    "data": "27/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "São Brás",
-    "lat": -10.12193,
-    "lon": -36.89786,
-    "data": "27/04/2009",
-    "nova": false
+    "municipio": "Marechal Deodoro",
+    "lat": -9.736808,
+    "lon": -35.890878,
+    "data": "27/04/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -25895,6 +26651,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.78026,
+    "lon": -36.09476,
+    "data": "27/07/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "São Miguel dos Campos",
     "lat": -9.78026,
     "lon": -36.09476,
@@ -27274,7 +28039,7 @@
     "tecnologia": "2G",
     "municipio": "Arapiraca",
     "lat": -9.75,
-    "lon": -36.67194,
+    "lon": -36.671944,
     "data": "28/12/2010",
     "nova": false
   },
@@ -27301,7 +28066,7 @@
     "tecnologia": "3G",
     "municipio": "Arapiraca",
     "lat": -9.75,
-    "lon": -36.67194,
+    "lon": -36.671944,
     "data": "28/12/2010",
     "nova": false
   },
@@ -27328,7 +28093,7 @@
     "tecnologia": "4G",
     "municipio": "Arapiraca",
     "lat": -9.75,
-    "lon": -36.67194,
+    "lon": -36.671944,
     "data": "28/12/2010",
     "nova": false
   },
@@ -27346,7 +28111,7 @@
     "tecnologia": "5G",
     "municipio": "Arapiraca",
     "lat": -9.75,
-    "lon": -36.67194,
+    "lon": -36.671944,
     "data": "28/12/2010",
     "nova": false
   },
@@ -27711,6 +28476,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Teotônio Vilela",
+    "lat": -9.911389,
+    "lon": -36.361667,
+    "data": "28/12/2010",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Chã Preta",
@@ -27748,6 +28522,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Piranhas",
+    "lat": -9.60861,
+    "lon": -37.76111,
+    "data": "28/12/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Santa Luzia do Norte",
     "lat": -9.59972,
@@ -27857,6 +28640,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Rio Largo",
+    "lat": -9.47793,
+    "lon": -35.85325,
+    "data": "29/03/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Rio Largo",
     "lat": -9.47793,
     "lon": -35.85325,
@@ -28362,8 +29154,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Batalha",
-    "lat": -9.67389,
-    "lon": -37.13058,
+    "lat": -9.673889,
+    "lon": -37.130583,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28371,8 +29163,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Batalha",
-    "lat": -9.67389,
-    "lon": -37.13058,
+    "lat": -9.673889,
+    "lon": -37.130583,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28578,8 +29370,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.644722,
-    "lon": -35.737778,
+    "lat": -9.644869,
+    "lon": -35.726961,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28587,8 +29379,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.64402,
-    "lon": -35.72833,
+    "lat": -9.644722,
+    "lon": -35.737778,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28758,8 +29550,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.644722,
-    "lon": -35.737778,
+    "lat": -9.644869,
+    "lon": -35.726961,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28767,8 +29559,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.64402,
-    "lon": -35.72833,
+    "lat": -9.644722,
+    "lon": -35.737778,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28938,8 +29730,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.644722,
-    "lon": -35.737778,
+    "lat": -9.644869,
+    "lon": -35.726961,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28947,8 +29739,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.64402,
-    "lon": -35.72833,
+    "lat": -9.644722,
+    "lon": -35.737778,
     "data": "29/10/1999",
     "nova": false
   },
@@ -29118,8 +29910,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Maceió",
-    "lat": -9.644722,
-    "lon": -35.737778,
+    "lat": -9.644869,
+    "lon": -35.726961,
     "data": "29/10/1999",
     "nova": false
   },
@@ -29127,8 +29919,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Maceió",
-    "lat": -9.64402,
-    "lon": -35.72833,
+    "lat": -9.644722,
+    "lon": -35.737778,
     "data": "29/10/1999",
     "nova": false
   },
@@ -29379,8 +30171,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Monteirópolis",
-    "lat": -9.59611,
-    "lon": -37.29556,
+    "lat": -9.596111,
+    "lon": -37.295583,
     "data": "29/10/1999",
     "nova": false
   },
@@ -29388,8 +30180,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Monteirópolis",
-    "lat": -9.59611,
-    "lon": -37.29556,
+    "lat": -9.596111,
+    "lon": -37.295583,
     "data": "29/10/1999",
     "nova": false
   },
@@ -29397,8 +30189,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Monteirópolis",
-    "lat": -9.59611,
-    "lon": -37.29556,
+    "lat": -9.596111,
+    "lon": -37.295583,
     "data": "29/10/1999",
     "nova": false
   },
@@ -29806,6 +30598,33 @@
     "lon": -37.32628,
     "data": "29/10/2018",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Maragogi",
+    "lat": -9.002694,
+    "lon": -35.220278,
+    "data": "29/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Marechal Deodoro",
+    "lat": -9.750329,
+    "lon": -35.87919,
+    "data": "29/10/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Paripueira",
+    "lat": -9.452728,
+    "lon": -35.53556,
+    "data": "29/10/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -29838,8 +30657,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Atalaia",
-    "lat": -9.513289,
-    "lon": -36.011403,
+    "lat": -9.513288,
+    "lon": -36.011402,
     "data": "29/11/2024",
     "nova": false
   },
@@ -29847,8 +30666,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Atalaia",
-    "lat": -9.513289,
-    "lon": -36.011403,
+    "lat": -9.513288,
+    "lon": -36.011402,
+    "data": "29/11/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Atalaia",
+    "lat": -9.513288,
+    "lon": -36.011402,
     "data": "29/11/2024",
     "nova": false
   },
@@ -30372,7 +31200,7 @@
     "lat": -9.65339,
     "lon": -35.71628,
     "data": "30/05/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -30381,7 +31209,7 @@
     "lat": -9.65339,
     "lon": -35.71628,
     "data": "30/05/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30390,7 +31218,7 @@
     "lat": -9.5804,
     "lon": -35.80259,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30399,7 +31227,7 @@
     "lat": -9.5804,
     "lon": -35.80259,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30408,7 +31236,7 @@
     "lat": -9.57649,
     "lon": -35.66127,
     "data": "30/06/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -30547,6 +31375,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Palmeira dos Índios",
+    "lat": -9.40962,
+    "lon": -36.6365,
+    "data": "30/11/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Penedo",
     "lat": -10.2851,
@@ -30593,6 +31430,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "São Miguel dos Campos",
+    "lat": -9.78964,
+    "lon": -36.105,
+    "data": "30/11/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "São Miguel dos Campos",
     "lat": -9.78964,
     "lon": -36.105,
