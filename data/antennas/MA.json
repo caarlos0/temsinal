@@ -334,6 +334,42 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Bom Jesus das Selvas",
+    "lat": -4.572836,
+    "lon": -46.901633,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Olho d'Água das Cunhãs",
+    "lat": -4.009811,
+    "lon": -45.112781,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Presidente Dutra",
+    "lat": -5.268436,
+    "lon": -44.392088,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "São Mateus do Maranhão",
+    "lat": -4.11512,
+    "lon": -44.46899,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Penalva",
     "lat": -3.28972,
@@ -2178,6 +2214,33 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São José de Ribamar",
+    "lat": -2.54566,
+    "lon": -44.07091,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São José de Ribamar",
+    "lat": -2.47257,
+    "lon": -44.19652,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "São José de Ribamar",
+    "lat": -2.54566,
+    "lon": -44.07091,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Coroatá",
@@ -3558,8 +3621,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "São Domingos do Maranhão",
-    "lat": -5.582611,
-    "lon": -44.380528,
+    "lat": -5.582556,
+    "lon": -44.380556,
     "data": "03/09/2018",
     "nova": false
   },
@@ -3567,8 +3630,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Domingos do Maranhão",
-    "lat": -5.582611,
-    "lon": -44.380528,
+    "lat": -5.582556,
+    "lon": -44.380556,
+    "data": "03/09/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "São Domingos do Maranhão",
+    "lat": -5.582556,
+    "lon": -44.380556,
     "data": "03/09/2018",
     "nova": false
   },
@@ -12867,7 +12939,7 @@
     "lat": -3.639481,
     "lon": -44.7526,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -12876,7 +12948,7 @@
     "lat": -2.422417,
     "lon": -45.146222,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -12885,7 +12957,7 @@
     "lat": -2.863897,
     "lon": -43.307685,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -12894,7 +12966,7 @@
     "lat": -2.42355,
     "lon": -43.33321,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -12903,7 +12975,7 @@
     "lat": -3.111417,
     "lon": -45.11525,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -12912,7 +12984,7 @@
     "lat": -3.196125,
     "lon": -45.648936,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -16977,15 +17049,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.5445,
-    "lon": -44.225694,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.536863,
     "lon": -44.328485,
     "data": "12/12/2024",
@@ -17006,6 +17069,15 @@
     "municipio": "São Luís",
     "lat": -2.50275,
     "lon": -44.231889,
+    "data": "12/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São Luís",
+    "lat": -2.490647,
+    "lon": -44.304064,
     "data": "12/12/2024",
     "nova": false
   },
@@ -17076,15 +17148,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
-    "lat": -2.5445,
-    "lon": -44.225694,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "São Luís",
     "lat": -2.536863,
     "lon": -44.328485,
     "data": "12/12/2024",
@@ -17105,6 +17168,15 @@
     "municipio": "São Luís",
     "lat": -2.50275,
     "lon": -44.231889,
+    "data": "12/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
+    "lat": -2.490647,
+    "lon": -44.304064,
     "data": "12/12/2024",
     "nova": false
   },
@@ -23583,8 +23655,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Coroatá",
-    "lat": -4.12778,
-    "lon": -44.12611,
+    "lat": -4.127944,
+    "lon": -44.126167,
     "data": "17/08/2004",
     "nova": false
   },
@@ -23592,8 +23664,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Coroatá",
-    "lat": -4.12778,
-    "lon": -44.12611,
+    "lat": -4.127944,
+    "lon": -44.126167,
     "data": "17/08/2004",
     "nova": false
   },
@@ -23601,8 +23673,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Coroatá",
-    "lat": -4.12778,
-    "lon": -44.12611,
+    "lat": -4.127944,
+    "lon": -44.126167,
+    "data": "17/08/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Coroatá",
+    "lat": -4.127944,
+    "lon": -44.126167,
     "data": "17/08/2004",
     "nova": false
   },
@@ -24826,7 +24907,7 @@
     "tecnologia": "2G",
     "municipio": "Pedreiras",
     "lat": -4.574,
-    "lon": -44.60269,
+    "lon": -44.602694,
     "data": "17/12/2002",
     "nova": false
   },
@@ -24835,7 +24916,7 @@
     "tecnologia": "3G",
     "municipio": "Pedreiras",
     "lat": -4.574,
-    "lon": -44.60269,
+    "lon": -44.602694,
     "data": "17/12/2002",
     "nova": false
   },
@@ -24844,7 +24925,16 @@
     "tecnologia": "4G",
     "municipio": "Pedreiras",
     "lat": -4.574,
-    "lon": -44.60269,
+    "lon": -44.602694,
+    "data": "17/12/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Pedreiras",
+    "lat": -4.574,
+    "lon": -44.602694,
     "data": "17/12/2002",
     "nova": false
   },
@@ -32366,6 +32456,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Barão de Grajaú",
+    "lat": -6.75131,
+    "lon": -43.02392,
+    "data": "21/10/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Barão de Grajaú",
     "lat": -6.75131,
     "lon": -43.02392,
@@ -44607,8 +44706,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Grajaú",
-    "lat": -5.82536,
-    "lon": -46.15203,
+    "lat": -5.825361,
+    "lon": -46.152028,
     "data": "28/07/2004",
     "nova": false
   },
@@ -44616,8 +44715,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Grajaú",
-    "lat": -5.82536,
-    "lon": -46.15203,
+    "lat": -5.825361,
+    "lon": -46.152028,
     "data": "28/07/2004",
     "nova": false
   },
@@ -44625,8 +44724,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Grajaú",
-    "lat": -5.82536,
-    "lon": -46.15203,
+    "lat": -5.825361,
+    "lon": -46.152028,
+    "data": "28/07/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Grajaú",
+    "lat": -5.825361,
+    "lon": -46.152028,
     "data": "28/07/2004",
     "nova": false
   },
@@ -47927,6 +48035,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Vitória do Mearim",
+    "lat": -3.459444,
+    "lon": -44.868139,
+    "data": "30/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Vitória do Mearim",
     "lat": -3.459444,
     "lon": -44.868139,

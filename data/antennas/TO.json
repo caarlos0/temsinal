@@ -9084,6 +9084,15 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Palmas",
+    "lat": -10.244583,
+    "lon": -48.329944,
+    "data": "15/05/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Palmas",
     "lat": -10.223167,
     "lon": -48.346583,
     "data": "15/05/2015",

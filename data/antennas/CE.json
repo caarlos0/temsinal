@@ -2152,6 +2152,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Juazeiro do Norte",
+    "lat": -7.22351,
+    "lon": -39.32471,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Juazeiro do Norte",
+    "lat": -7.22351,
+    "lon": -39.32471,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Amontada",
     "lat": -3.37056,
@@ -3490,6 +3508,24 @@
     "lon": -40.1575,
     "data": "02/12/2019",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Caucaia",
+    "lat": -3.74758,
+    "lon": -38.94991,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Caucaia",
+    "lat": -3.74758,
+    "lon": -38.94991,
+    "data": "02/12/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -7554,8 +7590,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "São Gonçalo do Amarante",
-    "lat": -3.67417,
-    "lon": -39.11694,
+    "lat": -3.67471,
+    "lon": -39.11733,
     "data": "05/03/2001",
     "nova": false
   },
@@ -7572,8 +7608,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "São Gonçalo do Amarante",
-    "lat": -3.67417,
-    "lon": -39.11694,
+    "lat": -3.67471,
+    "lon": -39.11733,
     "data": "05/03/2001",
     "nova": false
   },
@@ -7590,8 +7626,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "São Gonçalo do Amarante",
-    "lat": -3.67417,
-    "lon": -39.11694,
+    "lat": -3.67471,
+    "lon": -39.11733,
     "data": "05/03/2001",
     "nova": false
   },
@@ -14034,8 +14070,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Aquiraz",
-    "lat": -3.9256,
-    "lon": -38.4536,
+    "lat": -3.92575,
+    "lon": -38.4537,
     "data": "08/10/2008",
     "nova": false
   },
@@ -14052,8 +14088,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Aquiraz",
-    "lat": -3.9256,
-    "lon": -38.4536,
+    "lat": -3.92575,
+    "lon": -38.4537,
     "data": "08/10/2008",
     "nova": false
   },
@@ -14079,8 +14115,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Aquiraz",
-    "lat": -3.9256,
-    "lon": -38.4536,
+    "lat": -3.92575,
+    "lon": -38.4537,
     "data": "08/10/2008",
     "nova": false
   },
@@ -14090,6 +14126,15 @@
     "municipio": "Aquiraz",
     "lat": -3.96069,
     "lon": -38.47441,
+    "data": "08/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Aquiraz",
+    "lat": -3.92575,
+    "lon": -38.4537,
     "data": "08/10/2008",
     "nova": false
   },
@@ -14393,6 +14438,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Aquiraz",
+    "lat": -3.963103,
+    "lon": -38.471953,
+    "data": "08/10/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Aquiraz",
     "lat": -3.963103,
     "lon": -38.471953,
@@ -25266,8 +25320,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Santa Quitéria",
-    "lat": -4.33167,
-    "lon": -40.15528,
+    "lat": -4.331694,
+    "lon": -40.155278,
     "data": "12/11/1999",
     "nova": false
   },
@@ -25275,8 +25329,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Santa Quitéria",
-    "lat": -4.33167,
-    "lon": -40.15528,
+    "lat": -4.331694,
+    "lon": -40.155278,
     "data": "12/11/1999",
     "nova": false
   },
@@ -25284,8 +25338,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Santa Quitéria",
-    "lat": -4.33167,
-    "lon": -40.15528,
+    "lat": -4.331694,
+    "lon": -40.155278,
+    "data": "12/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Santa Quitéria",
+    "lat": -4.331694,
+    "lon": -40.155278,
     "data": "12/11/1999",
     "nova": false
   },
@@ -71119,6 +71182,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Amontada",
+    "lat": -3.002167,
+    "lon": -39.697,
+    "data": "24/11/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Arneiroz",
     "lat": -6.325222,
@@ -71636,6 +71708,33 @@
     "municipio": "Camocim",
     "lat": -2.93228,
     "lon": -40.85857,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Maranguape",
+    "lat": -3.89034,
+    "lon": -38.68588,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Maranguape",
+    "lat": -3.89034,
+    "lon": -38.68588,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Maranguape",
+    "lat": -3.89034,
+    "lon": -38.68588,
     "data": "24/11/2026",
     "nova": true
   },
@@ -75751,6 +75850,51 @@
     "lon": -38.490673,
     "data": "26/11/2024",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Fortaleza",
+    "lat": -3.8742,
+    "lon": -38.51122,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Fortaleza",
+    "lat": -3.8742,
+    "lon": -38.51122,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Fortaleza",
+    "lat": -3.8742,
+    "lon": -38.51122,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Pedra Branca",
+    "lat": -5.52729,
+    "lon": -39.59949,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Pedra Branca",
+    "lat": -5.52729,
+    "lon": -39.59949,
+    "data": "26/11/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -87773,15 +87917,6 @@
     "municipio": "Moraújo",
     "lat": -3.4672,
     "lon": -40.679,
-    "data": "30/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Morrinhos",
-    "lat": -3.21554,
-    "lon": -40.122,
     "data": "30/07/2009",
     "nova": false
   },

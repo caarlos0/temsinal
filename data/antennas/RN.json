@@ -568,7 +568,25 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "São José de Mipibu",
+    "lat": -6.03428,
+    "lon": -35.24822,
+    "data": "01/07/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "São José de Mipibu",
+    "lat": -6.03428,
+    "lon": -35.24822,
+    "data": "01/07/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "São José de Mipibu",
     "lat": -6.03428,
     "lon": -35.24822,
@@ -2824,6 +2842,15 @@
     "lon": -35.205833,
     "data": "04/11/2026",
     "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Caraúbas",
+    "lat": -5.74161,
+    "lon": -37.51372,
+    "data": "04/12/2015",
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -18345,8 +18372,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Rio do Fogo",
-    "lat": -5.288908,
-    "lon": -35.392783,
+    "lat": -5.288916,
+    "lon": -35.392777,
     "data": "19/04/2000",
     "nova": false
   },
@@ -18354,8 +18381,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Rio do Fogo",
-    "lat": -5.288908,
-    "lon": -35.392783,
+    "lat": -5.288916,
+    "lon": -35.392777,
     "data": "19/04/2000",
     "nova": false
   },
@@ -18363,8 +18390,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Rio do Fogo",
-    "lat": -5.288908,
-    "lon": -35.392783,
+    "lat": -5.288916,
+    "lon": -35.392777,
     "data": "19/04/2000",
     "nova": false
   },
@@ -24679,6 +24706,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Macaíba",
+    "lat": -5.87971,
+    "lon": -35.2935,
+    "data": "21/02/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Natal",
     "lat": -5.87188,
@@ -30969,6 +31005,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Cerro Corá",
+    "lat": -6.03736,
+    "lon": -36.42261,
+    "data": "27/01/2012",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Mossoró",
@@ -31260,8 +31305,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Baía Formosa",
-    "lat": -6.36972,
-    "lon": -35.00306,
+    "lat": -6.369778,
+    "lon": -35.00325,
     "data": "27/04/2006",
     "nova": false
   },
@@ -31269,8 +31314,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Baía Formosa",
-    "lat": -6.36972,
-    "lon": -35.00306,
+    "lat": -6.369778,
+    "lon": -35.00325,
     "data": "27/04/2006",
     "nova": false
   },
@@ -31278,8 +31323,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Baía Formosa",
-    "lat": -6.36972,
-    "lon": -35.00306,
+    "lat": -6.369778,
+    "lon": -35.00325,
     "data": "27/04/2006",
     "nova": false
   },
@@ -32056,6 +32101,24 @@
     "lon": -35.17194,
     "data": "27/11/2018",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Extremoz",
+    "lat": -5.69198,
+    "lon": -35.28931,
+    "data": "27/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Macaíba",
+    "lat": -5.851783,
+    "lon": -35.314834,
+    "data": "27/11/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",

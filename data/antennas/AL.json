@@ -1314,6 +1314,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Junqueiro",
+    "lat": -9.81395,
+    "lon": -36.446869,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Maragogi",
@@ -5779,6 +5788,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "União dos Palmares",
+    "lat": -9.154417,
+    "lon": -36.031417,
+    "data": "05/08/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Santana do Mundaú",
     "lat": -9.175611,
@@ -7464,8 +7482,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Girau do Ponciano",
-    "lat": -9.883322,
-    "lon": -36.833611,
+    "lat": -9.883333,
+    "lon": -36.834194,
     "data": "08/12/1999",
     "nova": false
   },
@@ -7473,8 +7491,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Girau do Ponciano",
-    "lat": -9.883322,
-    "lon": -36.833611,
+    "lat": -9.883333,
+    "lon": -36.834194,
+    "data": "08/12/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Girau do Ponciano",
+    "lat": -9.883333,
+    "lon": -36.834194,
     "data": "08/12/1999",
     "nova": false
   },
@@ -15752,6 +15779,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Arapiraca",
+    "lat": -9.739222,
+    "lon": -36.687444,
+    "data": "17/07/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Arapiraca",
     "lat": -9.739222,
     "lon": -36.687444,
@@ -24068,6 +24104,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Pilar",
+    "lat": -9.589583,
+    "lon": -35.95675,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Pilar",
     "lat": -9.589583,
     "lon": -35.95675,

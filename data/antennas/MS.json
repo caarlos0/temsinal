@@ -57,15 +57,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ponta Porã",
-    "lat": -22.55582,
-    "lon": -55.71462,
-    "data": "01/02/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ponta Porã",
     "lat": -22.551722,
     "lon": -55.712944,
     "data": "01/02/2024",
@@ -3350,6 +3341,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Amambai",
+    "lat": -23.10196,
+    "lon": -55.22794,
+    "data": "05/01/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Amambai",
     "lat": -23.10196,
     "lon": -55.22794,
@@ -17328,7 +17328,16 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Campo Grande",
-    "lat": -20.3811,
+    "lat": -20.381111,
+    "lon": -54.566,
+    "data": "17/01/2020",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Campo Grande",
+    "lat": -20.381111,
     "lon": -54.566,
     "data": "17/01/2020",
     "nova": false
@@ -20297,6 +20306,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Três Lagoas",
+    "lat": -20.811,
+    "lon": -51.72221,
+    "data": "19/05/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Três Lagoas",
     "lat": -20.811,
     "lon": -51.72221,
@@ -25617,8 +25635,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Campo Grande",
-    "lat": -20.424861,
-    "lon": -54.603194,
+    "lat": -20.425027,
+    "lon": -54.602888,
+    "data": "24/05/2021",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Campo Grande",
+    "lat": -20.425027,
+    "lon": -54.602888,
     "data": "24/05/2021",
     "nova": false
   },
@@ -29146,7 +29173,7 @@
     "tecnologia": "2G",
     "municipio": "Campo Grande",
     "lat": -20.419722,
-    "lon": -54.640528,
+    "lon": -54.640527,
     "data": "27/10/2004",
     "nova": false
   },
@@ -29173,7 +29200,7 @@
     "tecnologia": "3G",
     "municipio": "Campo Grande",
     "lat": -20.419722,
-    "lon": -54.640528,
+    "lon": -54.640527,
     "data": "27/10/2004",
     "nova": false
   },
@@ -29209,7 +29236,7 @@
     "tecnologia": "4G",
     "municipio": "Campo Grande",
     "lat": -20.419722,
-    "lon": -54.640528,
+    "lon": -54.640527,
     "data": "27/10/2004",
     "nova": false
   },
@@ -29237,6 +29264,15 @@
     "municipio": "Campo Grande",
     "lat": -20.431556,
     "lon": -54.602139,
+    "data": "27/10/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Campo Grande",
+    "lat": -20.419722,
+    "lon": -54.640527,
     "data": "27/10/2004",
     "nova": false
   },
@@ -29862,6 +29898,24 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Campo Grande",
+    "lat": -20.949594,
+    "lon": -54.1138,
+    "data": "27/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Ponta Porã",
+    "lat": -22.518338,
+    "lon": -55.712144,
+    "data": "27/11/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Campo Grande",
@@ -30164,6 +30218,15 @@
     "municipio": "Campo Grande",
     "lat": -20.47077,
     "lon": -54.5446,
+    "data": "28/01/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Campo Grande",
+    "lat": -20.45862,
+    "lon": -54.71211,
     "data": "28/01/2011",
     "nova": false
   },

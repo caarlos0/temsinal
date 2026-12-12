@@ -487,6 +487,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Iraceminha",
+    "lat": -26.82444,
+    "lon": -53.27389,
+    "data": "01/07/2008",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itajaí",
     "lat": -26.907222,
@@ -633,8 +642,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "São Francisco do Sul",
-    "lat": -26.250278,
-    "lon": -48.626667,
+    "lat": -26.250411,
+    "lon": -48.626648,
     "data": "01/07/2008",
     "nova": false
   },
@@ -642,8 +651,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "São Francisco do Sul",
-    "lat": -26.250278,
-    "lon": -48.626667,
+    "lat": -26.250411,
+    "lon": -48.626648,
     "data": "01/07/2008",
     "nova": false
   },
@@ -651,8 +660,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Francisco do Sul",
-    "lat": -26.250278,
-    "lon": -48.626667,
+    "lat": -26.250411,
+    "lon": -48.626648,
     "data": "01/07/2008",
     "nova": false
   },
@@ -21898,6 +21907,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Camboriú",
+    "lat": -27.068611,
+    "lon": -48.702583,
+    "data": "06/12/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Concórdia",
     "lat": -27.221639,
@@ -24312,8 +24330,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Palhoça",
-    "lat": -27.641889,
-    "lon": -48.715444,
+    "lat": -27.641943,
+    "lon": -48.71532,
     "data": "07/12/2016",
     "nova": false
   },
@@ -24339,8 +24357,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Palhoça",
-    "lat": -27.641889,
-    "lon": -48.715444,
+    "lat": -27.641943,
+    "lon": -48.71532,
     "data": "07/12/2016",
     "nova": false
   },
@@ -24350,6 +24368,15 @@
     "municipio": "Palhoça",
     "lat": -27.629667,
     "lon": -48.664333,
+    "data": "07/12/2016",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Palhoça",
+    "lat": -27.641943,
+    "lon": -48.71532,
     "data": "07/12/2016",
     "nova": false
   },
@@ -44155,6 +44182,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Joinville",
+    "lat": -26.25251,
+    "lon": -48.87406,
+    "data": "13/03/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Treze de Maio",
     "lat": -28.55851,
@@ -50346,6 +50382,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Palhoça",
+    "lat": -27.67472,
+    "lon": -48.67417,
+    "data": "14/07/2020",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Balneário Camboriú",
@@ -52302,8 +52347,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Imbituba",
-    "lat": -28.26639,
-    "lon": -48.69389,
+    "lat": -28.266469,
+    "lon": -48.694108,
     "data": "15/05/2017",
     "nova": false
   },
@@ -52320,8 +52365,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Imbituba",
-    "lat": -28.26639,
-    "lon": -48.69389,
+    "lat": -28.266469,
+    "lon": -48.694108,
     "data": "15/05/2017",
     "nova": false
   },
@@ -56703,8 +56748,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itapema",
-    "lat": -27.137161,
-    "lon": -48.600082,
+    "lat": -27.138622,
+    "lon": -48.594325,
     "data": "16/08/2024",
     "nova": false
   },
@@ -56721,8 +56766,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itapema",
-    "lat": -27.103164,
-    "lon": -48.613781,
+    "lat": -27.103883,
+    "lon": -48.614692,
     "data": "16/08/2024",
     "nova": false
   },
@@ -57376,10 +57421,28 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Dionísio Cerqueira",
+    "lat": -26.29575,
+    "lon": -53.545972,
+    "data": "16/10/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Dionísio Cerqueira",
-    "lat": -26.295811,
-    "lon": -53.546469,
+    "lat": -26.29575,
+    "lon": -53.545972,
+    "data": "16/10/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Dionísio Cerqueira",
+    "lat": -26.29575,
+    "lon": -53.545972,
     "data": "16/10/2015",
     "nova": false
   },
@@ -63714,8 +63777,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itajaí",
-    "lat": -26.911017,
-    "lon": -48.652869,
+    "lat": -26.908797,
+    "lon": -48.654358,
     "data": "18/09/2024",
     "nova": false
   },
@@ -70248,8 +70311,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Balneário Gaivota",
-    "lat": -29.15556,
-    "lon": -49.57889,
+    "lat": -29.153056,
+    "lon": -49.578056,
     "data": "20/09/2002",
     "nova": false
   },
@@ -70257,8 +70320,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Balneário Gaivota",
-    "lat": -29.15556,
-    "lon": -49.57889,
+    "lat": -29.153056,
+    "lon": -49.578056,
     "data": "20/09/2002",
     "nova": false
   },
@@ -70266,8 +70329,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Balneário Gaivota",
-    "lat": -29.15556,
-    "lon": -49.57889,
+    "lat": -29.153056,
+    "lon": -49.578056,
     "data": "20/09/2002",
     "nova": false
   },
@@ -75110,6 +75173,15 @@
     "municipio": "Itajaí",
     "lat": -26.90783,
     "lon": -48.69597,
+    "data": "22/11/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Itajaí",
+    "lat": -26.94947,
+    "lon": -48.63639,
     "data": "22/11/2022",
     "nova": false
   },
@@ -87588,6 +87660,60 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Chapecó",
+    "lat": -27.1031,
+    "lon": -52.61403,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Chapecó",
+    "lat": -27.1031,
+    "lon": -52.61403,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Chapecó",
+    "lat": -27.1031,
+    "lon": -52.61403,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Chapecó",
+    "lat": -27.1031,
+    "lon": -52.61403,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Porto Belo",
+    "lat": -27.20512,
+    "lon": -48.61149,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Porto Belo",
+    "lat": -27.20512,
+    "lon": -48.61149,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Caçador",
@@ -91756,6 +91882,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Planalto Alegre",
+    "lat": -27.064914,
+    "lon": -52.866564,
+    "data": "28/04/2014",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Pouso Redondo",
     "lat": -27.3205,
@@ -93821,24 +93956,6 @@
     "municipio": "Capinzal",
     "lat": -27.38263,
     "lon": -51.6158,
-    "data": "28/06/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Garopaba",
-    "lat": -27.95196,
-    "lon": -48.62995,
-    "data": "28/06/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "Garopaba",
-    "lat": -27.95196,
-    "lon": -48.62995,
     "data": "28/06/2024",
     "nova": false
   },

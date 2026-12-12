@@ -8406,6 +8406,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São Leopoldo",
+    "lat": -29.76102,
+    "lon": -51.11058,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "São Leopoldo",
+    "lat": -29.76102,
+    "lon": -51.11058,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Guaíba",
@@ -10315,15 +10333,6 @@
   },
   {
     "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Taquari",
-    "lat": -29.6208,
-    "lon": -51.786,
-    "data": "03/05/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Taquari",
     "lat": -29.6208,
@@ -10551,8 +10560,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Martinho da Serra",
-    "lat": -29.54177778,
-    "lon": -53.85830556,
+    "lat": -29.541778,
+    "lon": -53.858306,
+    "data": "03/05/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "São Martinho da Serra",
+    "lat": -29.541778,
+    "lon": -53.858306,
     "data": "03/05/2022",
     "nova": false
   },
@@ -10578,8 +10596,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Vista Alegre",
-    "lat": -27.3687,
-    "lon": -53.493119,
+    "lat": -27.368715,
+    "lon": -53.493097,
+    "data": "03/05/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Vista Alegre",
+    "lat": -27.368715,
+    "lon": -53.493097,
     "data": "03/05/2022",
     "nova": false
   },
@@ -15233,6 +15260,33 @@
     "municipio": "Mostardas",
     "lat": -30.880831,
     "lon": -50.713331,
+    "data": "04/09/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Porto Alegre",
+    "lat": -30.058608,
+    "lon": -51.222686,
+    "data": "04/09/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Porto Alegre",
+    "lat": -30.058608,
+    "lon": -51.222686,
+    "data": "04/09/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Porto Alegre",
+    "lat": -30.058608,
+    "lon": -51.222686,
     "data": "04/09/2018",
     "nova": false
   },
@@ -40546,6 +40600,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Lajeado",
+    "lat": -29.45951,
+    "lon": -51.96968,
+    "data": "08/05/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Santa Rosa",
     "lat": -27.85222,
@@ -53268,7 +53331,7 @@
     "lat": -28.37727,
     "lon": -52.15045,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -53277,7 +53340,7 @@
     "lat": -28.37727,
     "lon": -52.15045,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -53286,7 +53349,7 @@
     "lat": -30.03318,
     "lon": -51.19586,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -54317,6 +54380,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Vanini",
+    "lat": -28.474902,
+    "lon": -51.847058,
+    "data": "10/02/2025",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Vanini",
     "lat": -28.474902,
     "lon": -51.847058,
@@ -89670,8 +89742,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Relvado",
-    "lat": -29.110381,
-    "lon": -52.060652,
+    "lat": -29.110448,
+    "lon": -52.060463,
+    "data": "18/05/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Relvado",
+    "lat": -29.110448,
+    "lon": -52.060463,
     "data": "18/05/2022",
     "nova": false
   },
@@ -121069,15 +121150,6 @@
   },
   {
     "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Ijuí",
-    "lat": -28.48894,
-    "lon": -53.83259,
-    "data": "23/04/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Ijuí",
     "lat": -28.48894,
@@ -121926,8 +121998,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Toropi",
-    "lat": -29.479472,
-    "lon": -54.228056,
+    "lat": -29.479705,
+    "lon": -54.227972,
     "data": "23/04/2010",
     "nova": false
   },
@@ -121935,8 +122007,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Toropi",
-    "lat": -29.479472,
-    "lon": -54.228056,
+    "lat": -29.479705,
+    "lon": -54.227972,
+    "data": "23/04/2010",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Toropi",
+    "lat": -29.479705,
+    "lon": -54.227972,
     "data": "23/04/2010",
     "nova": false
   },
@@ -135927,6 +136008,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Taquari",
+    "lat": -29.78008,
+    "lon": -51.85168,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Taquari",
+    "lat": -29.78008,
+    "lon": -51.85168,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Aceguá",
@@ -140780,6 +140879,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Cerro Grande",
+    "lat": -27.610056,
+    "lon": -53.162,
+    "data": "28/03/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Cerro Grande",
     "lat": -27.610056,
     "lon": -53.162,
@@ -148168,6 +148276,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Áurea",
+    "lat": -27.6979,
+    "lon": -52.05313889,
+    "data": "29/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Porto Alegre",
     "lat": -30.082011,
@@ -154190,6 +154307,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Vila Maria",
+    "lat": -28.541944,
+    "lon": -52.153889,
+    "data": "30/08/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Vila Maria",
     "lat": -28.541944,
     "lon": -52.153889,

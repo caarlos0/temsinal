@@ -848,6 +848,24 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
+    "municipio": "Jaru",
+    "lat": -10.47086,
+    "lon": -62.44804,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Jaru",
+    "lat": -10.47086,
+    "lon": -62.44804,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
     "municipio": "Porto Velho",
     "lat": -8.80691,
     "lon": -63.73696,
@@ -905,6 +923,15 @@
     "municipio": "Porto Velho",
     "lat": -8.80691,
     "lon": -63.73696,
+    "data": "03/05/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.78803,
+    "lon": -63.91506,
     "data": "03/05/2011",
     "nova": false
   },
@@ -1208,6 +1235,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.79131,
+    "lon": -63.79563,
+    "data": "04/04/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Porto Velho",
     "lat": -8.79131,
     "lon": -63.79563,
@@ -2278,6 +2314,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Buritis",
+    "lat": -10.2088,
+    "lon": -63.8274,
+    "data": "05/01/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Cerejeiras",
     "lat": -13.1892,
@@ -2588,6 +2633,15 @@
     "municipio": "Porto Velho",
     "lat": -8.73186,
     "lon": -63.913,
+    "data": "05/01/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Porto Velho",
+    "lat": -8.79653,
+    "lon": -63.8249,
     "data": "05/01/2005",
     "nova": false
   },
@@ -15320,6 +15374,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Guajará-Mirim",
+    "lat": -10.768111,
+    "lon": -65.31325,
+    "data": "27/04/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Guajará-Mirim",
     "lat": -10.768111,
     "lon": -65.31325,

@@ -5391,6 +5391,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Castelo",
+    "lat": -20.60546,
+    "lon": -41.20485,
+    "data": "04/01/2001",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Cariacica",
@@ -15324,7 +15333,7 @@
     "lat": -19.907311,
     "lon": -40.894649,
     "data": "10/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -15386,6 +15395,15 @@
     "municipio": "Domingos Martins",
     "lat": -20.38488,
     "lon": -41.03454,
+    "data": "11/01/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Domingos Martins",
+    "lat": -20.3719,
+    "lon": -40.6674,
     "data": "11/01/2000",
     "nova": false
   },
@@ -16728,7 +16746,7 @@
     "lat": -20.258233,
     "lon": -40.244444,
     "data": "11/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -26310,8 +26328,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Guarapari",
-    "lat": -20.65583,
-    "lon": -40.49722,
+    "lat": -20.65618,
+    "lon": -40.49739,
     "data": "15/09/2004",
     "nova": false
   },
@@ -26328,8 +26346,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Guarapari",
-    "lat": -20.65583,
-    "lon": -40.49722,
+    "lat": -20.65618,
+    "lon": -40.49739,
     "data": "15/09/2004",
     "nova": false
   },
@@ -26346,8 +26364,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Guarapari",
-    "lat": -20.65583,
-    "lon": -40.49722,
+    "lat": -20.65618,
+    "lon": -40.49739,
     "data": "15/09/2004",
     "nova": false
   },
@@ -26357,6 +26375,15 @@
     "municipio": "Guarapari",
     "lat": -20.61806,
     "lon": -40.50972,
+    "data": "15/09/2004",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Guarapari",
+    "lat": -20.65618,
+    "lon": -40.49739,
     "data": "15/09/2004",
     "nova": false
   },
@@ -28831,7 +28858,7 @@
     "tecnologia": "2G",
     "municipio": "Cariacica",
     "lat": -20.33408,
-    "lon": -40.42507,
+    "lon": -40.42508,
     "data": "16/12/2004",
     "nova": false
   },
@@ -28849,7 +28876,7 @@
     "tecnologia": "3G",
     "municipio": "Cariacica",
     "lat": -20.33408,
-    "lon": -40.42507,
+    "lon": -40.42508,
     "data": "16/12/2004",
     "nova": false
   },
@@ -28867,7 +28894,7 @@
     "tecnologia": "4G",
     "municipio": "Cariacica",
     "lat": -20.33408,
-    "lon": -40.42507,
+    "lon": -40.42508,
     "data": "16/12/2004",
     "nova": false
   },
@@ -28877,6 +28904,15 @@
     "municipio": "Cariacica",
     "lat": -20.34639,
     "lon": -40.40806,
+    "data": "16/12/2004",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Cariacica",
+    "lat": -20.33408,
+    "lon": -40.42508,
     "data": "16/12/2004",
     "nova": false
   },
@@ -45288,6 +45324,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Aracruz",
+    "lat": -19.79438,
+    "lon": -40.27206,
+    "data": "21/12/2023",
+    "nova": false
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Barra de São Francisco",
@@ -46883,6 +46928,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Cariacica",
+    "lat": -20.26744,
+    "lon": -40.41637,
+    "data": "22/06/2004",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Cariacica",
     "lat": -20.26744,
     "lon": -40.41637,
@@ -51003,6 +51057,33 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Afonso Cláudio",
+    "lat": -20.06273,
+    "lon": -41.10705,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Afonso Cláudio",
+    "lat": -20.06273,
+    "lon": -41.10705,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Afonso Cláudio",
+    "lat": -20.06273,
+    "lon": -41.10705,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Alfredo Chaves",
@@ -51080,6 +51161,33 @@
     "municipio": "Mucurici",
     "lat": -17.982075,
     "lon": -40.396069,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Serra",
+    "lat": -20.17496,
+    "lon": -40.21915,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Serra",
+    "lat": -20.17496,
+    "lon": -40.21915,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Serra",
+    "lat": -20.17496,
+    "lon": -40.21915,
     "data": "24/11/2026",
     "nova": true
   },

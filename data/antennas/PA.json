@@ -651,8 +651,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Mãe do Rio",
-    "lat": -2.05,
-    "lon": -47.55361,
+    "lat": -2.050167,
+    "lon": -47.553694,
     "data": "01/12/2004",
     "nova": false
   },
@@ -660,8 +660,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Mãe do Rio",
-    "lat": -2.05,
-    "lon": -47.55361,
+    "lat": -2.050167,
+    "lon": -47.553694,
     "data": "01/12/2004",
     "nova": false
   },
@@ -669,8 +669,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Mãe do Rio",
-    "lat": -2.05,
-    "lon": -47.55361,
+    "lat": -2.050167,
+    "lon": -47.553694,
+    "data": "01/12/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Mãe do Rio",
+    "lat": -2.050167,
+    "lon": -47.553694,
     "data": "01/12/2004",
     "nova": false
   },
@@ -691,6 +700,87 @@
     "lon": -50.42536,
     "data": "01/12/2025",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Bragança",
+    "lat": -1.124242,
+    "lon": -46.697061,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Brejo Grande do Araguaia",
+    "lat": -5.692021,
+    "lon": -48.195475,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Breu Branco",
+    "lat": -3.65789,
+    "lon": -49.52251,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ourilândia do Norte",
+    "lat": -6.76413,
+    "lon": -50.87637,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Piçarra",
+    "lat": -6.56049,
+    "lon": -48.9234,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santa Izabel do Pará",
+    "lat": -1.421749,
+    "lon": -48.146674,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santa Izabel do Pará",
+    "lat": -1.388515,
+    "lon": -48.148875,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Xinguara",
+    "lat": -7.066389,
+    "lon": -50.019289,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Óbidos",
+    "lat": -1.837867,
+    "lon": -55.641787,
+    "data": "01/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -20805,7 +20895,7 @@
     "lat": -0.62475,
     "lon": -47.54294,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -20814,7 +20904,7 @@
     "lat": -1.0353,
     "lon": -48.18198,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -20823,7 +20913,7 @@
     "lat": -6.72071,
     "lon": -51.59599,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -20832,7 +20922,7 @@
     "lat": -6.72071,
     "lon": -51.59599,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -49665,8 +49755,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Igarapé-Açu",
-    "lat": -1.12917,
-    "lon": -47.62222,
+    "lat": -1.129389,
+    "lon": -47.622222,
     "data": "20/02/2004",
     "nova": false
   },
@@ -49674,8 +49764,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Igarapé-Açu",
-    "lat": -1.12917,
-    "lon": -47.62222,
+    "lat": -1.129389,
+    "lon": -47.622222,
     "data": "20/02/2004",
     "nova": false
   },
@@ -49683,8 +49773,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Igarapé-Açu",
-    "lat": -1.12917,
-    "lon": -47.62222,
+    "lat": -1.129389,
+    "lon": -47.622222,
+    "data": "20/02/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Igarapé-Açu",
+    "lat": -1.129389,
+    "lon": -47.622222,
     "data": "20/02/2004",
     "nova": false
   },
@@ -49844,6 +49943,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "São Miguel do Guamá",
+    "lat": -1.619722,
+    "lon": -47.48275,
+    "data": "20/02/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "São Miguel do Guamá",
     "lat": -1.619722,
     "lon": -47.48275,
@@ -51571,6 +51679,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Santarém",
+    "lat": -2.42222,
+    "lon": -54.71639,
+    "data": "20/10/2003",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Santarém",
     "lat": -2.475056,
@@ -53139,8 +53256,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Afuá",
-    "lat": -0.15944,
-    "lon": -50.39167,
+    "lat": -0.159444,
+    "lon": -50.391666,
     "data": "20/11/2019",
     "nova": false
   },
@@ -53148,8 +53265,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Afuá",
-    "lat": -0.15944,
-    "lon": -50.39167,
+    "lat": -0.159444,
+    "lon": -50.391666,
+    "data": "20/11/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Afuá",
+    "lat": -0.159444,
+    "lon": -50.391666,
     "data": "20/11/2019",
     "nova": false
   },
@@ -55117,6 +55243,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Tomé-Açu",
+    "lat": -2.417806,
+    "lon": -48.152472,
+    "data": "22/03/2006",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Igarapé-Miri",
     "lat": -2.28075,
@@ -56982,8 +57117,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Belém",
-    "lat": -1.30611,
-    "lon": -48.48139,
+    "lat": -1.306306,
+    "lon": -48.481444,
     "data": "23/07/2015",
     "nova": false
   },
@@ -56991,8 +57126,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Belém",
-    "lat": -1.30611,
-    "lon": -48.48139,
+    "lat": -1.306306,
+    "lon": -48.481444,
+    "data": "23/07/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Belém",
+    "lat": -1.306306,
+    "lon": -48.481444,
     "data": "23/07/2015",
     "nova": false
   },
@@ -59524,6 +59668,24 @@
     "lon": -49.675417,
     "data": "24/11/2008",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Mocajuba",
+    "lat": -2.59284,
+    "lon": -49.51025,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Mocajuba",
+    "lat": -2.59284,
+    "lon": -49.51025,
+    "data": "24/11/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -62299,15 +62461,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Breu Branco",
-    "lat": -3.776194,
-    "lon": -49.565917,
-    "data": "25/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Mãe do Rio",
     "lat": -2.057306,
@@ -64524,8 +64677,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Breu Branco",
-    "lat": -3.77611,
-    "lon": -49.56556,
+    "lat": -3.776194,
+    "lon": -49.565917,
     "data": "26/09/2014",
     "nova": false
   },
@@ -64533,8 +64686,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Breu Branco",
-    "lat": -3.77611,
-    "lon": -49.56556,
+    "lat": -3.776194,
+    "lon": -49.565917,
+    "data": "26/09/2014",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Breu Branco",
+    "lat": -3.776194,
+    "lon": -49.565917,
     "data": "26/09/2014",
     "nova": false
   },
@@ -67336,6 +67498,33 @@
     "lon": -47.17034,
     "data": "27/11/2018",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Marabá",
+    "lat": -5.372243,
+    "lon": -49.029128,
+    "data": "27/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Marabá",
+    "lat": -5.35406,
+    "lon": -49.068448,
+    "data": "27/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Parauapebas",
+    "lat": -6.018611,
+    "lon": -49.888389,
+    "data": "27/11/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -70437,8 +70626,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Ipixuna do Pará",
-    "lat": -2.55639,
-    "lon": -47.49694,
+    "lat": -2.556389,
+    "lon": -47.496972,
     "data": "29/03/2011",
     "nova": false
   },
@@ -70446,8 +70635,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ipixuna do Pará",
-    "lat": -2.55639,
-    "lon": -47.49694,
+    "lat": -2.556389,
+    "lon": -47.496972,
+    "data": "29/03/2011",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Ipixuna do Pará",
+    "lat": -2.556389,
+    "lon": -47.496972,
     "data": "29/03/2011",
     "nova": false
   },

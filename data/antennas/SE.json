@@ -927,6 +927,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aquidabã",
+    "lat": -10.183806,
+    "lon": -37.059431,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Carmópolis",

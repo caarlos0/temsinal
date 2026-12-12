@@ -964,6 +964,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Guarabira",
+    "lat": -6.85809,
+    "lon": -35.49022,
+    "data": "01/12/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
     "lat": -7.16225,
@@ -8373,8 +8382,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Bayeux",
-    "lat": -7.151472,
-    "lon": -34.923139,
+    "lat": -7.151444,
+    "lon": -34.922858,
     "data": "08/02/2017",
     "nova": false
   },
@@ -8391,8 +8400,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Bayeux",
-    "lat": -7.151472,
-    "lon": -34.923139,
+    "lat": -7.151444,
+    "lon": -34.922858,
+    "data": "08/02/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Bayeux",
+    "lat": -7.151444,
+    "lon": -34.922858,
     "data": "08/02/2017",
     "nova": false
   },
@@ -8508,8 +8526,26 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Santa Rita",
+    "lat": -7.161111,
+    "lon": -34.976111,
+    "data": "08/02/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Santa Rita",
     "lat": -7.147222,
     "lon": -34.973806,
+    "data": "08/02/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Santa Rita",
+    "lat": -7.13694,
+    "lon": -34.97861,
     "data": "08/02/2017",
     "nova": false
   },
@@ -11532,8 +11568,26 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Bayeux",
-    "lat": -7.1246,
-    "lon": -34.907,
+    "lat": -7.124528,
+    "lon": -34.907889,
+    "data": "11/03/2016",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Bayeux",
+    "lat": -7.124528,
+    "lon": -34.907889,
+    "data": "11/03/2016",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Bayeux",
+    "lat": -7.124528,
+    "lon": -34.907889,
     "data": "11/03/2016",
     "nova": false
   },
@@ -15008,6 +15062,15 @@
     "municipio": "Cabedelo",
     "lat": -7.078056,
     "lon": -34.849444,
+    "data": "14/01/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cabedelo",
+    "lat": -7.035556,
+    "lon": -34.840028,
     "data": "14/01/2004",
     "nova": false
   },
@@ -22439,6 +22502,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Pombal",
+    "lat": -6.77083,
+    "lon": -37.79917,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Pombal",
     "lat": -6.77083,
     "lon": -37.79917,
@@ -30036,8 +30108,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Cabedelo",
-    "lat": -6.986486,
-    "lon": -34.829419,
+    "lat": -6.986389,
+    "lon": -34.829194,
     "data": "24/11/1999",
     "nova": false
   },
@@ -30054,8 +30126,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Cabedelo",
-    "lat": -6.986486,
-    "lon": -34.829419,
+    "lat": -6.986389,
+    "lon": -34.829194,
     "data": "24/11/1999",
     "nova": false
   },
@@ -30072,8 +30144,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cabedelo",
-    "lat": -6.986486,
-    "lon": -34.829419,
+    "lat": -6.986389,
+    "lon": -34.829194,
     "data": "24/11/1999",
     "nova": false
   },
@@ -30083,6 +30155,15 @@
     "municipio": "Cabedelo",
     "lat": -7.02028,
     "lon": -34.83083,
+    "data": "24/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cabedelo",
+    "lat": -6.986389,
+    "lon": -34.829194,
     "data": "24/11/1999",
     "nova": false
   },
@@ -31687,6 +31768,24 @@
     "lon": -34.83446,
     "data": "24/11/2003",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Santa Rita",
+    "lat": -7.15086,
+    "lon": -34.95533,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Santa Rita",
+    "lat": -7.15086,
+    "lon": -34.95533,
+    "data": "24/11/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",

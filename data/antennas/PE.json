@@ -1917,6 +1917,24 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Abreu e Lima",
+    "lat": -7.913319,
+    "lon": -34.904042,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Abreu e Lima",
+    "lat": -7.913319,
+    "lon": -34.904042,
+    "data": "01/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Ibimirim",
@@ -16903,6 +16921,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Ouricuri",
+    "lat": -7.882222,
+    "lon": -40.080833,
+    "data": "08/02/2006",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Paudalho",
     "lat": -7.913694,
@@ -16914,8 +16941,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Paudalho",
-    "lat": -7.902175,
-    "lon": -35.064719,
+    "lat": -7.90175,
+    "lon": -35.06443,
     "data": "08/02/2006",
     "nova": false
   },
@@ -16934,6 +16961,15 @@
     "municipio": "Paudalho",
     "lat": -7.913694,
     "lon": -35.046056,
+    "data": "08/02/2006",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Paudalho",
+    "lat": -7.90175,
+    "lon": -35.06443,
     "data": "08/02/2006",
     "nova": false
   },
@@ -38881,6 +38917,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Igarassu",
+    "lat": -7.820555,
+    "lon": -34.916388,
+    "data": "16/11/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Olinda",
     "lat": -7.979642,
@@ -48538,6 +48583,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Afogados da Ingazeira",
+    "lat": -7.746641,
+    "lon": -37.63573,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Barreiros",
     "lat": -8.80694,
@@ -48620,6 +48674,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Bom Conselho",
+    "lat": -9.16972,
+    "lon": -36.67972,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Bom Conselho",
     "lat": -9.16972,
     "lon": -36.67972,
@@ -51005,6 +51068,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Olinda",
+    "lat": -7.993583,
+    "lon": -34.842,
+    "data": "20/11/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Olinda",
     "lat": -7.993583,
     "lon": -34.842,
@@ -61302,7 +61374,7 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Gravatá",
-    "lat": -8.200556,
+    "lat": -8.200555,
     "lon": -35.564722,
     "data": "21/09/2004",
     "nova": false
@@ -61329,7 +61401,7 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Gravatá",
-    "lat": -8.200556,
+    "lat": -8.200555,
     "lon": -35.564722,
     "data": "21/09/2004",
     "nova": false
@@ -61356,7 +61428,7 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Gravatá",
-    "lat": -8.200556,
+    "lat": -8.200555,
     "lon": -35.564722,
     "data": "21/09/2004",
     "nova": false
@@ -61383,7 +61455,7 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Gravatá",
-    "lat": -8.200556,
+    "lat": -8.200555,
     "lon": -35.564722,
     "data": "21/09/2004",
     "nova": false
@@ -73125,6 +73197,42 @@
     "nova": true
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Ipojuca",
+    "lat": -8.46679,
+    "lon": -34.99548,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Ipojuca",
+    "lat": -8.46679,
+    "lon": -34.99548,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Ipojuca",
+    "lat": -8.46679,
+    "lon": -34.99548,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ipojuca",
+    "lat": -8.46679,
+    "lon": -34.99548,
+    "data": "24/11/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ipojuca",
@@ -75574,6 +75682,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Lajedo",
+    "lat": -8.658361,
+    "lon": -36.325278,
+    "data": "25/09/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Olinda",
     "lat": -8.005027,
@@ -77776,6 +77893,33 @@
     "lon": -34.87854,
     "data": "26/11/2024",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Paulista",
+    "lat": -7.93108,
+    "lon": -34.88748,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Paulista",
+    "lat": -7.93108,
+    "lon": -34.88748,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Paulista",
+    "lat": -7.93108,
+    "lon": -34.88748,
+    "data": "26/11/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -80221,7 +80365,7 @@
     "tecnologia": "2G",
     "municipio": "Belo Jardim",
     "lat": -8.332778,
-    "lon": -36.418444,
+    "lon": -36.418333,
     "data": "27/10/1999",
     "nova": false
   },
@@ -80230,7 +80374,7 @@
     "tecnologia": "3G",
     "municipio": "Belo Jardim",
     "lat": -8.332778,
-    "lon": -36.418444,
+    "lon": -36.418333,
     "data": "27/10/1999",
     "nova": false
   },
@@ -80239,7 +80383,16 @@
     "tecnologia": "4G",
     "municipio": "Belo Jardim",
     "lat": -8.332778,
-    "lon": -36.418444,
+    "lon": -36.418333,
+    "data": "27/10/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Belo Jardim",
+    "lat": -8.332778,
+    "lon": -36.418333,
     "data": "27/10/1999",
     "nova": false
   },
@@ -87240,8 +87393,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Bonito",
-    "lat": -8.471478,
-    "lon": -35.732344,
+    "lat": -8.471389,
+    "lon": -35.731972,
     "data": "28/12/2010",
     "nova": false
   },
@@ -87249,8 +87402,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Bonito",
-    "lat": -8.471478,
-    "lon": -35.732344,
+    "lat": -8.471389,
+    "lon": -35.731972,
     "data": "28/12/2010",
     "nova": false
   },
@@ -87258,8 +87411,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Bonito",
-    "lat": -8.471478,
-    "lon": -35.732344,
+    "lat": -8.471389,
+    "lon": -35.731972,
+    "data": "28/12/2010",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Bonito",
+    "lat": -8.471389,
+    "lon": -35.731972,
     "data": "28/12/2010",
     "nova": false
   },

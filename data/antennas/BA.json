@@ -1569,8 +1569,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Alagoinhas",
-    "lat": -12.16789,
-    "lon": -38.42595,
+    "lat": -12.16915,
+    "lon": -38.42648,
     "data": "01/09/2025",
     "nova": false
   },
@@ -1578,8 +1578,17 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Alagoinhas",
-    "lat": -12.16789,
-    "lon": -38.42595,
+    "lat": -12.16915,
+    "lon": -38.42648,
+    "data": "01/09/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Alagoinhas",
+    "lat": -12.16915,
+    "lon": -38.42648,
     "data": "01/09/2025",
     "nova": false
   },
@@ -2491,6 +2500,15 @@
     "lon": -39.00574,
     "data": "01/12/2025",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santanópolis",
+    "lat": -11.941256,
+    "lon": -38.870875,
+    "data": "01/12/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -6460,6 +6478,24 @@
     "lon": -38.405875,
     "data": "02/12/2015",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "São Desidério",
+    "lat": -12.9466,
+    "lon": -44.65837,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São Desidério",
+    "lat": -12.9466,
+    "lon": -44.65837,
+    "data": "02/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -12360,8 +12396,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itapetinga",
-    "lat": -15.24722,
-    "lon": -40.24806,
+    "lat": -15.247361,
+    "lon": -40.248139,
+    "data": "04/10/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Itapetinga",
+    "lat": -15.247361,
+    "lon": -40.248139,
     "data": "04/10/2019",
     "nova": false
   },
@@ -32352,7 +32397,7 @@
     "lat": -9.564553,
     "lon": -42.040297,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -32361,7 +32406,7 @@
     "lat": -9.564553,
     "lon": -42.040297,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -32370,7 +32415,7 @@
     "lat": -12.97055,
     "lon": -38.499167,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -32379,7 +32424,7 @@
     "lat": -12.97055,
     "lon": -38.499167,
     "data": "09/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -50484,8 +50529,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Maraú",
-    "lat": -13.889694,
-    "lon": -38.944889,
+    "lat": -13.889639,
+    "lon": -38.944944,
     "data": "14/06/2024",
     "nova": false
   },
@@ -54300,8 +54345,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Porto Seguro",
-    "lat": -16.80591,
-    "lon": -39.14613,
+    "lat": -16.793833,
+    "lon": -39.152333,
     "data": "15/05/2024",
     "nova": false
   },
@@ -68285,6 +68330,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Serrinha",
+    "lat": -11.68064,
+    "lon": -39.00056,
+    "data": "18/09/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Serrinha",
     "lat": -11.68064,
     "lon": -39.00056,
@@ -85078,6 +85132,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Eunápolis",
+    "lat": -16.36595,
+    "lon": -39.57192,
+    "data": "22/09/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Glória",
     "lat": -9.34644,
@@ -85818,8 +85881,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Vitória da Conquista",
-    "lat": -14.83339,
-    "lon": -40.84795,
+    "lat": -14.8334,
+    "lon": -40.84796,
     "data": "22/12/2017",
     "nova": false
   },
@@ -85845,8 +85908,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Vitória da Conquista",
-    "lat": -14.83339,
-    "lon": -40.84795,
+    "lat": -14.8334,
+    "lon": -40.84796,
     "data": "22/12/2017",
     "nova": false
   },
@@ -85865,6 +85928,15 @@
     "municipio": "Vitória da Conquista",
     "lat": -14.85983,
     "lon": -40.82701,
+    "data": "22/12/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Vitória da Conquista",
+    "lat": -14.8334,
+    "lon": -40.84796,
     "data": "22/12/2017",
     "nova": false
   },
@@ -98532,6 +98604,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Feira de Santana",
+    "lat": -12.2537,
+    "lon": -38.89281,
+    "data": "26/03/2025",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maragogipe",
@@ -102024,6 +102105,60 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Conceição do Coité",
+    "lat": -11.671,
+    "lon": -39.275,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Conceição do Coité",
+    "lat": -11.59482,
+    "lon": -39.17486,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Conceição do Coité",
+    "lat": -11.671,
+    "lon": -39.275,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Conceição do Coité",
+    "lat": -11.59482,
+    "lon": -39.17486,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "São Desidério",
+    "lat": -12.50023,
+    "lon": -44.73516,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São Desidério",
+    "lat": -12.50023,
+    "lon": -44.73516,
+    "data": "26/11/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Candeias",
@@ -103612,7 +103747,7 @@
     "tecnologia": "3G",
     "municipio": "Camaçari",
     "lat": -12.713,
-    "lon": -38.32554,
+    "lon": -38.32555,
     "data": "27/05/2015",
     "nova": false
   },
@@ -103621,7 +103756,16 @@
     "tecnologia": "4G",
     "municipio": "Camaçari",
     "lat": -12.713,
-    "lon": -38.32554,
+    "lon": -38.32555,
+    "data": "27/05/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Camaçari",
+    "lat": -12.713,
+    "lon": -38.32555,
     "data": "27/05/2015",
     "nova": false
   },
@@ -108331,6 +108475,24 @@
     "lon": -38.483605,
     "data": "27/11/2024",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Camaçari",
+    "lat": -12.8253,
+    "lon": -38.2739,
+    "data": "27/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São Francisco do Conde",
+    "lat": -12.716661,
+    "lon": -38.590438,
+    "data": "27/11/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",

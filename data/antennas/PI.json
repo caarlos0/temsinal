@@ -11557,6 +11557,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Campo Maior",
+    "lat": -4.84218,
+    "lon": -42.16009,
+    "data": "12/07/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "José de Freitas",
     "lat": -4.74076,
@@ -11910,8 +11919,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Altos",
-    "lat": -5.04,
-    "lon": -42.46056,
+    "lat": -5.040025,
+    "lon": -42.460566,
     "data": "13/01/2000",
     "nova": false
   },
@@ -11919,8 +11928,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Altos",
-    "lat": -5.04,
-    "lon": -42.46056,
+    "lat": -5.040025,
+    "lon": -42.460566,
     "data": "13/01/2000",
     "nova": false
   },
@@ -11928,8 +11937,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Altos",
-    "lat": -5.04,
-    "lon": -42.46056,
+    "lat": -5.040025,
+    "lon": -42.460566,
+    "data": "13/01/2000",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Altos",
+    "lat": -5.040025,
+    "lon": -42.460566,
     "data": "13/01/2000",
     "nova": false
   },
@@ -30466,6 +30484,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Oeiras",
+    "lat": -7.01656,
+    "lon": -42.11666,
+    "data": "29/08/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Baixa Grande do Ribeiro",
     "lat": -7.85772,
@@ -30693,8 +30720,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Picos",
-    "lat": -7.080167,
-    "lon": -41.472028,
+    "lat": -7.080166,
+    "lon": -41.472027,
     "data": "29/11/2024",
     "nova": false
   },
@@ -30702,8 +30729,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Picos",
-    "lat": -7.080167,
-    "lon": -41.472028,
+    "lat": -7.080166,
+    "lon": -41.472027,
+    "data": "29/11/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Picos",
+    "lat": -7.080166,
+    "lon": -41.472027,
     "data": "29/11/2024",
     "nova": false
   },

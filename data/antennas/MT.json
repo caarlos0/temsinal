@@ -2154,6 +2154,69 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Araputanga",
+    "lat": -15.17623,
+    "lon": -58.57214,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Araputanga",
+    "lat": -15.17623,
+    "lon": -58.57214,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Nova Ubiratã",
+    "lat": -13.60757,
+    "lon": -55.01815,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Nova Ubiratã",
+    "lat": -13.60757,
+    "lon": -55.01815,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Sapezal",
+    "lat": -13.5404,
+    "lon": -58.84198,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Sorriso",
+    "lat": -12.51753,
+    "lon": -55.74655,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Sorriso",
+    "lat": -12.51753,
+    "lon": -55.74655,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Araputanga",
     "lat": -15.40143,
     "lon": -58.45031,
     "data": "03/01/2024",
@@ -22636,6 +22699,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Sinop",
+    "lat": -11.89175,
+    "lon": -55.4781,
+    "data": "14/05/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Bom Jesus do Araguaia",
     "lat": -12.10579,
@@ -24330,7 +24402,7 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Várzea Grande",
-    "lat": -15.661667,
+    "lat": -15.661666,
     "lon": -56.17425,
     "data": "15/07/2004",
     "nova": false
@@ -24357,7 +24429,7 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Várzea Grande",
-    "lat": -15.661667,
+    "lat": -15.661666,
     "lon": -56.17425,
     "data": "15/07/2004",
     "nova": false
@@ -24384,7 +24456,7 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Várzea Grande",
-    "lat": -15.661667,
+    "lat": -15.661666,
     "lon": -56.17425,
     "data": "15/07/2004",
     "nova": false
@@ -24404,6 +24476,15 @@
     "municipio": "Várzea Grande",
     "lat": -15.6355,
     "lon": -56.155778,
+    "data": "15/07/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Várzea Grande",
+    "lat": -15.661666,
+    "lon": -56.17425,
     "data": "15/07/2004",
     "nova": false
   },
@@ -27288,6 +27369,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cuiabá",
+    "lat": -15.576722,
+    "lon": -56.034944,
+    "data": "17/01/2024",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Poconé",
@@ -29489,6 +29579,15 @@
     "municipio": "Cuiabá",
     "lat": -15.588389,
     "lon": -56.11125,
+    "data": "18/09/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cuiabá",
+    "lat": -15.582444,
+    "lon": -56.079972,
     "data": "18/09/2002",
     "nova": false
   },
@@ -33026,6 +33125,15 @@
     "municipio": "Cuiabá",
     "lat": -15.607361,
     "lon": -56.091639,
+    "data": "20/11/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cuiabá",
+    "lat": -15.599583,
+    "lon": -56.083667,
     "data": "20/11/2002",
     "nova": false
   },
@@ -39258,6 +39366,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Várzea Grande",
+    "lat": -15.6149,
+    "lon": -56.1549,
+    "data": "25/07/2019",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Campos de Júlio",
@@ -41788,6 +41905,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Jaciara",
+    "lat": -15.9607,
+    "lon": -54.9734,
+    "data": "27/01/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Juína",
     "lat": -11.4193,
@@ -42847,6 +42973,15 @@
     "lon": -56.09679,
     "data": "27/11/2018",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Primavera do Leste",
+    "lat": -15.523339,
+    "lon": -54.332619,
+    "data": "27/11/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
