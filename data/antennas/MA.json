@@ -369,24 +369,6 @@
     "nova": true
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Penalva",
-    "lat": -3.28972,
-    "lon": -45.175,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Penalva",
-    "lat": -3.28972,
-    "lon": -45.175,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Alto Alegre do Pindaré",
@@ -1362,15 +1344,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Zé Doca",
-    "lat": -3.285,
-    "lon": -45.655556,
-    "data": "02/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Zé Doca",
     "lat": -3.273028,
     "lon": -45.653806,
     "data": "02/06/2023",
@@ -1684,6 +1657,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itapecuru Mirim",
+    "lat": -3.39472,
+    "lon": -44.35778,
+    "data": "02/08/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Lisboa",
     "lat": -5.44639,
@@ -1927,6 +1909,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Vargem Grande",
+    "lat": -3.54306,
+    "lon": -43.925,
+    "data": "02/08/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Barra do Corda",
     "lat": -5.50889,
@@ -2134,6 +2125,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Coroatá",
+    "lat": -4.1128,
+    "lon": -44.120219,
+    "data": "02/10/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Rosário",
     "lat": -2.952269,
@@ -2212,6 +2212,60 @@
     "lon": -44.278472,
     "data": "02/12/2015",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Caxias",
+    "lat": -4.830583,
+    "lon": -43.339028,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Caxias",
+    "lat": -4.830583,
+    "lon": -43.339028,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Codó",
+    "lat": -4.466858,
+    "lon": -43.886831,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Codó",
+    "lat": -4.466858,
+    "lon": -43.886831,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santa Luzia",
+    "lat": -3.963806,
+    "lon": -45.674888,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Santa Luzia",
+    "lat": -3.963806,
+    "lon": -45.674888,
+    "data": "02/12/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -2237,6 +2291,114 @@
     "municipio": "São José de Ribamar",
     "lat": -2.54566,
     "lon": -44.07091,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "São Luís",
+    "lat": -2.599446,
+    "lon": -44.307167,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "São Luís",
+    "lat": -2.527175,
+    "lon": -44.254158,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
+    "lat": -2.599446,
+    "lon": -44.307167,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
+    "lat": -2.527175,
+    "lon": -44.254158,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Timon",
+    "lat": -5.131745,
+    "lon": -42.822075,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Timon",
+    "lat": -5.12009,
+    "lon": -42.82916,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Timon",
+    "lat": -5.10235,
+    "lon": -42.847997,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Timon",
+    "lat": -5.083611,
+    "lon": -42.853083,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Timon",
+    "lat": -5.131745,
+    "lon": -42.822075,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Timon",
+    "lat": -5.12009,
+    "lon": -42.82916,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Timon",
+    "lat": -5.10235,
+    "lon": -42.847997,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Timon",
+    "lat": -5.083611,
+    "lon": -42.853083,
     "data": "02/12/2026",
     "nova": true
   },
@@ -3943,6 +4105,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Coelho Neto",
+    "lat": -4.25444,
+    "lon": -43.01861,
+    "data": "04/04/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Coelho Neto",
     "lat": -4.25444,
@@ -4043,6 +4214,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Vargem Grande",
+    "lat": -3.55,
+    "lon": -43.91667,
+    "data": "04/04/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Vargem Grande",
     "lat": -3.55,
     "lon": -43.91667,
@@ -6985,6 +7165,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Bento",
+    "lat": -2.705,
+    "lon": -44.88194,
+    "data": "06/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São José de Ribamar",
     "lat": -2.51389,
@@ -7841,42 +8030,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.47056,
-    "lon": -44.19667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.47056,
-    "lon": -44.19667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.47056,
-    "lon": -44.19667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.59906,
-    "lon": -44.20031,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "São Luís",
     "lat": -2.57806,
     "lon": -44.19778,
@@ -7887,161 +8040,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.56789,
-    "lon": -44.22692,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56306,
-    "lon": -44.2725,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.55833,
-    "lon": -44.33083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.55556,
-    "lon": -44.23972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.55306,
-    "lon": -44.25778,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54556,
-    "lon": -44.26889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54356,
-    "lon": -44.20983,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53944,
-    "lon": -44.26944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53556,
-    "lon": -44.22694,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53333,
-    "lon": -44.25806,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.5325,
-    "lon": -44.28667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53189,
-    "lon": -44.29408,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.51861,
-    "lon": -44.24278,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.51056,
-    "lon": -44.22611,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.50694,
     "lon": -44.29861,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.50667,
-    "lon": -44.24333,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.50389,
-    "lon": -44.26861,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.49361,
-    "lon": -44.22889,
     "data": "06/11/2002",
     "nova": false
   },
@@ -8060,15 +8060,6 @@
     "municipio": "São Luís",
     "lat": -2.48833,
     "lon": -44.2975,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.48667,
-    "lon": -44.24417,
     "data": "06/11/2002",
     "nova": false
   },
@@ -8085,15 +8076,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
-    "lat": -2.59906,
-    "lon": -44.20031,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
     "lat": -2.57806,
     "lon": -44.19778,
     "data": "06/11/2002",
@@ -8103,170 +8085,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
-    "lat": -2.56789,
-    "lon": -44.22692,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56306,
-    "lon": -44.2725,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.55833,
-    "lon": -44.33083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.55556,
-    "lon": -44.23972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.55306,
-    "lon": -44.25778,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.55278,
-    "lon": -44.22444,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54556,
-    "lon": -44.26889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54356,
-    "lon": -44.20983,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53944,
-    "lon": -44.26944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53556,
-    "lon": -44.22694,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53333,
-    "lon": -44.25806,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.5325,
-    "lon": -44.28667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53189,
-    "lon": -44.29408,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51861,
-    "lon": -44.24278,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51056,
-    "lon": -44.22611,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
     "lat": -2.50694,
     "lon": -44.29861,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.50667,
-    "lon": -44.24333,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.50389,
-    "lon": -44.26861,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.49361,
-    "lon": -44.22889,
     "data": "06/11/2002",
     "nova": false
   },
@@ -8285,15 +8105,6 @@
     "municipio": "São Luís",
     "lat": -2.48833,
     "lon": -44.2975,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.48667,
-    "lon": -44.24417,
     "data": "06/11/2002",
     "nova": false
   },
@@ -8310,15 +8121,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.59906,
-    "lon": -44.20031,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.57806,
     "lon": -44.19778,
     "data": "06/11/2002",
@@ -8328,170 +8130,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.56789,
-    "lon": -44.22692,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56306,
-    "lon": -44.2725,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.55833,
-    "lon": -44.33083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.55556,
-    "lon": -44.23972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.55306,
-    "lon": -44.25778,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.55278,
-    "lon": -44.22444,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54556,
-    "lon": -44.26889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54356,
-    "lon": -44.20983,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53944,
-    "lon": -44.26944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53556,
-    "lon": -44.22694,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53333,
-    "lon": -44.25806,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.5325,
-    "lon": -44.28667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53189,
-    "lon": -44.29408,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51861,
-    "lon": -44.24278,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51056,
-    "lon": -44.22611,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.50694,
     "lon": -44.29861,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.50667,
-    "lon": -44.24333,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.50389,
-    "lon": -44.26861,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.49361,
-    "lon": -44.22889,
     "data": "06/11/2002",
     "nova": false
   },
@@ -8510,15 +8150,6 @@
     "municipio": "São Luís",
     "lat": -2.48833,
     "lon": -44.2975,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.48667,
-    "lon": -44.24417,
     "data": "06/11/2002",
     "nova": false
   },
@@ -8696,33 +8327,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Buriticupu",
-    "lat": -4.31694,
-    "lon": -46.45694,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Buriticupu",
-    "lat": -4.31694,
-    "lon": -46.45694,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Buriticupu",
-    "lat": -4.31694,
-    "lon": -46.45694,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Cachoeira Grande",
     "lat": -2.92806,
     "lon": -44.05306,
@@ -8735,15 +8339,6 @@
     "municipio": "Cachoeira Grande",
     "lat": -2.92806,
     "lon": -44.05306,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Guimarães",
-    "lat": -2.13278,
-    "lon": -44.60028,
     "data": "06/12/2012",
     "nova": false
   },
@@ -8786,78 +8381,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.54694,
-    "lon": -44.06667,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.48917,
-    "lon": -44.20833,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.48528,
-    "lon": -44.19556,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.48917,
-    "lon": -44.20833,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.48528,
-    "lon": -44.19556,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.54694,
-    "lon": -44.06667,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.48917,
-    "lon": -44.20833,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.48528,
-    "lon": -44.19556,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "São Luís",
     "lat": -2.74583,
     "lon": -44.3425,
@@ -8877,98 +8400,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.575,
-    "lon": -44.3025,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56917,
-    "lon": -44.26611,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56778,
-    "lon": -44.19944,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.55889,
-    "lon": -44.23139,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.55417,
     "lon": -44.32,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.5275,
-    "lon": -44.255,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.52472,
-    "lon": -44.29056,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.575,
-    "lon": -44.3025,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56917,
-    "lon": -44.26611,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56778,
-    "lon": -44.19944,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.55889,
-    "lon": -44.23139,
     "data": "06/12/2012",
     "nova": false
   },
@@ -8978,24 +8411,6 @@
     "municipio": "São Luís",
     "lat": -2.54528,
     "lon": -44.28306,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.5275,
-    "lon": -44.255,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.52472,
-    "lon": -44.29056,
     "data": "06/12/2012",
     "nova": false
   },
@@ -9021,42 +8436,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.575,
-    "lon": -44.3025,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56917,
-    "lon": -44.26611,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56778,
-    "lon": -44.19944,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.55889,
-    "lon": -44.23139,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.55417,
     "lon": -44.32,
     "data": "06/12/2012",
@@ -9068,24 +8447,6 @@
     "municipio": "São Luís",
     "lat": -2.54528,
     "lon": -44.28306,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.5275,
-    "lon": -44.255,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.52472,
-    "lon": -44.29056,
     "data": "06/12/2012",
     "nova": false
   },
@@ -10504,7 +9865,43 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
+    "lat": -2.527961,
+    "lon": -44.307161,
+    "data": "08/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
+    "lat": -2.527961,
+    "lon": -44.306161,
+    "data": "08/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
+    "lat": -2.527961,
+    "lon": -44.30555,
+    "data": "08/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Vargem Grande",
+    "lat": -3.546081,
+    "lon": -43.905081,
+    "data": "08/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Vargem Grande",
     "lat": -3.546081,
     "lon": -43.905081,
@@ -10742,24 +10139,6 @@
     "municipio": "Presidente Médici",
     "lat": -2.37861,
     "lon": -45.82083,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.47657,
-    "lon": -44.20565,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.47657,
-    "lon": -44.20565,
     "data": "08/04/2014",
     "nova": false
   },
@@ -13710,15 +13089,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Alto Alegre do Pindaré",
-    "lat": -3.66694,
-    "lon": -45.84694,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Alto Alegre do Pindaré",
     "lat": -3.66556,
     "lon": -45.8475,
     "data": "11/01/2018",
@@ -13728,53 +13098,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Alto Alegre do Pindaré",
-    "lat": -3.66694,
-    "lon": -45.84694,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Alto Alegre do Pindaré",
     "lat": -3.66556,
     "lon": -45.8475,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brejo",
-    "lat": -3.68056,
-    "lon": -42.75528,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brejo",
-    "lat": -3.68056,
-    "lon": -42.75528,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cururupu",
-    "lat": -1.82472,
-    "lon": -44.86611,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cururupu",
-    "lat": -1.82472,
-    "lon": -44.86611,
     "data": "11/01/2018",
     "nova": false
   },
@@ -13799,33 +13124,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Monção",
-    "lat": -3.49194,
-    "lon": -45.25167,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Turiaçu",
-    "lat": -1.665,
-    "lon": -45.38694,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Turiaçu",
-    "lat": -1.66389,
-    "lon": -45.36833,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Turiaçu",
     "lat": -1.665,
     "lon": -45.38694,
@@ -13836,17 +13134,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Turiaçu",
-    "lat": -1.66389,
-    "lon": -45.36833,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitorino Freire",
-    "lat": -4.2875,
-    "lon": -45.24694,
+    "lat": -1.665,
+    "lon": -45.38694,
     "data": "11/01/2018",
     "nova": false
   },
@@ -13871,6 +13160,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Coroatá",
+    "lat": -4.13361,
+    "lon": -44.12083,
+    "data": "11/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Coroatá",
     "lat": -4.13361,
     "lon": -44.12083,
@@ -15526,6 +14824,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Açailândia",
+    "lat": -4.945,
+    "lon": -47.49611,
+    "data": "12/01/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Imperatriz",
     "lat": -5.52583,
@@ -15743,24 +15050,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Bom Jardim",
-    "lat": -3.54417,
-    "lon": -45.61,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bom Jardim",
-    "lat": -3.54417,
-    "lon": -45.61,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "São José de Ribamar",
     "lat": -2.56917,
     "lon": -44.16889,
@@ -15836,42 +15125,6 @@
     "municipio": "São Luís",
     "lat": -2.50622,
     "lon": -44.30839,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vargem Grande",
-    "lat": -3.545,
-    "lon": -43.9175,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vargem Grande",
-    "lat": -3.545,
-    "lon": -43.9175,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Vargem Grande",
-    "lat": -3.545,
-    "lon": -43.9175,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Viana",
-    "lat": -3.20306,
-    "lon": -45.00861,
     "data": "12/05/2015",
     "nova": false
   },
@@ -17031,6 +16284,15 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
+    "lat": -2.574276,
+    "lon": -44.366185,
+    "data": "12/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São Luís",
     "lat": -2.574266,
     "lon": -44.212334,
     "data": "12/12/2024",
@@ -17059,7 +16321,7 @@
     "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.5252,
-    "lon": -44.26212,
+    "lon": -44.262119,
     "data": "12/12/2024",
     "nova": false
   },
@@ -17130,6 +16392,15 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
+    "lat": -2.574276,
+    "lon": -44.366185,
+    "data": "12/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
     "lat": -2.574266,
     "lon": -44.212334,
     "data": "12/12/2024",
@@ -17158,7 +16429,7 @@
     "tecnologia": "5G",
     "municipio": "São Luís",
     "lat": -2.5252,
-    "lon": -44.26212,
+    "lon": -44.262119,
     "data": "12/12/2024",
     "nova": false
   },
@@ -17481,8 +16752,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.644033,
-    "lon": -44.2916,
+    "lat": -2.642167,
+    "lon": -44.292167,
     "data": "13/03/2024",
     "nova": false
   },
@@ -17499,8 +16770,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.554686,
-    "lon": -44.310877,
+    "lat": -2.556944,
+    "lon": -44.305333,
     "data": "13/03/2024",
     "nova": false
   },
@@ -17508,8 +16779,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
-    "lat": -2.644033,
-    "lon": -44.2916,
+    "lat": -2.642167,
+    "lon": -44.292167,
     "data": "13/03/2024",
     "nova": false
   },
@@ -17526,8 +16797,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
-    "lat": -2.554686,
-    "lon": -44.310877,
+    "lat": -2.556944,
+    "lon": -44.305333,
     "data": "13/03/2024",
     "nova": false
   },
@@ -17571,15 +16842,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.59944,
-    "lon": -44.2225,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.59472,
     "lon": -44.24944,
     "data": "13/04/2010",
@@ -17598,69 +16860,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.57639,
-    "lon": -44.36639,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.57194,
-    "lon": -44.23583,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.57111,
-    "lon": -44.21056,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56444,
-    "lon": -44.32667,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56111,
-    "lon": -44.28028,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56056,
-    "lon": -44.2175,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.55639,
-    "lon": -44.26194,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.55222,
     "lon": -44.23861,
     "data": "13/04/2010",
@@ -17670,80 +16869,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.54667,
-    "lon": -44.21778,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54444,
-    "lon": -44.25222,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54,
-    "lon": -44.22167,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.53861,
     "lon": -44.29083,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53528,
-    "lon": -44.3,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53333,
-    "lon": -44.27833,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53056,
-    "lon": -44.30028,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.52694,
-    "lon": -44.22583,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.525,
-    "lon": -44.29694,
     "data": "13/04/2010",
     "nova": false
   },
@@ -17767,46 +16894,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.50889,
-    "lon": -44.28639,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.50533,
-    "lon": -44.22858,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.5,
-    "lon": -44.215,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.72472,
     "lon": -44.325,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.59944,
-    "lon": -44.2225,
     "data": "13/04/2010",
     "nova": false
   },
@@ -17823,89 +16914,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
-    "lat": -2.57639,
-    "lon": -44.36639,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.57111,
-    "lon": -44.21056,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56444,
-    "lon": -44.32667,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56111,
-    "lon": -44.28028,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56056,
-    "lon": -44.2175,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.55639,
-    "lon": -44.26194,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
     "lat": -2.55222,
     "lon": -44.23861,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54667,
-    "lon": -44.21778,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54444,
-    "lon": -44.25222,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54,
-    "lon": -44.22167,
     "data": "13/04/2010",
     "nova": false
   },
@@ -17922,80 +16932,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
-    "lat": -2.53528,
-    "lon": -44.3,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53333,
-    "lon": -44.27833,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53056,
-    "lon": -44.30028,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.52694,
-    "lon": -44.22583,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.525,
-    "lon": -44.29694,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
     "lat": -2.51889,
     "lon": -44.21583,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.50889,
-    "lon": -44.28639,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.50533,
-    "lon": -44.22858,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.5,
-    "lon": -44.215,
     "data": "13/04/2010",
     "nova": false
   },
@@ -18005,15 +16943,6 @@
     "municipio": "São Luís",
     "lat": -2.72472,
     "lon": -44.325,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.59944,
-    "lon": -44.2225,
     "data": "13/04/2010",
     "nova": false
   },
@@ -18039,89 +16968,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.57639,
-    "lon": -44.36639,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.57111,
-    "lon": -44.21056,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56444,
-    "lon": -44.32667,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56111,
-    "lon": -44.28028,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56056,
-    "lon": -44.2175,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.55639,
-    "lon": -44.26194,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.55222,
     "lon": -44.23861,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54667,
-    "lon": -44.21778,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54444,
-    "lon": -44.25222,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54,
-    "lon": -44.22167,
     "data": "13/04/2010",
     "nova": false
   },
@@ -18138,80 +16986,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.53528,
-    "lon": -44.3,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53333,
-    "lon": -44.27833,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53056,
-    "lon": -44.30028,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.52694,
-    "lon": -44.22583,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.525,
-    "lon": -44.29694,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.51889,
     "lon": -44.21583,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.50889,
-    "lon": -44.28639,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.50533,
-    "lon": -44.22858,
-    "data": "13/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.5,
-    "lon": -44.215,
     "data": "13/04/2010",
     "nova": false
   },
@@ -19188,42 +17964,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56667,
-    "lon": -44.31611,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.51334,
-    "lon": -44.25028,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51334,
-    "lon": -44.25028,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51334,
-    "lon": -44.25028,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "São Luís",
@@ -19289,6 +18029,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Itapecuru Mirim",
+    "lat": -3.4052,
+    "lon": -44.3537,
+    "data": "13/12/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Itapecuru Mirim",
     "lat": -3.4052,
     "lon": -44.3537,
@@ -19661,42 +18410,6 @@
     "municipio": "Presidente Juscelino",
     "lat": -2.92639,
     "lon": -44.06556,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Presidente Vargas",
-    "lat": -3.40778,
-    "lon": -44.02361,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Presidente Vargas",
-    "lat": -3.40778,
-    "lon": -44.02361,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santo Amaro do Maranhão",
-    "lat": -2.50028,
-    "lon": -43.25361,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santo Amaro do Maranhão",
-    "lat": -2.50028,
-    "lon": -43.25361,
     "data": "14/04/2010",
     "nova": false
   },
@@ -20358,15 +19071,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Bento",
-    "lat": -2.70306,
-    "lon": -44.83639,
-    "data": "14/11/2017",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
@@ -20405,6 +19109,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Vargem Grande",
+    "lat": -3.54158,
+    "lon": -43.91533,
+    "data": "14/12/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Vargem Grande",
     "lat": -3.54158,
     "lon": -43.91533,
@@ -20652,24 +19365,6 @@
     "lat": -3.26233,
     "lon": -45.65088,
     "data": "14/12/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tufilândia",
-    "lat": -3.67139,
-    "lon": -45.635,
-    "data": "15/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Tufilândia",
-    "lat": -3.67139,
-    "lon": -45.635,
-    "data": "15/04/2010",
     "nova": false
   },
   {
@@ -21192,60 +19887,6 @@
     "lat": -6.55167,
     "lon": -47.4325,
     "data": "15/10/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Barreirinhas",
-    "lat": -2.74694,
-    "lon": -42.82667,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barreirinhas",
-    "lat": -2.74694,
-    "lon": -42.82667,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Barreirinhas",
-    "lat": -2.74694,
-    "lon": -42.82667,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.57194,
-    "lon": -44.18278,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.57194,
-    "lon": -44.18278,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.57194,
-    "lon": -44.18278,
-    "data": "15/10/2004",
     "nova": false
   },
   {
@@ -22383,33 +21024,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.49639,
-    "lon": -44.28861,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.49639,
-    "lon": -44.28861,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.49639,
-    "lon": -44.28861,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Açailândia",
@@ -22800,15 +21414,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.54,
-    "lon": -44.22194,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.53056,
     "lon": -44.25167,
     "data": "16/12/2004",
@@ -22825,37 +21430,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.50556,
-    "lon": -44.22222,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.48556,
-    "lon": -44.25194,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.57417,
     "lon": -44.36556,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54,
-    "lon": -44.22194,
     "data": "16/12/2004",
     "nova": false
   },
@@ -22870,28 +21448,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.48556,
-    "lon": -44.25194,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.57417,
     "lon": -44.36556,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54,
-    "lon": -44.22194,
     "data": "16/12/2004",
     "nova": false
   },
@@ -22910,24 +21470,6 @@
     "municipio": "São Luís",
     "lat": -2.52806,
     "lon": -44.30556,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.50556,
-    "lon": -44.22222,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.48556,
-    "lon": -44.25194,
     "data": "16/12/2004",
     "nova": false
   },
@@ -23202,15 +21744,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Palmeirândia",
-    "lat": -2.64611,
-    "lon": -44.89667,
-    "data": "17/03/2017",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Imperatriz",
@@ -23361,24 +21894,6 @@
     "lat": -2.50412,
     "lon": -44.30668,
     "data": "17/05/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Alto Alegre do Pindaré",
-    "lat": -3.72386,
-    "lon": -46.09486,
-    "data": "17/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Alto Alegre do Pindaré",
-    "lat": -3.70091,
-    "lon": -45.96388,
-    "data": "17/05/2023",
     "nova": false
   },
   {
@@ -23468,15 +21983,6 @@
     "municipio": "Icatu",
     "lat": -2.80736,
     "lon": -43.81744,
-    "data": "17/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Miranda do Norte",
-    "lat": -3.476689,
-    "lon": -44.535361,
     "data": "17/05/2023",
     "nova": false
   },
@@ -25112,24 +23618,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Bacabeira",
-    "lat": -2.97167,
-    "lon": -44.3175,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bacabeira",
-    "lat": -2.97167,
-    "lon": -44.3175,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Morros",
     "lat": -2.86333,
     "lon": -44.04111,
@@ -25175,24 +23663,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Rosário",
-    "lat": -2.94128,
-    "lon": -44.25214,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Rosário",
-    "lat": -2.94128,
-    "lon": -44.25214,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Santa Rita",
     "lat": -3.13639,
     "lon": -44.32389,
@@ -25212,44 +23682,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.59889,
-    "lon": -44.18333,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.55222,
     "lon": -44.26972,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54597,
-    "lon": -44.32998,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.49294,
-    "lon": -44.26083,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.59889,
-    "lon": -44.18333,
     "data": "17/12/2010",
     "nova": false
   },
@@ -25264,55 +23698,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54597,
-    "lon": -44.32998,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.49294,
-    "lon": -44.26083,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.59889,
-    "lon": -44.18333,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.55222,
     "lon": -44.26972,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54597,
-    "lon": -44.32998,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.49294,
-    "lon": -44.26083,
     "data": "17/12/2010",
     "nova": false
   },
@@ -25563,8 +23952,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.515056,
-    "lon": -44.212528,
+    "lat": -2.515055,
+    "lon": -44.212527,
     "data": "18/06/2019",
     "nova": false
   },
@@ -25581,8 +23970,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
-    "lat": -2.515056,
-    "lon": -44.212528,
+    "lat": -2.515055,
+    "lon": -44.212527,
     "data": "18/06/2019",
     "nova": false
   },
@@ -25643,33 +24032,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53639,
-    "lon": -44.11889,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53639,
-    "lon": -44.11889,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53639,
-    "lon": -44.11889,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Raposa",
     "lat": -2.44528,
     "lon": -44.10278,
@@ -25696,60 +24058,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.55417,
-    "lon": -44.34944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.55278,
-    "lon": -44.22444,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53972,
-    "lon": -44.24056,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53389,
-    "lon": -44.19567,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53083,
-    "lon": -44.29903,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.5125,
-    "lon": -44.26028,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.61528,
@@ -25768,51 +24076,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.55417,
-    "lon": -44.34944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53972,
-    "lon": -44.24056,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53389,
-    "lon": -44.19567,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53083,
-    "lon": -44.29903,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.5125,
-    "lon": -44.26028,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.61528,
@@ -25826,60 +24089,6 @@
     "municipio": "São Luís",
     "lat": -2.56417,
     "lon": -44.30806,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.55417,
-    "lon": -44.34944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53972,
-    "lon": -44.24056,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53389,
-    "lon": -44.19567,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53083,
-    "lon": -44.29903,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.5125,
-    "lon": -44.26028,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "São Luís",
-    "lat": -2.55417,
-    "lon": -44.34944,
     "data": "18/08/2004",
     "nova": false
   },
@@ -26015,15 +24224,6 @@
     "municipio": "São Luís",
     "lat": -2.54361,
     "lon": -44.29972,
-    "data": "18/08/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53361,
-    "lon": -44.27917,
     "data": "18/08/2009",
     "nova": false
   },
@@ -26195,105 +24395,6 @@
     "municipio": "Peri Mirim",
     "lat": -2.56889,
     "lon": -44.99111,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.50961,
-    "lon": -44.19061,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.50961,
-    "lon": -44.19061,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.50961,
-    "lon": -44.19061,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53952,
-    "lon": -44.32769,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.51774,
-    "lon": -44.23185,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53952,
-    "lon": -44.32769,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51774,
-    "lon": -44.23185,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53952,
-    "lon": -44.32769,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51774,
-    "lon": -44.23185,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Água Doce do Maranhão",
-    "lat": -2.83917,
-    "lon": -42.11806,
-    "data": "18/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Água Doce do Maranhão",
-    "lat": -2.83917,
-    "lon": -42.11806,
     "data": "18/08/2014",
     "nova": false
   },
@@ -27154,87 +25255,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.55194,
-    "lon": -44.18694,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.55194,
-    "lon": -44.18694,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.55194,
-    "lon": -44.18694,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.52917,
-    "lon": -44.30083,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.49733,
-    "lon": -44.24229,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.52917,
-    "lon": -44.30083,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.49733,
-    "lon": -44.24229,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.52917,
-    "lon": -44.30083,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.49733,
-    "lon": -44.24229,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Imperatriz",
     "lat": -5.54611,
@@ -27572,15 +25592,6 @@
     "municipio": "Itinga do Maranhão",
     "lat": -4.46694,
     "lon": -47.53111,
-    "data": "19/01/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Presidente Dutra",
-    "lat": -5.26806,
-    "lon": -44.48306,
     "data": "19/01/2001",
     "nova": false
   },
@@ -27694,100 +25705,19 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Coroatá",
+    "lat": -4.12745,
+    "lon": -44.13495,
+    "data": "19/03/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
     "lat": -2.70944,
     "lon": -44.31694,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.63889,
-    "lon": -44.26528,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.57667,
-    "lon": -44.24139,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56306,
-    "lon": -44.36306,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54611,
-    "lon": -44.28361,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54139,
-    "lon": -44.29917,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.52833,
-    "lon": -44.30306,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.51278,
-    "lon": -44.28917,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.51222,
-    "lon": -44.30361,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.50056,
-    "lon": -44.28861,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.49839,
-    "lon": -44.30856,
     "data": "19/05/2003",
     "nova": false
   },
@@ -27802,190 +25732,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.63889,
-    "lon": -44.26528,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.57667,
-    "lon": -44.24139,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56306,
-    "lon": -44.36306,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54611,
-    "lon": -44.28361,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54139,
-    "lon": -44.29917,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.52833,
-    "lon": -44.30306,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51278,
-    "lon": -44.28917,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51222,
-    "lon": -44.30361,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.50056,
-    "lon": -44.28861,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.49839,
-    "lon": -44.30856,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.70944,
     "lon": -44.31694,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.63889,
-    "lon": -44.26528,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.57667,
-    "lon": -44.24139,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56306,
-    "lon": -44.36306,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54611,
-    "lon": -44.28361,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.54139,
-    "lon": -44.29917,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.52833,
-    "lon": -44.30306,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51278,
-    "lon": -44.28917,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51222,
-    "lon": -44.30361,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.50056,
-    "lon": -44.28861,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.49839,
-    "lon": -44.30856,
     "data": "19/05/2003",
     "nova": false
   },
@@ -29889,33 +27639,6 @@
     "nova": true
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Araioses",
-    "lat": -2.88944,
-    "lon": -41.905,
-    "data": "19/11/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Araioses",
-    "lat": -2.88944,
-    "lon": -41.905,
-    "data": "19/11/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Araioses",
-    "lat": -2.88944,
-    "lon": -41.905,
-    "data": "19/11/2008",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Barreirinhas",
@@ -29949,24 +27672,6 @@
     "lat": -2.83406,
     "lon": -43.00925,
     "data": "19/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51917,
-    "lon": -44.24889,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51917,
-    "lon": -44.24889,
-    "data": "19/12/2014",
     "nova": false
   },
   {
@@ -30557,24 +28262,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53333,
-    "lon": -44.16667,
-    "data": "20/06/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53333,
-    "lon": -44.16667,
-    "data": "20/06/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "São José de Ribamar",
     "lat": -2.54111,
     "lon": -44.19917,
@@ -30782,6 +28469,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Tuntum",
+    "lat": -5.26222,
+    "lon": -44.65,
+    "data": "20/07/2005",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Tuntum",
     "lat": -5.26222,
     "lon": -44.65,
@@ -31871,114 +29567,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Chapadinha",
-    "lat": -3.73833,
-    "lon": -43.35722,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Chapadinha",
-    "lat": -3.73833,
-    "lon": -43.35722,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Chapadinha",
-    "lat": -3.73833,
-    "lon": -43.35722,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Coelho Neto",
-    "lat": -4.25444,
-    "lon": -43.01861,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Coelho Neto",
-    "lat": -4.25444,
-    "lon": -43.01861,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Miranda do Norte",
-    "lat": -3.56667,
-    "lon": -44.58444,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pindaré-Mirim",
-    "lat": -3.60917,
-    "lon": -45.34278,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pindaré-Mirim",
-    "lat": -3.60917,
-    "lon": -45.34278,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Luzia",
-    "lat": -3.9725,
-    "lon": -45.66056,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Luzia",
-    "lat": -3.9725,
-    "lon": -45.66056,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Bento",
-    "lat": -2.70306,
-    "lon": -44.83639,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Bento",
-    "lat": -2.70306,
-    "lon": -44.83639,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Tutóia",
     "lat": -2.76306,
     "lon": -42.27583,
@@ -32000,33 +29588,6 @@
     "municipio": "Tutóia",
     "lat": -2.76306,
     "lon": -42.27583,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vitória do Mearim",
-    "lat": -3.45972,
-    "lon": -44.86861,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória do Mearim",
-    "lat": -3.45972,
-    "lon": -44.86861,
-    "data": "20/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Vitória do Mearim",
-    "lat": -3.45972,
-    "lon": -44.86861,
     "data": "20/11/2009",
     "nova": false
   },
@@ -32914,33 +30475,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.55226,
-    "lon": -44.14669,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.55226,
-    "lon": -44.14669,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.55226,
-    "lon": -44.14669,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Raposa",
     "lat": -2.42556,
@@ -32954,51 +30488,6 @@
     "municipio": "Santa Luzia do Paruá",
     "lat": -2.51167,
     "lon": -45.78333,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.62449,
-    "lon": -44.26376,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.49139,
-    "lon": -44.22083,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.62449,
-    "lon": -44.26376,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.62449,
-    "lon": -44.26376,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.49139,
-    "lon": -44.22083,
     "data": "22/05/2014",
     "nova": false
   },
@@ -33265,60 +30754,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.56445,
-    "lon": -44.2428,
-    "data": "22/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.53253,
-    "lon": -44.20928,
-    "data": "22/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.56445,
-    "lon": -44.2428,
-    "data": "22/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.53253,
-    "lon": -44.20928,
-    "data": "22/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.56445,
-    "lon": -44.2428,
-    "data": "22/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.53253,
-    "lon": -44.20928,
-    "data": "22/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.52389,
@@ -33555,24 +30990,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
-    "lat": -2.51722,
-    "lon": -44.24111,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.5125,
-    "lon": -44.28889,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
     "lat": -2.508611,
     "lon": -44.298889,
     "data": "22/10/1999",
@@ -33629,24 +31046,6 @@
     "municipio": "São Luís",
     "lat": -2.530833,
     "lon": -44.298889,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51722,
-    "lon": -44.24111,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.5125,
-    "lon": -44.28889,
     "data": "22/10/1999",
     "nova": false
   },
@@ -33717,24 +31116,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.51722,
-    "lon": -44.24111,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.5125,
-    "lon": -44.28889,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.508611,
     "lon": -44.298889,
     "data": "22/10/1999",
@@ -33791,24 +31172,6 @@
     "municipio": "São Luís",
     "lat": -2.530833,
     "lon": -44.298889,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "São Luís",
-    "lat": -2.51722,
-    "lon": -44.24111,
-    "data": "22/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "São Luís",
-    "lat": -2.5125,
-    "lon": -44.28889,
     "data": "22/10/1999",
     "nova": false
   },
@@ -34286,6 +31649,15 @@
     "municipio": "Paço do Lumiar",
     "lat": -2.54722,
     "lon": -44.17,
+    "data": "22/11/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Paço do Lumiar",
+    "lat": -2.53472,
+    "lon": -44.14861,
     "data": "22/11/2017",
     "nova": false
   },
@@ -36335,24 +33707,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Bom Jesus das Selvas",
-    "lat": -4.48194,
-    "lon": -46.85222,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bom Jesus das Selvas",
-    "lat": -4.48194,
-    "lon": -46.85222,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Conceição do Lago-Açu",
     "lat": -3.83833,
     "lon": -44.895,
@@ -36464,24 +33818,6 @@
     "municipio": "São Benedito do Rio Preto",
     "lat": -3.33333,
     "lon": -43.52861,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Turilândia",
-    "lat": -2.2225,
-    "lon": -45.30639,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Turilândia",
-    "lat": -2.2225,
-    "lon": -45.30639,
     "data": "23/06/2009",
     "nova": false
   },
@@ -36918,24 +34254,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.51055556,
-    "lon": -44.28472222,
-    "data": "23/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.51055556,
-    "lon": -44.28472222,
-    "data": "23/08/2021",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "São José de Ribamar",
@@ -37657,15 +34975,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.48833,
-    "lon": -44.16,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Paço do Lumiar",
     "lat": -2.51528,
@@ -37675,55 +34984,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.48833,
-    "lon": -44.16,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Paço do Lumiar",
     "lat": -2.51528,
     "lon": -44.16917,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.48833,
-    "lon": -44.16,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Raposa",
-    "lat": -2.45278,
-    "lon": -44.14667,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Raposa",
-    "lat": -2.45278,
-    "lon": -44.14667,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Bento",
-    "lat": -2.70222,
-    "lon": -44.8275,
     "data": "23/10/2012",
     "nova": false
   },
@@ -37742,15 +35006,6 @@
     "municipio": "São Luís",
     "lat": -2.61833,
     "lon": -44.2025,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.58722,
-    "lon": -44.20194,
     "data": "23/10/2012",
     "nova": false
   },
@@ -37783,15 +35038,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.52694,
-    "lon": -44.28361,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.64167,
@@ -37805,15 +35051,6 @@
     "municipio": "São Luís",
     "lat": -2.54283,
     "lon": -44.27258,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.52694,
-    "lon": -44.28361,
     "data": "23/10/2012",
     "nova": false
   },
@@ -37839,15 +35076,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.58722,
-    "lon": -44.20194,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
     "lat": -2.5725,
     "lon": -44.33417,
     "data": "23/10/2012",
@@ -37859,15 +35087,6 @@
     "municipio": "São Luís",
     "lat": -2.54283,
     "lon": -44.27258,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.52694,
-    "lon": -44.28361,
     "data": "23/10/2012",
     "nova": false
   },
@@ -38955,6 +36174,15 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São José de Ribamar",
+    "lat": -2.57194,
+    "lon": -44.18278,
+    "data": "24/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "São José de Ribamar",
     "lat": -2.56778,
     "lon": -44.18528,
     "data": "24/10/2017",
@@ -39020,6 +36248,15 @@
     "municipio": "São José de Ribamar",
     "lat": -2.48889,
     "lon": -44.20806,
+    "data": "24/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "São José de Ribamar",
+    "lat": -2.47056,
+    "lon": -44.19667,
     "data": "24/10/2017",
     "nova": false
   },
@@ -40142,15 +37379,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.47833,
-    "lon": -44.18917,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.5175,
     "lon": -44.23167,
@@ -40367,6 +37595,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Açailândia",
+    "lat": -4.94778,
+    "lon": -47.46028,
+    "data": "25/07/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Açailândia",
     "lat": -4.94778,
     "lon": -47.46028,
@@ -41055,33 +38292,6 @@
     "lat": -2.49194,
     "lon": -44.29194,
     "data": "26/04/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.52111,
-    "lon": -44.26306,
-    "data": "26/05/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.52111,
-    "lon": -44.26306,
-    "data": "26/05/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.52111,
-    "lon": -44.26306,
-    "data": "26/05/2011",
     "nova": false
   },
   {
@@ -42117,33 +39327,6 @@
     "lat": -2.510806,
     "lon": -44.285278,
     "data": "26/10/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pinheiro",
-    "lat": -2.52056,
-    "lon": -45.08083,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pinheiro",
-    "lat": -2.52056,
-    "lon": -45.08083,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pinheiro",
-    "lat": -2.52056,
-    "lon": -45.08083,
-    "data": "26/12/2002",
     "nova": false
   },
   {
@@ -43913,51 +41096,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53472,
-    "lon": -44.14861,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.52167,
-    "lon": -44.1075,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53472,
-    "lon": -44.14861,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.53472,
-    "lon": -44.14861,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paço do Lumiar",
-    "lat": -2.52167,
-    "lon": -44.1075,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Santa Helena",
     "lat": -2.72306,
     "lon": -45.53639,
@@ -43988,78 +41126,6 @@
     "municipio": "Santa Luzia",
     "lat": -3.959839,
     "lon": -45.659806,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.55528,
-    "lon": -44.12833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.54792,
-    "lon": -44.09833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.55528,
-    "lon": -44.12833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.55528,
-    "lon": -44.12833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Ribamar",
-    "lat": -2.54792,
-    "lon": -44.09833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Zé Doca",
-    "lat": -3.27278,
-    "lon": -45.65361,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Zé Doca",
-    "lat": -3.27278,
-    "lon": -45.65361,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Zé Doca",
-    "lat": -3.27278,
-    "lon": -45.65361,
     "data": "27/12/2012",
     "nova": false
   },
@@ -44364,8 +41430,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.59866,
-    "lon": -44.22993,
+    "lat": -2.598661,
+    "lon": -44.229931,
     "data": "28/05/2025",
     "nova": false
   },
@@ -44436,8 +41502,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
-    "lat": -2.59866,
-    "lon": -44.22993,
+    "lat": -2.598661,
+    "lon": -44.229931,
     "data": "28/05/2025",
     "nova": false
   },
@@ -45375,15 +42441,6 @@
     "lat": -2.51111,
     "lon": -44.285,
     "data": "29/01/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Igarapé do Meio",
-    "lat": -3.719019,
-    "lon": -45.089781,
-    "data": "29/01/2025",
     "nova": false
   },
   {
@@ -46415,42 +43472,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Itapecuru Mirim",
-    "lat": -3.39917,
-    "lon": -44.34444,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itapecuru Mirim",
-    "lat": -3.39917,
-    "lon": -44.34444,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.60389,
-    "lon": -44.23472,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.54056,
-    "lon": -44.28694,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.60389,
     "lon": -44.23472,
@@ -46460,15 +43481,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.54056,
-    "lon": -44.28694,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.60389,
     "lon": -44.23472,
@@ -46479,8 +43491,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.54056,
-    "lon": -44.28694,
+    "lat": -2.60389,
+    "lon": -44.23472,
     "data": "29/06/2005",
     "nova": false
   },
@@ -46928,6 +43940,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Tuntum",
+    "lat": -5.262833,
+    "lon": -44.635278,
+    "data": "29/09/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Tuntum",
     "lat": -5.262833,
     "lon": -44.635278,
@@ -48943,6 +45964,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itapecuru Mirim",
+    "lat": -3.39917,
+    "lon": -44.34472,
+    "data": "30/05/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Luís",
     "lat": -2.57139,
@@ -49002,6 +46032,33 @@
     "lat": -2.489722,
     "lon": -44.210278,
     "data": "30/05/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Alegre do Pindaré",
+    "lat": -3.72386,
+    "lon": -46.09486,
+    "data": "30/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alto Alegre do Pindaré",
+    "lat": -3.70091,
+    "lon": -45.96388,
+    "data": "30/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Miranda do Norte",
+    "lat": -3.476689,
+    "lon": -44.535361,
+    "data": "30/05/2023",
     "nova": false
   },
   {
@@ -51666,33 +48723,6 @@
     "lat": -3.337269,
     "lon": -45.323603,
     "data": "31/05/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís",
-    "lat": -2.52833,
-    "lon": -44.23556,
-    "data": "31/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Luís",
-    "lat": -2.52833,
-    "lon": -44.23556,
-    "data": "31/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Luís",
-    "lat": -2.52833,
-    "lon": -44.23556,
-    "data": "31/07/2013",
     "nova": false
   },
   {

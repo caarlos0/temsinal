@@ -5367,6 +5367,15 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Macapá",
+    "lat": -0.03414,
+    "lon": -51.04888,
+    "data": "18/10/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Macapá",
     "lat": 0.02638,
     "lon": -51.157,
     "data": "18/10/2021",

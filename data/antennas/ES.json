@@ -3035,15 +3035,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Santa Teresa",
-    "lat": -19.90821,
-    "lon": -40.65388,
-    "data": "02/08/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Vitória",
     "lat": -20.282281,
     "lon": -40.288961,
@@ -4460,15 +4451,6 @@
     "municipio": "Anchieta",
     "lat": -20.81165,
     "lon": -40.634231,
-    "data": "03/02/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Guarapari",
-    "lat": -20.651833,
-    "lon": -40.488503,
     "data": "03/02/2023",
     "nova": false
   },
@@ -6552,15 +6534,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Vila Velha",
-    "lat": -20.358889,
-    "lon": -40.348608,
-    "data": "04/10/2022",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Rio Novo do Sul",
@@ -6719,24 +6692,6 @@
     "municipio": "Iúna",
     "lat": -20.46222,
     "lon": -41.59417,
-    "data": "05/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Laranja da Terra",
-    "lat": -19.89861,
-    "lon": -41.06028,
-    "data": "05/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Laranja da Terra",
-    "lat": -19.89861,
-    "lon": -41.06028,
     "data": "05/05/2015",
     "nova": false
   },
@@ -6953,6 +6908,24 @@
     "municipio": "Guarapari",
     "lat": -20.670839,
     "lon": -40.498278,
+    "data": "05/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Guarapari",
+    "lat": -20.651833,
+    "lon": -40.488503,
+    "data": "05/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Guarapari",
+    "lat": -20.648322,
+    "lon": -40.483806,
     "data": "05/05/2023",
     "nova": false
   },
@@ -9577,6 +9550,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Linhares",
+    "lat": -19.263111,
+    "lon": -40.044389,
+    "data": "07/08/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Linhares",
     "lat": -19.263111,
@@ -11414,15 +11396,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "São Mateus",
-    "lat": -18.7372,
-    "lon": -39.793031,
-    "data": "08/12/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Vitória",
     "lat": -20.308389,
     "lon": -40.295881,
@@ -11787,24 +11760,6 @@
     "lat": -21.02306,
     "lon": -41.6525,
     "data": "09/03/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Vitória",
-    "lat": -20.26694,
-    "lon": -40.28389,
-    "data": "09/05/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Vitória",
-    "lat": -20.26694,
-    "lon": -40.28389,
-    "data": "09/05/2018",
     "nova": false
   },
   {
@@ -14432,24 +14387,6 @@
     "municipio": "Vila Velha",
     "lat": -20.353802,
     "lon": -40.317635,
-    "data": "10/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória",
-    "lat": -20.278823,
-    "lon": -40.243841,
-    "data": "10/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Vitória",
-    "lat": -20.278823,
-    "lon": -40.243841,
     "data": "10/11/1999",
     "nova": false
   },
@@ -24716,6 +24653,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Santa Teresa",
+    "lat": -19.90821,
+    "lon": -40.65388,
+    "data": "14/08/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
     "municipio": "Vitória",
     "lat": -20.27195,
     "lon": -40.32056,
@@ -24890,24 +24836,6 @@
     "municipio": "Guarapari",
     "lat": -20.67084,
     "lon": -40.498278,
-    "data": "14/11/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Guarapari",
-    "lat": -20.648322,
-    "lon": -40.483806,
-    "data": "14/11/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Neiva",
-    "lat": -19.766626,
-    "lon": -40.386957,
     "data": "14/11/2023",
     "nova": false
   },
@@ -44372,15 +44300,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Cachoeiro de Itapemirim",
-    "lat": -20.803639,
-    "lon": -41.122531,
-    "data": "21/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "João Neiva",
     "lat": -19.686614,
     "lon": -40.391397,
@@ -50295,15 +50214,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Vitória",
-    "lat": -20.3075,
-    "lon": -40.32972,
-    "data": "24/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vitória",
     "lat": -20.29820833,
     "lon": -40.29668889,
     "data": "24/04/2014",
@@ -50315,15 +50225,6 @@
     "municipio": "Vitória",
     "lat": -20.31139,
     "lon": -40.30083,
-    "data": "24/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória",
-    "lat": -20.3075,
-    "lon": -40.32972,
     "data": "24/04/2014",
     "nova": false
   },
@@ -62886,15 +62787,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Vila Velha",
-    "lat": -20.34194,
-    "lon": -40.28833,
-    "data": "29/10/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Vila Velha",
     "lat": -20.34056,
     "lon": -40.30806,
     "data": "29/10/2019",
@@ -65728,6 +65620,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Vila Velha",
+    "lat": -20.34194,
+    "lon": -40.28833,
+    "data": "29/12/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Vitória",
     "lat": -20.31222,
@@ -66908,6 +66809,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
+    "municipio": "Barra de São Francisco",
+    "lat": -18.589364,
+    "lon": -40.888125,
+    "data": "30/09/2016",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
     "municipio": "Barra de São Francisco",
     "lat": -18.589364,
     "lon": -40.888125,
@@ -68213,33 +68123,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Barra de São Francisco",
-    "lat": -18.664673,
-    "lon": -40.801633,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Barra de São Francisco",
-    "lat": -18.589383,
-    "lon": -40.895289,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Boa Esperança",
-    "lat": -18.4243,
-    "lon": -40.399,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Bom Jesus do Norte",
     "lat": -21.123486,
     "lon": -41.675528,
@@ -68294,33 +68177,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Jaguaré",
-    "lat": -18.906389,
-    "lon": -40.169861,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Neiva",
-    "lat": -19.726684,
-    "lon": -40.360625,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Marilândia",
-    "lat": -19.362342,
-    "lon": -40.600961,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Mimoso do Sul",
     "lat": -21.074333,
     "lon": -41.485111,
@@ -68339,27 +68195,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Pinheiros",
-    "lat": -18.411374,
-    "lon": -40.214225,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Piúma",
     "lat": -20.838722,
     "lon": -40.727183,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Serra",
-    "lat": -20.12703,
-    "lon": -40.19925,
     "data": "31/07/2024",
     "nova": false
   },
@@ -68378,24 +68216,6 @@
     "municipio": "Serra",
     "lat": -20.060631,
     "lon": -40.187761,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Viana",
-    "lat": -20.425531,
-    "lon": -40.459231,
-    "data": "31/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Vila Velha",
-    "lat": -20.361096,
-    "lon": -40.295914,
     "data": "31/07/2024",
     "nova": false
   },

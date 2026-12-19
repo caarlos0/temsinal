@@ -3261,6 +3261,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Paulista",
+    "lat": -7.95278,
+    "lon": -34.89639,
+    "data": "02/08/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Paulista",
     "lat": -7.928555,
     "lon": -34.892527,
     "data": "02/08/2021",
@@ -3272,6 +3281,15 @@
     "municipio": "Paulista",
     "lat": -7.862917,
     "lon": -34.836694,
+    "data": "02/08/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Paulista",
+    "lat": -7.95278,
+    "lon": -34.89639,
     "data": "02/08/2021",
     "nova": false
   },
@@ -3299,6 +3317,15 @@
     "municipio": "Paulista",
     "lat": -7.862917,
     "lon": -34.836694,
+    "data": "02/08/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Paulista",
+    "lat": -7.95278,
+    "lon": -34.89639,
     "data": "02/08/2021",
     "nova": false
   },
@@ -6122,33 +6149,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Bezerros",
-    "lat": -8.23556,
-    "lon": -35.73333,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bezerros",
-    "lat": -8.23556,
-    "lon": -35.73333,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Bezerros",
-    "lat": -8.23556,
-    "lon": -35.73333,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Cabo de Santo Agostinho",
     "lat": -8.33639,
     "lon": -34.95722,
@@ -6213,26 +6213,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Caruaru",
-    "lat": -8.28583,
-    "lon": -35.97028,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
     "lat": -8.25333,
     "lon": -35.97639,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.28583,
-    "lon": -35.97028,
     "data": "03/08/2005",
     "nova": false
   },
@@ -6251,159 +6233,6 @@
     "municipio": "Caruaru",
     "lat": -8.25333,
     "lon": -35.97639,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Igarassu",
-    "lat": -7.88528,
-    "lon": -34.91,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Igarassu",
-    "lat": -7.88528,
-    "lon": -34.91,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.52778,
-    "lon": -35.00917,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.52778,
-    "lon": -35.00917,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20056,
-    "lon": -34.93111,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.18556,
-    "lon": -34.91944,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.103,
-    "lon": -34.9928,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.07222,
-    "lon": -34.99694,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20056,
-    "lon": -34.93111,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.18556,
-    "lon": -34.91944,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.103,
-    "lon": -34.9928,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.07222,
-    "lon": -34.99694,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.18556,
-    "lon": -34.91944,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.103,
-    "lon": -34.9928,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.07222,
-    "lon": -34.99694,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.97639,
-    "lon": -34.90056,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.08778,
-    "lon": -34.89,
     "data": "03/08/2005",
     "nova": false
   },
@@ -6427,60 +6256,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05694,
-    "lon": -34.95778,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05694,
-    "lon": -34.8925,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.04556,
-    "lon": -34.89639,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03639,
-    "lon": -34.88611,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03333,
-    "lon": -34.93417,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.08778,
-    "lon": -34.89,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.05806,
@@ -6490,127 +6265,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05694,
-    "lon": -34.95778,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05694,
-    "lon": -34.8925,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.04556,
-    "lon": -34.89639,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03639,
-    "lon": -34.88611,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03333,
-    "lon": -34.93417,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.08778,
-    "lon": -34.89,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
     "lat": -8.05806,
     "lon": -34.90472,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.05694,
-    "lon": -34.95778,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.05694,
-    "lon": -34.8925,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04556,
-    "lon": -34.89639,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03639,
-    "lon": -34.88611,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03333,
-    "lon": -34.93417,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Lourenço da Mata",
-    "lat": -8.00694,
-    "lon": -35.02667,
-    "data": "03/08/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Lourenço da Mata",
-    "lat": -7.98361,
-    "lon": -35.06917,
     "data": "03/08/2005",
     "nova": false
   },
@@ -6998,24 +6656,6 @@
     "municipio": "Pombos",
     "lat": -8.151083,
     "lon": -35.392583,
-    "data": "03/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ribeirão",
-    "lat": -8.51139,
-    "lon": -35.38083,
-    "data": "03/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ribeirão",
-    "lat": -8.51139,
-    "lon": -35.38083,
     "data": "03/09/2009",
     "nova": false
   },
@@ -7776,6 +7416,33 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Carpina",
+    "lat": -7.845244,
+    "lon": -35.253592,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Caruaru",
+    "lat": -8.295036,
+    "lon": -35.952106,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Caruaru",
+    "lat": -8.295036,
+    "lon": -35.952106,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Santa Terezinha",
@@ -8502,6 +8169,15 @@
     "lat": -8.186258,
     "lon": -34.932233,
     "data": "04/04/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Caruaru",
+    "lat": -8.29917,
+    "lon": -35.97278,
+    "data": "04/04/2016",
     "nova": false
   },
   {
@@ -11314,6 +10990,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Sirinhaém",
+    "lat": -8.59417,
+    "lon": -35.11083,
+    "data": "05/08/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Bento do Una",
     "lat": -8.52806,
@@ -13124,45 +12809,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Barreiros",
-    "lat": -8.80694,
-    "lon": -35.19694,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Bezerros",
-    "lat": -8.24333,
-    "lon": -35.75361,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28333,
-    "lon": -35.035,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Cabo de Santo Agostinho",
     "lat": -8.26806,
     "lon": -35.05056,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28333,
-    "lon": -35.035,
     "data": "06/11/2002",
     "nova": false
   },
@@ -13179,611 +12828,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28333,
-    "lon": -35.035,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabo de Santo Agostinho",
     "lat": -8.26806,
     "lon": -35.05056,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Camaragibe",
-    "lat": -7.94472,
-    "lon": -35.02083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
-    "lat": -8.28361,
-    "lon": -35.96972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.28361,
-    "lon": -35.96972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Goiana",
-    "lat": -7.55806,
-    "lon": -35.00083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Goiana",
-    "lat": -7.55806,
-    "lon": -35.00083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiana",
-    "lat": -7.55806,
-    "lon": -35.00083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.46556,
-    "lon": -34.99472,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.39639,
-    "lon": -34.98083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.46556,
-    "lon": -34.99472,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.39639,
-    "lon": -34.98083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.16583,
-    "lon": -34.93222,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.16583,
-    "lon": -34.93222,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.16583,
-    "lon": -34.93222,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.99528,
-    "lon": -34.85278,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.99528,
-    "lon": -34.85278,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -7.99528,
-    "lon": -34.85278,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Palmares",
-    "lat": -8.67639,
-    "lon": -35.59111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.91917,
-    "lon": -34.82778,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.89167,
-    "lon": -34.83111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.91917,
-    "lon": -34.82778,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.89167,
-    "lon": -34.83111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.13472,
-    "lon": -34.90583,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.13389,
-    "lon": -34.94389,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.12,
-    "lon": -34.90139,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.11639,
-    "lon": -34.89306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.07056,
-    "lon": -34.92972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06806,
-    "lon": -34.9875,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06417,
-    "lon": -34.87667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06083,
-    "lon": -34.88306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05222,
-    "lon": -34.89083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.0475,
-    "lon": -34.87889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03833,
-    "lon": -34.91528,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.02278,
-    "lon": -34.92944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.01361,
-    "lon": -34.91111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -7.98889,
-    "lon": -34.93111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.13472,
-    "lon": -34.90583,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.13389,
-    "lon": -34.94389,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.12,
-    "lon": -34.90139,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.11639,
-    "lon": -34.89306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.07056,
-    "lon": -34.92972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06806,
-    "lon": -34.9875,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06417,
-    "lon": -34.87667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06083,
-    "lon": -34.88306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05222,
-    "lon": -34.89083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.0475,
-    "lon": -34.87889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03833,
-    "lon": -34.91528,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.02278,
-    "lon": -34.92944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.01361,
-    "lon": -34.91111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -7.98889,
-    "lon": -34.93111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.13472,
-    "lon": -34.90583,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.13389,
-    "lon": -34.94389,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.12,
-    "lon": -34.90139,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.11639,
-    "lon": -34.89306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.07056,
-    "lon": -34.92972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06806,
-    "lon": -34.9875,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06417,
-    "lon": -34.87667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06083,
-    "lon": -34.88306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.05222,
-    "lon": -34.89083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.0475,
-    "lon": -34.87889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03833,
-    "lon": -34.91528,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.02278,
-    "lon": -34.92944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -7.98889,
-    "lon": -34.93111,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Cruz do Capibaribe",
-    "lat": -7.95639,
-    "lon": -36.20389,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Cruz do Capibaribe",
-    "lat": -7.95639,
-    "lon": -36.20389,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tamandaré",
-    "lat": -8.75861,
-    "lon": -35.10389,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Tamandaré",
-    "lat": -8.75861,
-    "lon": -35.10389,
     "data": "06/11/2002",
     "nova": false
   },
@@ -14745,15 +13791,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17222,
-    "lon": -35.00111,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.13972,
     "lon": -34.96944,
     "data": "07/02/2006",
@@ -14770,33 +13807,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.11056,
-    "lon": -34.96389,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08222,
-    "lon": -34.985,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17222,
-    "lon": -35.00111,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.13972,
@@ -14806,163 +13816,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.11056,
-    "lon": -34.96389,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08222,
-    "lon": -34.985,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17222,
-    "lon": -35.00111,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.13972,
     "lon": -34.96944,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.11056,
-    "lon": -34.96389,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08222,
-    "lon": -34.985,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.98583,
-    "lon": -34.85472,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.98583,
-    "lon": -34.85472,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -7.98583,
-    "lon": -34.85472,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.95,
-    "lon": -34.86639,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.93889,
-    "lon": -34.87417,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.90472,
-    "lon": -34.82972,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.95,
-    "lon": -34.86639,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.93889,
-    "lon": -34.87417,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.90472,
-    "lon": -34.82972,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.95,
-    "lon": -34.86639,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.93889,
-    "lon": -34.87417,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.12028,
-    "lon": -34.93472,
     "data": "07/02/2006",
     "nova": false
   },
@@ -14972,24 +13829,6 @@
     "municipio": "Recife",
     "lat": -8.10056,
     "lon": -34.94889,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.085,
-    "lon": -34.96861,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06583,
-    "lon": -34.88944,
     "data": "07/02/2006",
     "nova": false
   },
@@ -15004,118 +13843,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.01361,
-    "lon": -34.92306,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.0075,
-    "lon": -34.89528,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.12028,
-    "lon": -34.93472,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.10056,
     "lon": -34.94889,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.085,
-    "lon": -34.96861,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06583,
-    "lon": -34.88944,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.01361,
-    "lon": -34.92306,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.0075,
-    "lon": -34.89528,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.12028,
-    "lon": -34.93472,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.085,
-    "lon": -34.96861,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06583,
-    "lon": -34.88944,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.01361,
-    "lon": -34.92306,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.0075,
-    "lon": -34.89528,
     "data": "07/02/2006",
     "nova": false
   },
@@ -15972,15 +14703,6 @@
     "lat": -7.99733,
     "lon": -34.93642,
     "data": "07/12/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Serra Talhada",
-    "lat": -7.9925,
-    "lon": -38.30111,
-    "data": "07/12/2016",
     "nova": false
   },
   {
@@ -17578,37 +16300,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.92972,
-    "lon": -34.90361,
-    "data": "08/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28278,
-    "lon": -35.02861,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Cabo de Santo Agostinho",
     "lat": -8.28194,
     "lon": -35.01889,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28278,
-    "lon": -35.02861,
     "data": "08/04/2014",
     "nova": false
   },
@@ -17660,87 +16355,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.22333,
-    "lon": -34.94917,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15778,
-    "lon": -34.91806,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08833,
-    "lon": -35.02556,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.22333,
-    "lon": -34.94917,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15778,
-    "lon": -34.91806,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08833,
-    "lon": -35.02556,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.22333,
-    "lon": -34.94917,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15778,
-    "lon": -34.91806,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08833,
-    "lon": -35.02556,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Olinda",
     "lat": -8.00083,
     "lon": -34.88028,
@@ -17769,35 +16383,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.10944,
-    "lon": -34.90583,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.08608,
     "lon": -34.8916,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.07056,
-    "lon": -34.94778,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05444,
-    "lon": -34.90833,
     "data": "08/04/2014",
     "nova": false
   },
@@ -17823,35 +16410,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.10944,
-    "lon": -34.90583,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.08608,
     "lon": -34.8916,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.07056,
-    "lon": -34.94778,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05444,
-    "lon": -34.90833,
     "data": "08/04/2014",
     "nova": false
   },
@@ -17877,35 +16437,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.10944,
-    "lon": -34.90583,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.08608,
     "lon": -34.8916,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.07056,
-    "lon": -34.94778,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.05444,
-    "lon": -34.90833,
     "data": "08/04/2014",
     "nova": false
   },
@@ -18257,24 +16790,6 @@
     "municipio": "Limoeiro",
     "lat": -7.874442,
     "lon": -35.45701,
-    "data": "08/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.04142,
-    "lon": -34.88424,
-    "data": "08/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04142,
-    "lon": -34.88424,
     "data": "08/08/2023",
     "nova": false
   },
@@ -19190,24 +17705,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "São Lourenço da Mata",
-    "lat": -7.99861,
-    "lon": -35.02972,
-    "data": "08/11/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Lourenço da Mata",
-    "lat": -7.99861,
-    "lon": -35.02972,
-    "data": "08/11/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Abreu e Lima",
     "lat": -7.935167,
     "lon": -34.905006,
@@ -19558,15 +18055,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.017944,
-    "lon": -34.942694,
-    "data": "08/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
     "lat": -8.108136,
@@ -19585,15 +18073,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.017944,
-    "lon": -34.942694,
-    "data": "08/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Recife",
     "lat": -8.108138,
@@ -19607,15 +18086,6 @@
     "municipio": "Recife",
     "lat": -8.081258,
     "lon": -34.921425,
-    "data": "08/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
-    "lat": -8.017944,
-    "lon": -34.942694,
     "data": "08/11/2022",
     "nova": false
   },
@@ -20637,15 +19107,6 @@
     "nova": true
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Igarassu",
-    "lat": -7.86306,
-    "lon": -34.905,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Afrânio",
@@ -21012,24 +19473,6 @@
     "lat": -8.29102,
     "lon": -35.97066,
     "data": "09/12/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Gravatá",
-    "lat": -8.2,
-    "lon": -35.59111,
-    "data": "10/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Gravatá",
-    "lat": -8.2,
-    "lon": -35.59111,
-    "data": "10/01/2018",
     "nova": false
   },
   {
@@ -22812,6 +21255,24 @@
     "lat": -7.938472,
     "lon": -34.889777,
     "data": "10/09/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Caruaru",
+    "lat": -8.282842,
+    "lon": -35.964339,
+    "data": "10/09/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Caruaru",
+    "lat": -8.282842,
+    "lon": -35.964339,
+    "data": "10/09/2024",
     "nova": false
   },
   {
@@ -25643,24 +24104,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Parnamirim",
-    "lat": -8.09306,
-    "lon": -39.57917,
-    "data": "11/10/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Joaquim do Monte",
-    "lat": -8.43306,
-    "lon": -35.8,
-    "data": "11/10/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Tacaratu",
     "lat": -9.07222,
     "lon": -38.12667,
@@ -25983,15 +24426,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.10861,
-    "lon": -35.2125,
-    "data": "12/02/2003",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Jaboatão dos Guararapes",
@@ -26138,33 +24572,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.255,
-    "lon": -34.945,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.255,
-    "lon": -34.945,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fernando de Noronha",
-    "lat": -3.84861,
-    "lon": -32.41028,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Ipojuca",
     "lat": -8.37944,
     "lon": -34.98278,
@@ -26191,34 +24598,7 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.01796,
-    "lon": -34.9427,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03463,
-    "lon": -34.8995,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.01796,
-    "lon": -34.9427,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Recife",
     "lat": -8.03463,
     "lon": -34.8995,
@@ -26229,8 +24609,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.01796,
-    "lon": -34.9427,
+    "lat": -8.03463,
+    "lon": -34.8995,
     "data": "12/05/2015",
     "nova": false
   },
@@ -26831,24 +25211,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Igarassu",
-    "lat": -7.83139,
-    "lon": -34.90111,
-    "data": "12/11/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Igarassu",
-    "lat": -7.83139,
-    "lon": -34.90111,
-    "data": "12/11/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.08806,
     "lon": -34.97472,
@@ -26861,15 +25223,6 @@
     "municipio": "Paulista",
     "lat": -7.95861,
     "lon": -34.87583,
-    "data": "12/11/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.11944,
-    "lon": -34.9025,
     "data": "12/11/2014",
     "nova": false
   },
@@ -28092,15 +26445,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Garanhuns",
-    "lat": -8.89,
-    "lon": -36.49444,
-    "data": "13/03/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Garanhuns",
     "lat": -8.889861,
     "lon": -36.483639,
     "data": "13/03/2009",
@@ -28128,15 +26472,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Garanhuns",
-    "lat": -8.89,
-    "lon": -36.49444,
-    "data": "13/03/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Garanhuns",
     "lat": -8.889861,
     "lon": -36.483639,
     "data": "13/03/2009",
@@ -28157,15 +26492,6 @@
     "municipio": "Garanhuns",
     "lat": -8.90444,
     "lon": -36.47917,
-    "data": "13/03/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Garanhuns",
-    "lat": -8.89,
-    "lon": -36.49444,
     "data": "13/03/2009",
     "nova": false
   },
@@ -30782,54 +29108,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Camaragibe",
-    "lat": -8.00583,
-    "lon": -34.99306,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Camaragibe",
-    "lat": -7.93556,
-    "lon": -35.02917,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Camaragibe",
-    "lat": -8.00583,
-    "lon": -34.99306,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Camaragibe",
-    "lat": -7.93556,
-    "lon": -35.02917,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Gravatá",
     "lat": -8.2175,
     "lon": -35.56722,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.39389,
-    "lon": -35.0575,
     "data": "13/12/2013",
     "nova": false
   },
@@ -32104,15 +30385,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Gameleira",
-    "lat": -8.58444,
-    "lon": -35.38111,
-    "data": "14/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Gameleira",
     "lat": -8.706722,
@@ -32608,10 +30880,28 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
+    "lat": -8.04389,
+    "lon": -34.87528,
+    "data": "14/07/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.065416,
     "lon": -34.87375,
+    "data": "14/07/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
+    "lat": -8.04389,
+    "lon": -34.87528,
     "data": "14/07/2015",
     "nova": false
   },
@@ -34182,15 +32472,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José da Coroa Grande",
-    "lat": -8.88639,
-    "lon": -35.16083,
-    "data": "15/04/2014",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiana",
@@ -34642,24 +32923,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Lourenço da Mata",
-    "lat": -8.04611,
-    "lon": -35.01167,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Lourenço da Mata",
-    "lat": -8.04611,
-    "lon": -35.01167,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Camaragibe",
     "lat": -8.02111,
@@ -34737,6 +33000,24 @@
     "lat": -8.019111,
     "lon": -35.002194,
     "data": "15/07/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
+    "lat": -8.04142,
+    "lon": -34.88424,
+    "data": "15/07/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Recife",
+    "lat": -8.04142,
+    "lon": -34.88424,
+    "data": "15/07/2024",
     "nova": false
   },
   {
@@ -37117,10 +35398,28 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Ipojuca",
+    "lat": -8.43278,
+    "lon": -34.98167,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Ipojuca",
     "lat": -8.43944,
     "lon": -35.01972,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Ipojuca",
+    "lat": -8.43278,
+    "lon": -34.98167,
     "data": "16/10/2008",
     "nova": false
   },
@@ -37164,6 +35463,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.21806,
+    "lon": -34.93167,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.183169,
     "lon": -34.91925,
     "data": "16/10/2008",
@@ -37191,6 +35499,15 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.21806,
+    "lon": -34.93167,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.183169,
     "lon": -34.91925,
     "data": "16/10/2008",
@@ -37211,6 +35528,15 @@
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.155583,
     "lon": -34.910417,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.21806,
+    "lon": -34.93167,
     "data": "16/10/2008",
     "nova": false
   },
@@ -37758,8 +36084,26 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
+    "lat": -8.12778,
+    "lon": -34.90694,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
     "lat": -8.12275,
     "lon": -34.955694,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
+    "lat": -8.11889,
+    "lon": -34.89694,
     "data": "16/10/2008",
     "nova": false
   },
@@ -37830,6 +36174,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
+    "lat": -8.06917,
+    "lon": -34.88194,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
     "lat": -8.06611,
     "lon": -34.88167,
     "data": "16/10/2008",
@@ -37849,6 +36202,15 @@
     "tecnologia": "2G",
     "municipio": "Recife",
     "lat": -8.0625,
+    "lon": -34.89833,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
+    "lat": -8.0625,
     "lon": -34.88,
     "data": "16/10/2008",
     "nova": false
@@ -37859,6 +36221,15 @@
     "municipio": "Recife",
     "lat": -8.05575,
     "lon": -34.945278,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
+    "lat": -8.05472,
+    "lon": -34.89833,
     "data": "16/10/2008",
     "nova": false
   },
@@ -37886,15 +36257,6 @@
     "municipio": "Recife",
     "lat": -8.034417,
     "lon": -34.902889,
-    "data": "16/10/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.019278,
-    "lon": -34.914972,
     "data": "16/10/2008",
     "nova": false
   },
@@ -37938,8 +36300,26 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
+    "lat": -8.12778,
+    "lon": -34.90694,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
     "lat": -8.12275,
     "lon": -34.955694,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
+    "lat": -8.11889,
+    "lon": -34.89694,
     "data": "16/10/2008",
     "nova": false
   },
@@ -38029,6 +36409,15 @@
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.0625,
+    "lon": -34.89833,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
+    "lat": -8.0625,
     "lon": -34.88,
     "data": "16/10/2008",
     "nova": false
@@ -38039,6 +36428,15 @@
     "municipio": "Recife",
     "lat": -8.05575,
     "lon": -34.945278,
+    "data": "16/10/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
+    "lat": -8.05472,
+    "lon": -34.89833,
     "data": "16/10/2008",
     "nova": false
   },
@@ -38066,15 +36464,6 @@
     "municipio": "Recife",
     "lat": -8.034417,
     "lon": -34.902889,
-    "data": "16/10/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.019278,
-    "lon": -34.914972,
     "data": "16/10/2008",
     "nova": false
   },
@@ -38291,15 +36680,6 @@
     "municipio": "Recife",
     "lat": -8.034417,
     "lon": -34.902889,
-    "data": "16/10/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.019278,
-    "lon": -34.914972,
     "data": "16/10/2008",
     "nova": false
   },
@@ -38523,15 +36903,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Recife",
-    "lat": -8.019278,
-    "lon": -34.914972,
-    "data": "16/10/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
     "lat": -8.006139,
     "lon": -34.920528,
     "data": "16/10/2008",
@@ -38868,15 +37239,6 @@
     "lat": -7.96539,
     "lon": -34.92119,
     "data": "16/11/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bom Conselho",
-    "lat": -9.177669,
-    "lon": -36.697919,
-    "data": "16/11/2022",
     "nova": false
   },
   {
@@ -39512,24 +37874,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Igarassu",
-    "lat": -7.87417,
-    "lon": -34.90472,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Igarassu",
-    "lat": -7.87417,
-    "lon": -34.90472,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Olinda",
     "lat": -7.97611,
     "lon": -34.85306,
@@ -39610,15 +37954,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03806,
-    "lon": -34.96139,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.11633,
@@ -39641,15 +37976,6 @@
     "municipio": "Recife",
     "lat": -8.064444,
     "lon": -34.919861,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03806,
-    "lon": -34.96139,
     "data": "17/04/2013",
     "nova": false
   },
@@ -39999,15 +38325,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Ipojuca",
-    "lat": -8.551306,
-    "lon": -35.011194,
-    "data": "17/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
     "lat": -8.39694,
     "lon": -35.06306,
     "data": "17/07/2019",
@@ -40017,26 +38334,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Ipojuca",
-    "lat": -8.551306,
-    "lon": -35.011194,
-    "data": "17/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
     "lat": -8.39694,
     "lon": -35.06306,
-    "data": "17/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ipojuca",
-    "lat": -8.551306,
-    "lon": -35.011194,
     "data": "17/07/2019",
     "nova": false
   },
@@ -40280,33 +38579,6 @@
     "municipio": "Cabo de Santo Agostinho",
     "lat": -8.23194,
     "lon": -34.97861,
-    "data": "17/10/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03806,
-    "lon": -34.93694,
-    "data": "17/10/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03806,
-    "lon": -34.93694,
-    "data": "17/10/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03806,
-    "lon": -34.93694,
     "data": "17/10/2013",
     "nova": false
   },
@@ -40397,15 +38669,6 @@
     "municipio": "Garanhuns",
     "lat": -8.87583,
     "lon": -36.46583,
-    "data": "17/10/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Petrolina",
-    "lat": -9.39222,
-    "lon": -40.51333,
     "data": "17/10/2017",
     "nova": false
   },
@@ -40928,24 +39191,6 @@
     "municipio": "Ilha de Itamaracá",
     "lat": -7.79758,
     "lon": -34.84664,
-    "data": "18/03/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.93861,
-    "lon": -34.87722,
-    "data": "18/03/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.93861,
-    "lon": -34.87722,
     "data": "18/03/2019",
     "nova": false
   },
@@ -42539,15 +40784,6 @@
     "municipio": "Carnaubeira da Penha",
     "lat": -8.32167,
     "lon": -38.74361,
-    "data": "18/09/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.48333,
-    "lon": -35.0,
     "data": "18/09/2017",
     "nova": false
   },
@@ -44588,87 +42824,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Camaragibe",
-    "lat": -8.02083,
-    "lon": -34.98028,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Camaragibe",
-    "lat": -8.00139,
-    "lon": -34.97194,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Camaragibe",
-    "lat": -8.02083,
-    "lon": -34.98028,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Carpina",
-    "lat": -7.85417,
-    "lon": -35.25611,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Carpina",
-    "lat": -7.85417,
-    "lon": -35.25611,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Carpina",
-    "lat": -7.85417,
-    "lon": -35.25611,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
-    "lat": -8.28972,
-    "lon": -35.98278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.28972,
-    "lon": -35.98278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caruaru",
-    "lat": -8.28972,
-    "lon": -35.98278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Cupira",
     "lat": -8.61167,
     "lon": -35.95444,
@@ -44678,24 +42833,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Fernando de Noronha",
-    "lat": -3.84722,
-    "lon": -32.4016,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17361,
-    "lon": -34.92917,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.16389,
     "lon": -34.92444,
@@ -44708,15 +42845,6 @@
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.11056,
     "lon": -35.02278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17361,
-    "lon": -34.92917,
     "data": "19/04/2005",
     "nova": false
   },
@@ -44742,15 +42870,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17361,
-    "lon": -34.92917,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.16389,
     "lon": -34.92444,
     "data": "19/04/2005",
@@ -44762,42 +42881,6 @@
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.11056,
     "lon": -35.02278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.9975,
-    "lon": -34.83889,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.99694,
-    "lon": -34.86417,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.97611,
-    "lon": -34.83444,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.97417,
-    "lon": -34.84611,
     "data": "19/04/2005",
     "nova": false
   },
@@ -44812,87 +42895,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.9975,
-    "lon": -34.83889,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.99694,
-    "lon": -34.86417,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.97611,
-    "lon": -34.83444,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.97417,
-    "lon": -34.84611,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -7.9975,
-    "lon": -34.83889,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -7.99694,
-    "lon": -34.86417,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -7.97611,
-    "lon": -34.83444,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.95194,
-    "lon": -34.8725,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.93722,
-    "lon": -34.89472,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
     "lat": -8.13258,
@@ -44904,134 +42906,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.12417,
-    "lon": -34.95389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.11889,
-    "lon": -34.89694,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.09056,
-    "lon": -34.92722,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06778,
-    "lon": -34.87694,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.065,
-    "lon": -34.87333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06306,
-    "lon": -34.87917,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.0625,
-    "lon": -34.89833,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.05722,
     "lon": -34.88972,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05056,
-    "lon": -34.93278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.04667,
-    "lon": -34.89194,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03306,
-    "lon": -34.92056,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.02361,
-    "lon": -34.92361,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.02083,
-    "lon": -34.95306,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.01889,
-    "lon": -34.91611,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.01583,
-    "lon": -34.89139,
     "data": "19/04/2005",
     "nova": false
   },
@@ -45057,125 +42933,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.12417,
-    "lon": -34.95389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.11889,
-    "lon": -34.89694,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.09056,
-    "lon": -34.92722,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06778,
-    "lon": -34.87694,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.065,
-    "lon": -34.87333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06306,
-    "lon": -34.87917,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.0625,
-    "lon": -34.89833,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.05722,
     "lon": -34.88972,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05056,
-    "lon": -34.93278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.04667,
-    "lon": -34.89194,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03306,
-    "lon": -34.92056,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.02361,
-    "lon": -34.92361,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.02083,
-    "lon": -34.95306,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.01583,
-    "lon": -34.89139,
     "data": "19/04/2005",
     "nova": false
   },
@@ -45201,98 +42960,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.12417,
-    "lon": -34.95389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.09056,
-    "lon": -34.92722,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.065,
-    "lon": -34.87333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06306,
-    "lon": -34.87917,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.05722,
     "lon": -34.88972,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.05056,
-    "lon": -34.93278,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04667,
-    "lon": -34.89194,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03306,
-    "lon": -34.92056,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.02361,
-    "lon": -34.92361,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.02083,
-    "lon": -34.95306,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.01583,
-    "lon": -34.89139,
     "data": "19/04/2005",
     "nova": false
   },
@@ -45311,24 +42980,6 @@
     "municipio": "Taquaritinga do Norte",
     "lat": -7.90528,
     "lon": -36.02417,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.11889,
-    "lon": -35.29583,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.11889,
-    "lon": -35.29583,
     "data": "19/04/2005",
     "nova": false
   },
@@ -45380,24 +43031,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Gravatá",
-    "lat": -8.21639,
-    "lon": -35.65028,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Gravatá",
-    "lat": -8.21639,
-    "lon": -35.65028,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Itapissuma",
     "lat": -7.79417,
     "lon": -34.92778,
@@ -45410,15 +43043,6 @@
     "municipio": "Itapissuma",
     "lat": -7.79417,
     "lon": -34.92778,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.09583,
-    "lon": -34.97083,
     "data": "19/05/2003",
     "nova": false
   },
@@ -45435,215 +43059,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.03906,
-    "lon": -34.9006,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03906,
-    "lon": -34.9006,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03906,
-    "lon": -34.9006,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Abreu e Lima",
-    "lat": -7.90889,
-    "lon": -34.91361,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Abreu e Lima",
-    "lat": -7.90889,
-    "lon": -34.91361,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28583,
-    "lon": -35.02139,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28583,
-    "lon": -35.02139,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Camutanga",
-    "lat": -7.40972,
-    "lon": -35.27472,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Camutanga",
-    "lat": -7.40972,
-    "lon": -35.27472,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Chã de Alegria",
-    "lat": -7.99694,
-    "lon": -35.21444,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Machados",
-    "lat": -7.685,
-    "lon": -35.51583,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -8.01083,
-    "lon": -34.87444,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -8.005,
-    "lon": -34.85194,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -8.005,
-    "lon": -34.85194,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -8.005,
-    "lon": -34.85194,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.92861,
-    "lon": -34.89222,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.92861,
-    "lon": -34.89222,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.92861,
-    "lon": -34.89222,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.115,
     "lon": -34.95472,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.04389,
-    "lon": -34.87528,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03056,
-    "lon": -34.90417,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.04389,
-    "lon": -34.87528,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03056,
-    "lon": -34.90417,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03056,
-    "lon": -34.90417,
     "data": "19/05/2009",
     "nova": false
   },
@@ -45907,6 +43324,24 @@
     "lon": -36.1028,
     "data": "19/06/2026",
     "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Cabo de Santo Agostinho",
+    "lat": -8.28583,
+    "lon": -35.02139,
+    "data": "19/07/2011",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Cabo de Santo Agostinho",
+    "lat": -8.28583,
+    "lon": -35.02139,
+    "data": "19/07/2011",
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -48287,51 +45722,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.24333,
-    "lon": -34.9925,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.24333,
-    "lon": -34.9925,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.24333,
-    "lon": -34.9925,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06667,
-    "lon": -34.92417,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.00611,
-    "lon": -34.92028,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Recife",
     "lat": -8.00194,
     "lon": -34.92861,
@@ -48340,33 +45730,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06667,
-    "lon": -34.92417,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.00611,
-    "lon": -34.92028,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.00611,
-    "lon": -34.92028,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Lourenço da Mata",
     "lat": -8.04167,
@@ -48587,6 +45950,15 @@
     "municipio": "Afogados da Ingazeira",
     "lat": -7.746641,
     "lon": -37.63573,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Barreiros",
+    "lat": -8.80694,
+    "lon": -35.19694,
     "data": "20/04/2009",
     "nova": false
   },
@@ -51177,15 +48549,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.29056,
-    "lon": -35.06111,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
     "lat": -8.23667,
     "lon": -34.9875,
     "data": "21/01/2010",
@@ -51193,24 +48556,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.29056,
-    "lon": -35.06111,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.29056,
-    "lon": -35.06111,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Camaragibe",
     "lat": -8.01639,
@@ -51224,24 +48569,6 @@
     "municipio": "Camaragibe",
     "lat": -8.01639,
     "lon": -34.98889,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
-    "lat": -8.29611,
-    "lon": -35.95944,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.29611,
-    "lon": -35.95944,
     "data": "21/01/2010",
     "nova": false
   },
@@ -51357,15 +48684,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.13,
-    "lon": -34.95222,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.10806,
     "lon": -34.89167,
     "data": "21/01/2010",
@@ -51391,24 +48709,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05617,
-    "lon": -34.8715,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.13,
-    "lon": -34.95222,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.0725,
@@ -51417,33 +48717,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05617,
-    "lon": -34.8715,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.13,
-    "lon": -34.95222,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.05617,
-    "lon": -34.8715,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Aliança",
@@ -51629,15 +48902,6 @@
     "municipio": "Catende",
     "lat": -8.66683,
     "lon": -35.72453,
-    "data": "21/02/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.46563,
-    "lon": -34.9947,
     "data": "21/02/2005",
     "nova": false
   },
@@ -51654,26 +48918,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Ipojuca",
-    "lat": -8.46563,
-    "lon": -34.9947,
-    "data": "21/02/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
     "lat": -8.43828,
     "lon": -35.02008,
-    "data": "21/02/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "Ipojuca",
-    "lat": -8.46563,
-    "lon": -34.9947,
     "data": "21/02/2005",
     "nova": false
   },
@@ -52369,222 +49615,6 @@
     "lon": -35.27807,
     "data": "21/05/2026",
     "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Abreu e Lima",
-    "lat": -7.91583,
-    "lon": -34.89861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Abreu e Lima",
-    "lat": -7.91583,
-    "lon": -34.89861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Bezerros",
-    "lat": -8.29833,
-    "lon": -35.84389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.355,
-    "lon": -34.95806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.31722,
-    "lon": -34.95389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.29556,
-    "lon": -35.03639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.29361,
-    "lon": -34.95556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.23806,
-    "lon": -34.9825,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.22389,
-    "lon": -34.96583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.355,
-    "lon": -34.95806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.31722,
-    "lon": -34.95389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.29556,
-    "lon": -35.03639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.23806,
-    "lon": -34.9825,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.22389,
-    "lon": -34.96583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.355,
-    "lon": -34.95806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.29556,
-    "lon": -35.03639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.23806,
-    "lon": -34.9825,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Camaragibe",
-    "lat": -8.02389,
-    "lon": -34.995,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Camaragibe",
-    "lat": -8.01278,
-    "lon": -35.00639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Camaragibe",
-    "lat": -8.02389,
-    "lon": -34.995,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Camaragibe",
-    "lat": -8.01278,
-    "lon": -35.00639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Carpina",
-    "lat": -7.84667,
-    "lon": -35.26639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Carpina",
-    "lat": -7.84667,
-    "lon": -35.26639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Carpina",
-    "lat": -7.84667,
-    "lon": -35.26639,
-    "data": "21/06/2002",
-    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -52599,62 +49629,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Caruaru",
-    "lat": -8.29917,
-    "lon": -35.97278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
-    "lat": -8.28833,
-    "lon": -35.95028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
-    "lat": -8.27917,
-    "lon": -35.93333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
     "lat": -8.26972,
     "lon": -35.96806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.29917,
-    "lon": -35.97278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.28833,
-    "lon": -35.95028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.27917,
-    "lon": -35.93333,
     "data": "21/06/2002",
     "nova": false
   },
@@ -52671,35 +49647,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Caruaru",
-    "lat": -8.29917,
-    "lon": -35.97278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caruaru",
     "lat": -8.26972,
     "lon": -35.96806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Escada",
-    "lat": -8.35563889,
-    "lon": -35.23416667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Escada",
-    "lat": -8.35563889,
-    "lon": -35.23416667,
     "data": "21/06/2002",
     "nova": false
   },
@@ -52714,289 +49663,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Goiana",
-    "lat": -7.56361,
-    "lon": -35.01278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Goiana",
     "lat": -7.62778,
     "lon": -34.81278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Goiana",
-    "lat": -7.56361,
-    "lon": -35.01278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiana",
-    "lat": -7.56361,
-    "lon": -35.01278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.80583,
-    "lon": -34.84361,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.7775,
-    "lon": -34.83806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.7425,
-    "lon": -34.83444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.71583,
-    "lon": -34.83972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.80583,
-    "lon": -34.84361,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.7775,
-    "lon": -34.83806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.7425,
-    "lon": -34.83444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.71583,
-    "lon": -34.83972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.55139,
-    "lon": -35.01111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.50389,
-    "lon": -35.00472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.43833,
-    "lon": -35.01972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.41694,
-    "lon": -35.07139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.39694,
-    "lon": -35.06333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.36556,
-    "lon": -35.01278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.55139,
-    "lon": -35.01111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.50389,
-    "lon": -35.00472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.43833,
-    "lon": -35.01972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.41694,
-    "lon": -35.07139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.39694,
-    "lon": -35.06333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ipojuca",
-    "lat": -8.50389,
-    "lon": -35.00472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ipojuca",
-    "lat": -8.41694,
-    "lon": -35.07139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ipojuca",
-    "lat": -8.39694,
-    "lon": -35.06333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Itapissuma",
-    "lat": -7.77472,
-    "lon": -34.89194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itapissuma",
-    "lat": -7.77472,
-    "lon": -34.89194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21806,
-    "lon": -34.93167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21222,
-    "lon": -34.92111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20056,
-    "lon": -34.91833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.19583,
-    "lon": -34.91944,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53013,44 +49683,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.18556,
-    "lon": -34.95278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.18389,
     "lon": -34.92083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17639,
-    "lon": -34.91694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17056,
-    "lon": -34.91528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15556,
-    "lon": -34.91028,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53067,33 +49701,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.13306,
-    "lon": -34.96444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.10083,
-    "lon": -35.02194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08222,
-    "lon": -34.99639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.07917,
     "lon": -34.97333,
     "data": "21/06/2002",
@@ -53103,141 +49710,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21806,
-    "lon": -34.93167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21222,
-    "lon": -34.92111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20056,
-    "lon": -34.91833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.19583,
-    "lon": -34.91944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.18556,
-    "lon": -34.95278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.18389,
-    "lon": -34.92083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17639,
-    "lon": -34.91694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17056,
-    "lon": -34.91528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15556,
-    "lon": -34.91028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.13306,
-    "lon": -34.96444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08222,
-    "lon": -34.99639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21806,
-    "lon": -34.93167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20056,
-    "lon": -34.91833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.19583,
-    "lon": -34.91944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.18556,
-    "lon": -34.95278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.18389,
     "lon": -34.92083,
     "data": "21/06/2002",
@@ -53247,80 +49719,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17639,
-    "lon": -34.91694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17056,
-    "lon": -34.91528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15556,
-    "lon": -34.91028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.13306,
-    "lon": -34.96444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.08222,
-    "lon": -34.99639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Moreno",
-    "lat": -8.11917,
-    "lon": -35.09806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Moreno",
-    "lat": -8.11917,
-    "lon": -35.08917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Moreno",
-    "lat": -8.11917,
-    "lon": -35.09806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Moreno",
-    "lat": -8.11917,
-    "lon": -35.08917,
+    "lat": -8.18389,
+    "lon": -34.92083,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53337,35 +49737,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Olinda",
-    "lat": -8.0175,
-    "lon": -34.86472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -8.01667,
-    "lon": -34.84806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
     "lat": -8.00667,
     "lon": -34.84222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -8.00528,
-    "lon": -34.87278,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53389,55 +49762,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.96722,
-    "lon": -34.8375,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -7.96167,
-    "lon": -34.85278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -8.0175,
-    "lon": -34.86472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -8.01667,
-    "lon": -34.84806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Olinda",
     "lat": -8.00667,
     "lon": -34.84222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -8.00528,
-    "lon": -34.87278,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53461,33 +49789,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.96722,
-    "lon": -34.8375,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.96167,
-    "lon": -34.85278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -8.01667,
-    "lon": -34.84806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Olinda",
     "lat": -8.00667,
@@ -53499,62 +49800,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Olinda",
-    "lat": -8.00528,
-    "lon": -34.87278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
     "lat": -7.9975,
     "lon": -34.8975,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -7.96722,
-    "lon": -34.8375,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paudalho",
-    "lat": -7.9175,
-    "lon": -35.16611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paudalho",
-    "lat": -7.89833,
-    "lon": -35.17583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.96722,
-    "lon": -34.86583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.95278,
-    "lon": -34.89639,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53589,35 +49836,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Paulista",
-    "lat": -7.92694,
-    "lon": -34.85222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
     "lat": -7.85167,
     "lon": -34.83944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.96722,
-    "lon": -34.86583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.95278,
-    "lon": -34.89639,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53643,35 +49863,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Paulista",
-    "lat": -7.92694,
-    "lon": -34.85222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
     "lat": -7.85167,
     "lon": -34.83944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.96722,
-    "lon": -34.86583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.95278,
-    "lon": -34.89639,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53697,44 +49890,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Paulista",
-    "lat": -7.92694,
-    "lon": -34.85222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
     "lat": -7.85167,
     "lon": -34.83944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.14306,
-    "lon": -34.90806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.13806,
-    "lon": -34.905,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.13222,
-    "lon": -34.91306,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53751,44 +49908,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.12778,
-    "lon": -34.90694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.12722,
     "lon": -34.9003,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.12444,
-    "lon": -34.89694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.12417,
-    "lon": -34.90556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.12222,
-    "lon": -34.90583,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53814,26 +49935,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.10936,
-    "lon": -34.8891,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.10861,
     "lon": -34.9125,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.10056,
-    "lon": -34.88583,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53850,35 +49953,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.09528,
-    "lon": -34.8856,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.09111,
-    "lon": -34.91,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.08888889,
     "lon": -34.88152778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.08222,
-    "lon": -34.94083,
     "data": "21/06/2002",
     "nova": false
   },
@@ -53904,24 +49980,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.06917,
-    "lon": -34.90917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06917,
-    "lon": -34.88194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.06333,
     "lon": -34.895,
     "data": "21/06/2002",
@@ -53940,53 +49998,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.06167,
-    "lon": -34.87111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06083,
-    "lon": -34.92472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06028,
-    "lon": -34.88806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05989,
-    "lon": -34.8878,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.05861,
     "lon": -34.93194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05806,
-    "lon": -34.89583,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54012,26 +50025,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.05472,
-    "lon": -34.89833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.05278,
     "lon": -34.94444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.05139,
-    "lon": -34.90222,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54048,35 +50043,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.04944,
-    "lon": -34.92028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.04855556,
-    "lon": -34.91080556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.04583,
     "lon": -34.88833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.045,
-    "lon": -34.90139,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54093,44 +50061,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.04333,
-    "lon": -34.93194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.04194,
     "lon": -34.89667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03972,
-    "lon": -34.94833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03825,
-    "lon": -34.8717,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03722,
-    "lon": -34.87694,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54147,24 +50079,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.03361,
-    "lon": -34.90861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03111,
-    "lon": -34.88,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.03056,
     "lon": -34.95528,
     "data": "21/06/2002",
@@ -54174,62 +50088,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.02917,
-    "lon": -34.89194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.02694,
     "lon": -34.9175,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.02194,
-    "lon": -34.9075,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.01056,
-    "lon": -34.93306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.00333,
-    "lon": -34.92139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.14306,
-    "lon": -34.90806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.13806,
-    "lon": -34.905,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54246,35 +50106,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.12778,
-    "lon": -34.90694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.12722,
     "lon": -34.9003,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.12444,
-    "lon": -34.89694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.12417,
-    "lon": -34.90556,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54291,35 +50124,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.10936,
-    "lon": -34.8891,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.09917,
     "lon": -34.92611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.09528,
-    "lon": -34.8856,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.09111,
-    "lon": -34.91,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54336,26 +50142,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.08222,
-    "lon": -34.94083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.07889,
     "lon": -34.90778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06917,
-    "lon": -34.90917,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54372,44 +50160,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.06167,
-    "lon": -34.87111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06083,
-    "lon": -34.92472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06028,
-    "lon": -34.88806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.05861,
     "lon": -34.93194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05806,
-    "lon": -34.89583,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54435,26 +50187,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.05472,
-    "lon": -34.89833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.05278,
     "lon": -34.94444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.05139,
-    "lon": -34.90222,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54471,35 +50205,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.04944,
-    "lon": -34.92028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.04855556,
-    "lon": -34.91080556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.04583,
     "lon": -34.88833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.045,
-    "lon": -34.90139,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54516,35 +50223,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.04333,
-    "lon": -34.93194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.04194,
     "lon": -34.89667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03972,
-    "lon": -34.94833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03722,
-    "lon": -34.87694,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54561,80 +50241,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.03361,
-    "lon": -34.90861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03111,
-    "lon": -34.88,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03056,
-    "lon": -34.95528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.02917,
-    "lon": -34.89194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.02694,
     "lon": -34.9175,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.02194,
-    "lon": -34.9075,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.00333,
-    "lon": -34.92139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.14306,
-    "lon": -34.90806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.13806,
-    "lon": -34.905,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54660,53 +50268,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.12444,
-    "lon": -34.89694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.12417,
-    "lon": -34.90556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.10936,
-    "lon": -34.8891,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.09917,
     "lon": -34.92611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.09528,
-    "lon": -34.8856,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.09111,
-    "lon": -34.91,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54723,26 +50286,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.08222,
-    "lon": -34.94083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.07889,
     "lon": -34.90778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06917,
-    "lon": -34.90917,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54759,35 +50304,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.06167,
-    "lon": -34.87111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06083,
-    "lon": -34.92472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.05861,
     "lon": -34.93194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.05806,
-    "lon": -34.89583,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54804,35 +50322,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.05139,
-    "lon": -34.90222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.05056,
     "lon": -34.89833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04944,
-    "lon": -34.92028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04855556,
-    "lon": -34.91080556,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54849,44 +50340,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.045,
-    "lon": -34.90139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.04444,
     "lon": -34.95778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04333,
-    "lon": -34.93194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03972,
-    "lon": -34.94833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03722,
-    "lon": -34.87694,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54903,53 +50358,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.03111,
-    "lon": -34.88,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03056,
-    "lon": -34.95528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.02917,
-    "lon": -34.89194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.02694,
     "lon": -34.9175,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.02194,
-    "lon": -34.9075,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.00333,
-    "lon": -34.92139,
     "data": "21/06/2002",
     "nova": false
   },
@@ -54965,90 +50375,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Sirinhaém",
-    "lat": -8.61722,
-    "lon": -35.05639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sirinhaém",
-    "lat": -8.59472,
-    "lon": -35.10639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "São José da Coroa Grande",
     "lat": -8.89972,
     "lon": -35.14778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tamandaré",
-    "lat": -8.735,
-    "lon": -35.09083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.12694,
-    "lon": -35.28806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.12028,
-    "lon": -35.30694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.10889,
-    "lon": -35.28806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.12694,
-    "lon": -35.28806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.12028,
-    "lon": -35.30694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.10889,
-    "lon": -35.28806,
     "data": "21/06/2002",
     "nova": false
   },
@@ -55353,15 +50682,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Abreu e Lima",
-    "lat": -7.91861,
-    "lon": -34.92389,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Abreu e Lima",
     "lat": -7.91675,
     "lon": -34.898167,
     "data": "21/08/2008",
@@ -55380,15 +50700,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Abreu e Lima",
-    "lat": -7.91861,
-    "lon": -34.92389,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Abreu e Lima",
     "lat": -7.91675,
     "lon": -34.898167,
     "data": "21/08/2008",
@@ -55407,15 +50718,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Abreu e Lima",
-    "lat": -7.91861,
-    "lon": -34.92389,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Abreu e Lima",
     "lat": -7.91675,
     "lon": -34.898167,
     "data": "21/08/2008",
@@ -55427,15 +50729,6 @@
     "municipio": "Abreu e Lima",
     "lat": -7.90111,
     "lon": -34.90722,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Abreu e Lima",
-    "lat": -7.91861,
-    "lon": -34.92389,
     "data": "21/08/2008",
     "nova": false
   },
@@ -55481,6 +50774,33 @@
     "municipio": "Arcoverde",
     "lat": -8.42694,
     "lon": -37.01667,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Bezerros",
+    "lat": -8.23556,
+    "lon": -35.73333,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Bezerros",
+    "lat": -8.23556,
+    "lon": -35.73333,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Bezerros",
+    "lat": -8.23556,
+    "lon": -35.73333,
     "data": "21/08/2008",
     "nova": false
   },
@@ -55542,6 +50862,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Cabo de Santo Agostinho",
+    "lat": -8.29361,
+    "lon": -34.95556,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Cabo de Santo Agostinho",
     "lat": -8.284,
     "lon": -35.034806,
     "data": "21/08/2008",
@@ -55805,6 +51134,15 @@
     "municipio": "Camaragibe",
     "lat": -8.024278,
     "lon": -34.994861,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Camaragibe",
+    "lat": -8.02083,
+    "lon": -34.98028,
     "data": "21/08/2008",
     "nova": false
   },
@@ -55850,6 +51188,15 @@
     "municipio": "Camaragibe",
     "lat": -8.024278,
     "lon": -34.994861,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Camaragibe",
+    "lat": -8.02083,
+    "lon": -34.98028,
     "data": "21/08/2008",
     "nova": false
   },
@@ -56336,6 +51683,15 @@
     "municipio": "Goiana",
     "lat": -7.563667,
     "lon": -35.013028,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Ilha de Itamaracá",
+    "lat": -7.80583,
+    "lon": -34.84361,
     "data": "21/08/2008",
     "nova": false
   },
@@ -56354,6 +51710,15 @@
     "municipio": "Ilha de Itamaracá",
     "lat": -7.715861,
     "lon": -34.838972,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Ilha de Itamaracá",
+    "lat": -7.80583,
+    "lon": -34.84361,
     "data": "21/08/2008",
     "nova": false
   },
@@ -56550,6 +51915,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.21222,
+    "lon": -34.92111,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.204861,
     "lon": -34.960833,
     "data": "21/08/2008",
@@ -56561,6 +51935,15 @@
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.20444,
     "lon": -34.92,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.20056,
+    "lon": -34.93111,
     "data": "21/08/2008",
     "nova": false
   },
@@ -56730,6 +52113,15 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.21222,
+    "lon": -34.92111,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.204861,
     "lon": -34.960833,
     "data": "21/08/2008",
@@ -56748,8 +52140,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.19111,
-    "lon": -34.92667,
+    "lat": -8.20056,
+    "lon": -34.93111,
     "data": "21/08/2008",
     "nova": false
   },
@@ -57313,6 +52705,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Limoeiro",
+    "lat": -7.87833,
+    "lon": -35.43944,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Limoeiro",
     "lat": -7.87833,
@@ -57524,6 +52925,15 @@
     "municipio": "Olinda",
     "lat": -7.979167,
     "lon": -34.839306,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Olinda",
+    "lat": -7.97417,
+    "lon": -34.84611,
     "data": "21/08/2008",
     "nova": false
   },
@@ -57632,6 +53042,15 @@
     "municipio": "Olinda",
     "lat": -7.979167,
     "lon": -34.839306,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Olinda",
+    "lat": -7.97417,
+    "lon": -34.84611,
     "data": "21/08/2008",
     "nova": false
   },
@@ -57936,8 +53355,26 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Paulista",
+    "lat": -7.91917,
+    "lon": -34.82778,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Paulista",
     "lat": -7.90475,
     "lon": -34.829972,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Paulista",
+    "lat": -7.89167,
+    "lon": -34.83111,
     "data": "21/08/2008",
     "nova": false
   },
@@ -57990,8 +53427,26 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Paulista",
+    "lat": -7.91917,
+    "lon": -34.82778,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Paulista",
     "lat": -7.90475,
     "lon": -34.829972,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Paulista",
+    "lat": -7.89167,
+    "lon": -34.83111,
     "data": "21/08/2008",
     "nova": false
   },
@@ -58251,15 +53706,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.109528,
-    "lon": -34.905972,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.107833,
     "lon": -34.9245,
     "data": "21/08/2008",
@@ -58386,15 +53832,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.068386,
-    "lon": -34.892767,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.06444,
     "lon": -34.89444,
     "data": "21/08/2008",
@@ -58476,15 +53913,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.054611,
-    "lon": -34.9085,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.052916,
     "lon": -34.884583,
     "data": "21/08/2008",
@@ -58530,15 +53958,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.04639,
-    "lon": -34.88611,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.045444,
     "lon": -34.901833,
     "data": "21/08/2008",
@@ -58550,15 +53969,6 @@
     "municipio": "Recife",
     "lat": -8.043472,
     "lon": -34.951981,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.0425,
-    "lon": -34.8925,
     "data": "21/08/2008",
     "nova": false
   },
@@ -58604,15 +54014,6 @@
     "municipio": "Recife",
     "lat": -8.031,
     "lon": -34.881278,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.029361,
-    "lon": -34.892139,
     "data": "21/08/2008",
     "nova": false
   },
@@ -58710,6 +54111,24 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
+    "lat": -8.01361,
+    "lon": -34.91111,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
+    "lat": -8.0075,
+    "lon": -34.89528,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Recife",
     "lat": -8.004222,
     "lon": -34.906472,
     "data": "21/08/2008",
@@ -58793,15 +54212,6 @@
     "municipio": "Recife",
     "lat": -8.11722,
     "lon": -34.89333,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.109528,
-    "lon": -34.905972,
     "data": "21/08/2008",
     "nova": false
   },
@@ -58917,15 +54327,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.068386,
-    "lon": -34.892767,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.06444,
     "lon": -34.89444,
     "data": "21/08/2008",
@@ -59007,15 +54408,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.054611,
-    "lon": -34.9085,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.052916,
     "lon": -34.884583,
     "data": "21/08/2008",
@@ -59052,15 +54444,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.04639,
-    "lon": -34.88611,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.045444,
     "lon": -34.901833,
     "data": "21/08/2008",
@@ -59072,15 +54455,6 @@
     "municipio": "Recife",
     "lat": -8.043472,
     "lon": -34.951981,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.0425,
-    "lon": -34.8925,
     "data": "21/08/2008",
     "nova": false
   },
@@ -59126,15 +54500,6 @@
     "municipio": "Recife",
     "lat": -8.031,
     "lon": -34.881278,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.029361,
-    "lon": -34.892139,
     "data": "21/08/2008",
     "nova": false
   },
@@ -59225,6 +54590,24 @@
     "municipio": "Recife",
     "lat": -8.013611,
     "lon": -34.923222,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
+    "lat": -8.01361,
+    "lon": -34.91111,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
+    "lat": -8.0075,
+    "lon": -34.89528,
     "data": "21/08/2008",
     "nova": false
   },
@@ -59331,15 +54714,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.109528,
-    "lon": -34.905972,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.107833,
     "lon": -34.9245,
     "data": "21/08/2008",
@@ -59466,15 +54840,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.068386,
-    "lon": -34.892767,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.06444,
     "lon": -34.89444,
     "data": "21/08/2008",
@@ -59556,15 +54921,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.054611,
-    "lon": -34.9085,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.052916,
     "lon": -34.884583,
     "data": "21/08/2008",
@@ -59628,15 +54984,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.0425,
-    "lon": -34.8925,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.04,
     "lon": -34.948333,
     "data": "21/08/2008",
@@ -59675,15 +55022,6 @@
     "municipio": "Recife",
     "lat": -8.031,
     "lon": -34.881278,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.029361,
-    "lon": -34.892139,
     "data": "21/08/2008",
     "nova": false
   },
@@ -59790,6 +55128,15 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
+    "lat": -8.0075,
+    "lon": -34.89528,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Recife",
     "lat": -8.004222,
     "lon": -34.906472,
     "data": "21/08/2008",
@@ -59900,15 +55247,6 @@
     "municipio": "Recife",
     "lat": -8.112194,
     "lon": -34.923222,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
-    "lat": -8.109528,
-    "lon": -34.905972,
     "data": "21/08/2008",
     "nova": false
   },
@@ -60033,15 +55371,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Recife",
-    "lat": -8.068386,
-    "lon": -34.892767,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
     "lat": -8.06444,
     "lon": -34.89444,
     "data": "21/08/2008",
@@ -60123,15 +55452,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Recife",
-    "lat": -8.054611,
-    "lon": -34.9085,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
     "lat": -8.052916,
     "lon": -34.884583,
     "data": "21/08/2008",
@@ -60195,15 +55515,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Recife",
-    "lat": -8.0425,
-    "lon": -34.8925,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
     "lat": -8.04,
     "lon": -34.948333,
     "data": "21/08/2008",
@@ -60242,15 +55553,6 @@
     "municipio": "Recife",
     "lat": -8.031,
     "lon": -34.881278,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
-    "lat": -8.029361,
-    "lon": -34.892139,
     "data": "21/08/2008",
     "nova": false
   },
@@ -60420,6 +55722,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Tamandaré",
+    "lat": -8.75861,
+    "lon": -35.10389,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Tamandaré",
     "lat": -8.738306,
     "lon": -35.161611,
     "data": "21/08/2008",
@@ -60431,6 +55742,15 @@
     "municipio": "Tamandaré",
     "lat": -8.735,
     "lon": -35.09056,
+    "data": "21/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Tamandaré",
+    "lat": -8.75861,
+    "lon": -35.10389,
     "data": "21/08/2008",
     "nova": false
   },
@@ -65279,123 +60599,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Abreu e Lima",
-    "lat": -7.90222,
-    "lon": -34.905,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Abreu e Lima",
-    "lat": -7.90222,
-    "lon": -34.905,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Jardim",
-    "lat": -8.34444,
-    "lon": -36.42556,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Bonito",
-    "lat": -8.46639,
-    "lon": -35.71722,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28972,
-    "lon": -35.035,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caruaru",
-    "lat": -8.27333,
-    "lon": -35.98167,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caruaru",
-    "lat": -8.27333,
-    "lon": -35.98167,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Catende",
-    "lat": -8.66667,
-    "lon": -35.72444,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ipojuca",
-    "lat": -8.43278,
-    "lon": -34.98167,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.43278,
-    "lon": -34.98167,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Itambé",
-    "lat": -7.40444,
-    "lon": -35.11444,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itambé",
-    "lat": -7.40444,
-    "lon": -35.11444,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Itambé",
-    "lat": -7.40444,
-    "lon": -35.11444,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Itapissuma",
     "lat": -7.73333,
     "lon": -34.94194,
@@ -65408,42 +60611,6 @@
     "municipio": "Itapissuma",
     "lat": -7.73333,
     "lon": -34.94194,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15,
-    "lon": -34.92028,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.10944,
-    "lon": -35.00528,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.10944,
-    "lon": -35.00528,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.10944,
-    "lon": -35.00528,
     "data": "22/04/2004",
     "nova": false
   },
@@ -65453,42 +60620,6 @@
     "municipio": "Limoeiro",
     "lat": -7.87833,
     "lon": -35.45361,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Limoeiro",
-    "lat": -7.87833,
-    "lon": -35.43944,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Nazaré da Mata",
-    "lat": -7.74472,
-    "lon": -35.22917,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -8.00361,
-    "lon": -34.88722,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -8.00361,
-    "lon": -34.88722,
     "data": "22/04/2004",
     "nova": false
   },
@@ -65514,51 +60645,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.10694,
-    "lon": -34.92361,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.08389,
-    "lon": -34.95528,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06583,
-    "lon": -34.88167,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.04583,
-    "lon": -34.95,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.03667,
-    "lon": -34.97389,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.03583,
     "lon": -34.91361,
     "data": "22/04/2004",
@@ -65566,15 +60652,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.02667,
-    "lon": -34.90056,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.13625,
@@ -65584,118 +60661,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.10694,
-    "lon": -34.92361,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.06583,
-    "lon": -34.88167,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.03667,
-    "lon": -34.97389,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.02667,
-    "lon": -34.90056,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
     "lat": -8.13625,
     "lon": -34.9024,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.10694,
-    "lon": -34.92361,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.06583,
-    "lon": -34.88167,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.03667,
-    "lon": -34.97389,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.02667,
-    "lon": -34.90056,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Surubim",
-    "lat": -7.8425,
-    "lon": -35.76028,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Bento do Una",
-    "lat": -8.52778,
-    "lon": -36.44333,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Caitano",
-    "lat": -8.32778,
-    "lon": -36.14361,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Timbaúba",
-    "lat": -7.50972,
-    "lon": -35.31444,
     "data": "22/04/2004",
     "nova": false
   },
@@ -69103,24 +64072,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cortês",
-    "lat": -8.46861,
-    "lon": -35.53972,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cortês",
-    "lat": -8.46861,
-    "lon": -35.53972,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Garanhuns",
     "lat": -8.8835,
@@ -69644,96 +64595,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Barreiros",
-    "lat": -8.81361,
-    "lon": -35.19806,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barreiros",
-    "lat": -8.81361,
-    "lon": -35.19806,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Barreiros",
-    "lat": -8.81361,
-    "lon": -35.19806,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20472,
-    "lon": -34.96056,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.16194,
-    "lon": -34.95889,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20472,
-    "lon": -34.96056,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.16194,
-    "lon": -34.95889,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.20472,
-    "lon": -34.96056,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.16194,
-    "lon": -34.95889,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.09194,
-    "lon": -34.94528,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Recife",
     "lat": -8.07322,
     "lon": -34.8876,
@@ -69744,35 +64605,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.05333,
-    "lon": -34.87972,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.04361,
     "lon": -34.94139,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.02306,
-    "lon": -34.88694,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.09194,
-    "lon": -34.94528,
     "data": "23/11/2006",
     "nova": false
   },
@@ -69789,35 +64623,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.05333,
-    "lon": -34.87972,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.04361,
     "lon": -34.94139,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.02306,
-    "lon": -34.88694,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.09194,
-    "lon": -34.94528,
     "data": "23/11/2006",
     "nova": false
   },
@@ -69834,26 +64641,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.05333,
-    "lon": -34.87972,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.04361,
     "lon": -34.94139,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.02306,
-    "lon": -34.88694,
     "data": "23/11/2006",
     "nova": false
   },
@@ -69989,6 +64778,15 @@
     "municipio": "Cabo de Santo Agostinho",
     "lat": -8.30083,
     "lon": -35.0275,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Cabo de Santo Agostinho",
+    "lat": -8.28278,
+    "lon": -35.02861,
     "data": "23/11/2015",
     "nova": false
   },
@@ -70007,6 +64805,15 @@
     "municipio": "Cabo de Santo Agostinho",
     "lat": -8.30083,
     "lon": -35.0275,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Cabo de Santo Agostinho",
+    "lat": -8.28278,
+    "lon": -35.02861,
     "data": "23/11/2015",
     "nova": false
   },
@@ -70257,15 +65064,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Goiana",
-    "lat": -7.6525,
-    "lon": -34.83,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Goiana",
     "lat": -7.62389,
     "lon": -34.95111,
     "data": "23/11/2015",
@@ -70337,24 +65135,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Iguaracy",
-    "lat": -7.83111,
-    "lon": -37.37361,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ilha de Itamaracá",
-    "lat": -7.76056,
-    "lon": -34.83639,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Ipojuca",
     "lat": -8.557486,
     "lon": -35.023272,
@@ -70511,15 +65291,6 @@
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.15806,
     "lon": -34.91806,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Lagoa Grande",
-    "lat": -8.63806,
-    "lon": -40.24222,
     "data": "23/11/2015",
     "nova": false
   },
@@ -70583,24 +65354,6 @@
     "municipio": "Orobó",
     "lat": -7.75056,
     "lon": -35.60333,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pesqueira",
-    "lat": -8.36972,
-    "lon": -36.6975,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pesqueira",
-    "lat": -8.36972,
-    "lon": -36.6975,
     "data": "23/11/2015",
     "nova": false
   },
@@ -70815,6 +65568,15 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
+    "lat": -8.06667,
+    "lon": -34.92417,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Recife",
     "lat": -8.061083,
     "lon": -34.939166,
     "data": "23/11/2015",
@@ -70923,15 +65685,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Salgueiro",
-    "lat": -8.18028,
-    "lon": -39.30444,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salgueiro",
     "lat": -8.084472,
     "lon": -39.150389,
     "data": "23/11/2015",
@@ -70988,15 +65741,6 @@
     "municipio": "Sanharó",
     "lat": -8.36,
     "lon": -36.56417,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Cruz do Capibaribe",
-    "lat": -7.95056,
-    "lon": -36.34806,
     "data": "23/11/2015",
     "nova": false
   },
@@ -73152,33 +67896,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.044729,
-    "lon": -34.933429,
-    "data": "24/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.044729,
-    "lon": -34.933429,
-    "data": "24/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
-    "lat": -8.044729,
-    "lon": -34.933429,
-    "data": "24/10/2024",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Bezerros",
@@ -74673,24 +69390,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caruaru",
-    "lat": -8.282842,
-    "lon": -35.964339,
-    "data": "25/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Caruaru",
-    "lat": -8.282842,
-    "lon": -35.964339,
-    "data": "25/07/2024",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Recife",
@@ -75043,10 +69742,28 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Olinda",
+    "lat": -8.00361,
+    "lon": -34.88722,
+    "data": "25/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Olinda",
     "lat": -8.016611,
     "lon": -34.848417,
+    "data": "25/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Olinda",
+    "lat": -8.00361,
+    "lon": -34.88722,
     "data": "25/08/2008",
     "nova": false
   },
@@ -75457,6 +70174,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Timbaúba",
+    "lat": -7.50972,
+    "lon": -35.31444,
+    "data": "25/08/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Timbaúba",
     "lat": -7.50972,
@@ -75641,6 +70367,33 @@
     "municipio": "Caruaru",
     "lat": -8.238806,
     "lon": -35.973972,
+    "data": "25/09/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.13,
+    "lon": -34.95222,
+    "data": "25/09/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.13,
+    "lon": -34.95222,
+    "data": "25/09/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Jaboatão dos Guararapes",
+    "lat": -8.13,
+    "lon": -34.95222,
     "data": "25/09/2012",
     "nova": false
   },
@@ -76104,24 +70857,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28744,
-    "lon": -35.0353,
-    "data": "26/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabo de Santo Agostinho",
-    "lat": -8.28744,
-    "lon": -35.0353,
-    "data": "26/03/2022",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Fernando de Noronha",
@@ -76294,28 +71029,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ipojuca",
-    "lat": -8.483639,
-    "lon": -35.000142,
-    "data": "26/04/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Ipojuca",
     "lat": -8.506389,
     "lon": -35.008194,
-    "data": "26/04/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ipojuca",
-    "lat": -8.483639,
-    "lon": -35.000142,
     "data": "26/04/2012",
     "nova": false
   },
@@ -77322,15 +72039,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.04167,
-    "lon": -34.89278,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.01306,
     "lon": -34.88694,
     "data": "26/10/2012",
@@ -77347,24 +72055,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -7.96667,
-    "lon": -34.91667,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.04167,
-    "lon": -34.89278,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
     "lat": -8.01306,
@@ -77374,37 +72064,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -7.96667,
-    "lon": -34.91667,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04167,
-    "lon": -34.89278,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
     "lat": -8.01306,
     "lon": -34.88694,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -7.96667,
-    "lon": -34.91667,
     "data": "26/10/2012",
     "nova": false
   },
@@ -77924,33 +72587,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Belo Jardim",
-    "lat": -8.33278,
-    "lon": -36.41833,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belo Jardim",
-    "lat": -8.33278,
-    "lon": -36.41833,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Jardim",
-    "lat": -8.33278,
-    "lon": -36.41833,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Caruaru",
     "lat": -8.29917,
     "lon": -35.90222,
@@ -77972,24 +72608,6 @@
     "municipio": "Escada",
     "lat": -8.34417,
     "lon": -35.19,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Goiana",
-    "lat": -7.6625,
-    "lon": -34.93139,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Gravatá",
-    "lat": -8.19444,
-    "lon": -35.50889,
     "data": "26/12/2002",
     "nova": false
   },
@@ -78063,24 +72681,6 @@
     "lat": -8.06562,
     "lon": -34.8793,
     "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tamandaré",
-    "lat": -8.73806,
-    "lon": -35.16167,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aliança",
-    "lat": -7.59917,
-    "lon": -35.23139,
-    "data": "26/12/2017",
     "nova": false
   },
   {
@@ -84557,24 +79157,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Tracunhaém",
-    "lat": -7.8,
-    "lon": -35.235,
-    "data": "27/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Tracunhaém",
-    "lat": -7.8,
-    "lon": -35.235,
-    "data": "27/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Vicência",
     "lat": -7.622139,
     "lon": -35.329,
@@ -84855,15 +79437,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17389,
-    "lon": -34.93944,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.15722,
     "lon": -34.935,
     "data": "27/12/2012",
@@ -84882,15 +79455,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.1225,
-    "lon": -34.96556,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.10556,
     "lon": -35.01667,
     "data": "27/12/2012",
@@ -84900,42 +79464,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17389,
-    "lon": -34.93944,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.15139,
-    "lon": -34.96222,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.1225,
-    "lon": -34.96556,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.17389,
-    "lon": -34.93944,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
     "lat": -8.15139,
     "lon": -34.96222,
     "data": "27/12/2012",
@@ -84945,17 +79473,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.1225,
-    "lon": -34.96556,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olinda",
-    "lat": -8.03289,
-    "lon": -34.8703,
+    "lat": -8.15139,
+    "lon": -34.96222,
     "data": "27/12/2012",
     "nova": false
   },
@@ -84983,60 +79502,6 @@
     "municipio": "Olinda",
     "lat": -7.98,
     "lon": -34.85278,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -8.03289,
-    "lon": -34.8703,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -8.03289,
-    "lon": -34.8703,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paulista",
-    "lat": -7.92972,
-    "lon": -34.89667,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -7.92972,
-    "lon": -34.89667,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paulista",
-    "lat": -7.92972,
-    "lon": -34.89667,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.13861,
-    "lon": -34.935,
     "data": "27/12/2012",
     "nova": false
   },
@@ -85071,15 +79536,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.09222,
-    "lon": -34.88278,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.09,
     "lon": -34.96333,
     "data": "27/12/2012",
@@ -85098,53 +79554,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Recife",
-    "lat": -8.08528,
-    "lon": -34.90917,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.08139,
-    "lon": -34.91472,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
     "lat": -8.08111,
     "lon": -34.94944,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.06028,
-    "lon": -34.89583,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.0575,
-    "lon": -34.88028,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Recife",
-    "lat": -8.04361,
-    "lon": -34.91028,
     "data": "27/12/2012",
     "nova": false
   },
@@ -85197,62 +79608,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Recife",
-    "lat": -8.13861,
-    "lon": -34.935,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
     "lat": -8.10306,
     "lon": -34.88722,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.09222,
-    "lon": -34.88278,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.08528,
-    "lon": -34.90917,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.08139,
-    "lon": -34.91472,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.0575,
-    "lon": -34.88028,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Recife",
-    "lat": -8.04361,
-    "lon": -34.91028,
     "data": "27/12/2012",
     "nova": false
   },
@@ -85269,62 +79626,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Recife",
-    "lat": -8.13861,
-    "lon": -34.935,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
     "lat": -8.10306,
     "lon": -34.88722,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.09222,
-    "lon": -34.88278,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.08528,
-    "lon": -34.90917,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.08139,
-    "lon": -34.91472,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.0575,
-    "lon": -34.88028,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Recife",
-    "lat": -8.04361,
-    "lon": -34.91028,
     "data": "27/12/2012",
     "nova": false
   },
@@ -85349,27 +79652,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Vitória de Santo Antão",
-    "lat": -8.11778,
-    "lon": -35.27972,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Ipojuca",
     "lat": -8.38833,
     "lon": -35.05028,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21167,
-    "lon": -34.92889,
     "data": "28/01/2014",
     "nova": false
   },
@@ -85388,15 +79673,6 @@
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.16861,
     "lon": -34.92778,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.13833,
-    "lon": -34.94889,
     "data": "28/01/2014",
     "nova": false
   },
@@ -85424,42 +79700,6 @@
     "municipio": "Jaboatão dos Guararapes",
     "lat": -8.10028,
     "lon": -34.96583,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21167,
-    "lon": -34.92889,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.13833,
-    "lon": -34.94889,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.21167,
-    "lon": -34.92889,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jaboatão dos Guararapes",
-    "lat": -8.13833,
-    "lon": -34.94889,
     "data": "28/01/2014",
     "nova": false
   },
@@ -88584,24 +82824,6 @@
     "lat": -9.335,
     "lon": -40.50417,
     "data": "29/03/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olinda",
-    "lat": -7.9938,
-    "lon": -34.8405,
-    "data": "29/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Olinda",
-    "lat": -7.9938,
-    "lon": -34.8405,
-    "data": "29/03/2022",
     "nova": false
   },
   {
@@ -92567,6 +86789,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "São Lourenço da Mata",
+    "lat": -7.99861,
+    "lon": -35.02972,
+    "data": "30/12/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
     "municipio": "Vitória de Santo Antão",
     "lat": -8.11944,
     "lon": -35.30417,
@@ -92727,15 +86958,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Recife",
-    "lat": -8.10527,
-    "lon": -34.88788,
-    "data": "31/03/2025",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Recife",
@@ -92877,24 +87099,6 @@
     "lat": -8.72234,
     "lon": -36.4151,
     "data": "31/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Igarassu",
-    "lat": -7.82056,
-    "lon": -34.91639,
-    "data": "31/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Igarassu",
-    "lat": -7.82056,
-    "lon": -34.91639,
-    "data": "31/07/2013",
     "nova": false
   },
   {

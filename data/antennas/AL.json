@@ -1127,24 +1127,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66306,
-    "lon": -35.71028,
-    "data": "01/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66306,
-    "lon": -35.71028,
-    "data": "01/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "São Miguel dos Campos",
     "lat": -9.79944,
     "lon": -36.10222,
@@ -2541,6 +2523,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
+    "lat": -9.66111,
+    "lon": -35.76222,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Maceió",
     "lat": -9.660167,
     "lon": -35.729111,
     "data": "03/12/2008",
@@ -2586,6 +2577,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
+    "lat": -9.65694,
+    "lon": -35.7,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Maceió",
     "lat": -9.654028,
     "lon": -35.735528,
     "data": "03/12/2008",
@@ -2615,6 +2615,15 @@
     "municipio": "Maceió",
     "lat": -9.652028,
     "lon": -35.724278,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Maceió",
+    "lat": -9.64972,
+    "lon": -35.75778,
     "data": "03/12/2008",
     "nova": false
   },
@@ -2750,6 +2759,15 @@
     "municipio": "Maceió",
     "lat": -9.603056,
     "lon": -35.684722,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Maceió",
+    "lat": -9.59194,
+    "lon": -35.75528,
     "data": "03/12/2008",
     "nova": false
   },
@@ -2964,6 +2982,15 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
+    "lat": -9.65694,
+    "lon": -35.7,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Maceió",
     "lat": -9.654028,
     "lon": -35.735528,
     "data": "03/12/2008",
@@ -3128,6 +3155,15 @@
     "municipio": "Maceió",
     "lat": -9.603056,
     "lon": -35.684722,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Maceió",
+    "lat": -9.59194,
+    "lon": -35.75528,
     "data": "03/12/2008",
     "nova": false
   },
@@ -3542,6 +3578,15 @@
     "municipio": "Maceió",
     "lat": -9.603056,
     "lon": -35.684722,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.59194,
+    "lon": -35.75528,
     "data": "03/12/2008",
     "nova": false
   },
@@ -4425,24 +4470,6 @@
     "lat": -9.61415,
     "lon": -35.73086,
     "data": "04/04/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Anadia",
-    "lat": -9.688639,
-    "lon": -36.305947,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Anadia",
-    "lat": -9.684806,
-    "lon": -36.306167,
-    "data": "04/05/2021",
     "nova": false
   },
   {
@@ -6237,69 +6264,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Barra de São Miguel",
-    "lat": -9.8375,
-    "lon": -35.88917,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.58222,
-    "lon": -35.66083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.58222,
-    "lon": -35.66083,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Real do Colégio",
-    "lat": -10.19028,
-    "lon": -36.83417,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Real do Colégio",
-    "lat": -10.19028,
-    "lon": -36.83417,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "União dos Palmares",
-    "lat": -9.15528,
-    "lon": -36.02306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "União dos Palmares",
-    "lat": -9.15528,
-    "lon": -36.02306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Jequiá da Praia",
@@ -6395,24 +6359,6 @@
     "municipio": "Marechal Deodoro",
     "lat": -9.6675,
     "lon": -35.82583,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Olho d'Água das Flores",
-    "lat": -9.5225,
-    "lon": -37.29306,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Olho d'Água das Flores",
-    "lat": -9.5225,
-    "lon": -37.29306,
     "data": "07/02/2006",
     "nova": false
   },
@@ -6724,28 +6670,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.56528,
-    "lon": -35.76444,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
     "lat": -9.58778,
     "lon": -35.76306,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66556,
-    "lon": -35.71167,
     "data": "08/04/2014",
     "nova": false
   },
@@ -6768,15 +6696,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.56528,
-    "lon": -35.76444,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Pilar",
@@ -7160,6 +7079,15 @@
     "municipio": "Delmiro Gouveia",
     "lat": -9.38556,
     "lon": -38.01389,
+    "data": "08/11/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Maceió",
+    "lat": -9.66306,
+    "lon": -35.71028,
     "data": "08/11/2016",
     "nova": false
   },
@@ -7169,6 +7097,15 @@
     "municipio": "Maceió",
     "lat": -9.63635,
     "lon": -35.730086,
+    "data": "08/11/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.66306,
+    "lon": -35.71028,
     "data": "08/11/2016",
     "nova": false
   },
@@ -7759,24 +7696,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Girau do Ponciano",
-    "lat": -9.88306,
-    "lon": -36.82417,
-    "data": "10/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José da Tapera",
-    "lat": -9.55944,
-    "lon": -37.37861,
-    "data": "10/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Anadia",
     "lat": -9.687807,
@@ -7826,15 +7745,6 @@
     "municipio": "Maceió",
     "lat": -9.604361,
     "lon": -35.7318,
-    "data": "10/01/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Maceió",
-    "lat": -9.6435,
-    "lon": -35.70619,
     "data": "10/01/2025",
     "nova": false
   },
@@ -8096,24 +8006,6 @@
     "municipio": "Maceió",
     "lat": -9.605527,
     "lon": -35.739555,
-    "data": "10/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Novo Lino",
-    "lat": -8.991269,
-    "lon": -35.668939,
-    "data": "10/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Novo Lino",
-    "lat": -8.991269,
-    "lon": -35.668939,
     "data": "10/05/2023",
     "nova": false
   },
@@ -8664,15 +8556,6 @@
     "lat": -9.55383,
     "lon": -35.75668,
     "data": "10/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.40983,
-    "lon": -36.63355,
-    "data": "10/11/2022",
     "nova": false
   },
   {
@@ -9284,15 +9167,6 @@
     "municipio": "Maceió",
     "lat": -9.64866,
     "lon": -35.71571,
-    "data": "11/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mar Vermelho",
-    "lat": -9.4511,
-    "lon": -36.388333,
     "data": "11/02/2025",
     "nova": false
   },
@@ -10146,6 +10020,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
+    "lat": -9.66361,
+    "lon": -35.69667,
+    "data": "12/02/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Maceió",
     "lat": -9.662694,
     "lon": -35.707361,
     "data": "12/02/2009",
@@ -10218,15 +10101,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.64325,
-    "lon": -35.744,
-    "data": "12/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.634167,
     "lon": -35.698739,
     "data": "12/02/2009",
@@ -10256,15 +10130,6 @@
     "municipio": "Maceió",
     "lat": -9.614056,
     "lon": -35.730806,
-    "data": "12/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.60694,
-    "lon": -35.74028,
     "data": "12/02/2009",
     "nova": false
   },
@@ -10461,15 +10326,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.64325,
-    "lon": -35.744,
-    "data": "12/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
     "lat": -9.634167,
     "lon": -35.698739,
     "data": "12/02/2009",
@@ -10499,15 +10355,6 @@
     "municipio": "Maceió",
     "lat": -9.614056,
     "lon": -35.730806,
-    "data": "12/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.60694,
-    "lon": -35.74028,
     "data": "12/02/2009",
     "nova": false
   },
@@ -10704,15 +10551,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.64325,
-    "lon": -35.744,
-    "data": "12/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.634167,
     "lon": -35.698739,
     "data": "12/02/2009",
@@ -10742,15 +10580,6 @@
     "municipio": "Maceió",
     "lat": -9.614056,
     "lon": -35.730806,
-    "data": "12/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.60694,
-    "lon": -35.74028,
     "data": "12/02/2009",
     "nova": false
   },
@@ -10931,15 +10760,6 @@
     "municipio": "Maceió",
     "lat": -9.64333,
     "lon": -35.70611,
-    "data": "12/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Maceió",
-    "lat": -9.64325,
-    "lon": -35.744,
     "data": "12/02/2009",
     "nova": false
   },
@@ -11837,24 +11657,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.55972,
-    "lon": -35.74444,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.55972,
-    "lon": -35.74444,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Maragogi",
     "lat": -8.92528,
     "lon": -35.16111,
@@ -11876,24 +11678,6 @@
     "municipio": "Paripueira",
     "lat": -9.43694,
     "lon": -35.54083,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Piranhas",
-    "lat": -9.6075,
-    "lon": -37.76167,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Piranhas",
-    "lat": -9.6075,
-    "lon": -37.76167,
     "data": "12/05/2015",
     "nova": false
   },
@@ -14707,15 +14491,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.54417,
-    "lon": -35.75139,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Maceió",
     "lat": -9.643694,
@@ -15876,15 +15651,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Senador Rui Palmeira",
-    "lat": -9.46639,
-    "lon": -37.45389,
-    "data": "17/10/2013",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Barra de São Miguel",
@@ -16224,15 +15990,6 @@
     "lat": -9.58451,
     "lon": -35.77777,
     "data": "18/02/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.62722,
-    "lon": -35.69889,
-    "data": "18/03/2019",
     "nova": false
   },
   {
@@ -17128,27 +16885,9 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Arapiraca",
-    "lat": -9.77028,
-    "lon": -36.65583,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Arapiraca",
     "lat": -9.77056,
-    "lon": -36.65583,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
-    "lat": -9.77028,
     "lon": -36.65583,
     "data": "19/04/2005",
     "nova": false
@@ -17166,42 +16905,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.6675,
-    "lon": -35.75694,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.65944,
-    "lon": -35.735,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.64972,
-    "lon": -35.75778,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.64444,
-    "lon": -35.705,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.58833,
     "lon": -35.77417,
     "data": "19/04/2005",
@@ -17238,33 +16941,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.6675,
-    "lon": -35.75694,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.65944,
-    "lon": -35.735,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.64444,
-    "lon": -35.705,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.58833,
     "lon": -35.77417,
     "data": "19/04/2005",
@@ -17276,33 +16952,6 @@
     "municipio": "Maceió",
     "lat": -9.56028,
     "lon": -35.75306,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Murici",
-    "lat": -9.31,
-    "lon": -35.93833,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Murici",
-    "lat": -9.31,
-    "lon": -35.93833,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Piranhas",
-    "lat": -9.6225,
-    "lon": -37.7675,
     "data": "19/04/2005",
     "nova": false
   },
@@ -17322,60 +16971,6 @@
     "lat": -9.91417,
     "lon": -36.34528,
     "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Viçosa",
-    "lat": -9.37306,
-    "lon": -36.23889,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Viçosa",
-    "lat": -9.37306,
-    "lon": -36.23889,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.63139,
-    "lon": -35.725,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.63139,
-    "lon": -35.725,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Marechal Deodoro",
-    "lat": -9.71972,
-    "lon": -35.89611,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Marechal Deodoro",
-    "lat": -9.71972,
-    "lon": -35.89611,
-    "data": "19/05/2003",
     "nova": false
   },
   {
@@ -18381,15 +17976,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.64833,
-    "lon": -35.71528,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.642917,
     "lon": -35.719194,
     "data": "20/04/2009",
@@ -18417,15 +18003,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.64833,
-    "lon": -35.71528,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
     "lat": -9.642917,
     "lon": -35.719194,
     "data": "20/04/2009",
@@ -18446,15 +18023,6 @@
     "municipio": "Maceió",
     "lat": -9.595306,
     "lon": -35.675417,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.64833,
-    "lon": -35.71528,
     "data": "20/04/2009",
     "nova": false
   },
@@ -18717,24 +18285,6 @@
     "lat": -9.373139,
     "lon": -36.239083,
     "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Carneiros",
-    "lat": -9.48417,
-    "lon": -37.37556,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Carneiros",
-    "lat": -9.48417,
-    "lon": -37.37556,
-    "data": "20/04/2010",
     "nova": false
   },
   {
@@ -19442,42 +18992,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Barra de São Miguel",
-    "lat": -9.84194,
-    "lon": -35.90194,
-    "data": "20/12/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barra de São Miguel",
-    "lat": -9.84194,
-    "lon": -35.90194,
-    "data": "20/12/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Penedo",
-    "lat": -10.28917,
-    "lon": -36.55139,
-    "data": "20/12/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Penedo",
-    "lat": -10.28917,
-    "lon": -36.55139,
-    "data": "20/12/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Joaquim Gomes",
     "lat": -9.058611,
     "lon": -35.737222,
@@ -20009,96 +19523,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Arapiraca",
-    "lat": -9.75778,
-    "lon": -36.64333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Arapiraca",
-    "lat": -9.75472,
-    "lon": -36.66194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Arapiraca",
-    "lat": -9.73472,
-    "lon": -36.67444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Arapiraca",
-    "lat": -9.72806,
-    "lon": -36.64028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
-    "lat": -9.75778,
-    "lon": -36.64333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
-    "lat": -9.75472,
-    "lon": -36.66194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
-    "lat": -9.73472,
-    "lon": -36.67444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
-    "lat": -9.72806,
-    "lon": -36.64028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Arapiraca",
-    "lat": -9.75778,
-    "lon": -36.64333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Arapiraca",
-    "lat": -9.75472,
-    "lon": -36.66194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Japaratinga",
     "lat": -9.10028,
     "lon": -35.26056,
@@ -20118,107 +19542,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.67611,
-    "lon": -35.75972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.67222,
-    "lon": -35.71778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.67056,
-    "lon": -35.75,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66861,
-    "lon": -35.72972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.66806,
     "lon": -35.71944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66556,
-    "lon": -35.71194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66278,
-    "lon": -35.74667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.6625,
-    "lon": -35.70722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66139,
-    "lon": -35.73944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66056,
-    "lon": -35.755,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66056,
-    "lon": -35.72111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66,
-    "lon": -35.72889,
     "data": "21/06/2002",
     "nova": false
   },
@@ -20235,35 +19560,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.65389,
-    "lon": -35.73556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.65361,
     "lon": -35.71639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.65333,
-    "lon": -35.70556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.65306,
-    "lon": -35.72472,
     "data": "21/06/2002",
     "nova": false
   },
@@ -20307,134 +19605,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.64389,
-    "lon": -35.70028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.64278,
-    "lon": -35.71917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.64028,
-    "lon": -35.70722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.63639,
-    "lon": -35.74583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.63472,
-    "lon": -35.71694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.63417,
-    "lon": -35.7,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.63361,
-    "lon": -35.73667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.62583,
-    "lon": -35.73917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.62556,
-    "lon": -35.71694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.62278,
-    "lon": -35.73,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.62222,
-    "lon": -35.75278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.61444,
-    "lon": -35.75278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.61333,
-    "lon": -35.73111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.61139,
     "lon": -35.68806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.60611,
-    "lon": -35.7225,
     "data": "21/06/2002",
     "nova": false
   },
@@ -20451,62 +19623,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.60361,
-    "lon": -35.7575,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.60139,
-    "lon": -35.77056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.59528,
-    "lon": -35.67528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.59194,
-    "lon": -35.75528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.59167,
-    "lon": -35.73806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.58333,
     "lon": -35.73528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.58278,
-    "lon": -35.76472,
     "data": "21/06/2002",
     "nova": false
   },
@@ -20523,42 +19641,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.5725,
-    "lon": -35.75639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.57056,
-    "lon": -35.78389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.56306,
-    "lon": -35.74222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.55722,
-    "lon": -35.78222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.55667,
     "lon": -35.76611,
     "data": "21/06/2002",
@@ -20568,89 +19650,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.54917,
-    "lon": -35.725,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.54417,
-    "lon": -35.75139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.54028,
     "lon": -35.78583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.52833,
-    "lon": -35.60806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.51528,
-    "lon": -35.59667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.49,
-    "lon": -35.57944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.67611,
-    "lon": -35.75972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.67222,
-    "lon": -35.71778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.67056,
-    "lon": -35.75,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66861,
-    "lon": -35.72972,
     "data": "21/06/2002",
     "nova": false
   },
@@ -20667,60 +19668,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.66556,
-    "lon": -35.71194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66278,
-    "lon": -35.74667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66139,
-    "lon": -35.73944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66056,
-    "lon": -35.755,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66056,
-    "lon": -35.72111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66,
-    "lon": -35.72889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
     "lat": -9.65889,
     "lon": -35.70278,
     "data": "21/06/2002",
@@ -20730,35 +19677,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.65389,
-    "lon": -35.73556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
     "lat": -9.65361,
     "lon": -35.71639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.65333,
-    "lon": -35.70556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.65306,
-    "lon": -35.72472,
     "data": "21/06/2002",
     "nova": false
   },
@@ -20793,123 +19713,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.64389,
-    "lon": -35.70028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.64278,
-    "lon": -35.71917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.64028,
-    "lon": -35.70722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.63639,
-    "lon": -35.74583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.63472,
-    "lon": -35.71694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.63417,
-    "lon": -35.7,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.62583,
-    "lon": -35.73917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.62556,
-    "lon": -35.71694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.62278,
-    "lon": -35.73,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.62222,
-    "lon": -35.75278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.61444,
-    "lon": -35.75278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.61333,
-    "lon": -35.73111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.60611,
-    "lon": -35.7225,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
     "lat": -9.60528,
     "lon": -35.73917,
     "data": "21/06/2002",
@@ -20919,116 +19722,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.60361,
-    "lon": -35.7575,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.59528,
-    "lon": -35.67528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.59194,
-    "lon": -35.75528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.58278,
-    "lon": -35.76472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.5725,
-    "lon": -35.75639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.57056,
-    "lon": -35.78389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.56306,
-    "lon": -35.74222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.55722,
-    "lon": -35.78222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.54917,
-    "lon": -35.725,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.54417,
-    "lon": -35.75139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
     "lat": -9.54028,
     "lon": -35.78583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.52833,
-    "lon": -35.60806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.49,
-    "lon": -35.57944,
     "data": "21/06/2002",
     "nova": false
   },
@@ -21045,107 +19740,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.67611,
-    "lon": -35.75972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.67222,
-    "lon": -35.71778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.67056,
-    "lon": -35.75,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66861,
-    "lon": -35.72972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.66806,
     "lon": -35.71944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66556,
-    "lon": -35.71194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66278,
-    "lon": -35.74667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.6625,
-    "lon": -35.70722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66139,
-    "lon": -35.73944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66056,
-    "lon": -35.755,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66056,
-    "lon": -35.72111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66,
-    "lon": -35.72889,
     "data": "21/06/2002",
     "nova": false
   },
@@ -21162,35 +19758,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.65389,
-    "lon": -35.73556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.65361,
     "lon": -35.71639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.65333,
-    "lon": -35.70556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.65306,
-    "lon": -35.72472,
     "data": "21/06/2002",
     "nova": false
   },
@@ -21234,107 +19803,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.64389,
-    "lon": -35.70028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.64278,
-    "lon": -35.71917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.64028,
-    "lon": -35.70722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.63472,
-    "lon": -35.71694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.63417,
-    "lon": -35.7,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.63361,
-    "lon": -35.73667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.62583,
-    "lon": -35.73917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.62278,
-    "lon": -35.73,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.62222,
-    "lon": -35.75278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.61333,
-    "lon": -35.73111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.61139,
     "lon": -35.68806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.60611,
-    "lon": -35.7225,
     "data": "21/06/2002",
     "nova": false
   },
@@ -21351,42 +19821,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.60361,
-    "lon": -35.7575,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.60139,
-    "lon": -35.77056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.59194,
-    "lon": -35.75528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.59167,
-    "lon": -35.73806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.58333,
     "lon": -35.73528,
     "data": "21/06/2002",
@@ -21396,35 +19830,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.58278,
-    "lon": -35.76472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.5725,
-    "lon": -35.75639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.57056,
-    "lon": -35.78389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.56306,
-    "lon": -35.74222,
+    "lat": -9.58222,
+    "lon": -35.66083,
     "data": "21/06/2002",
     "nova": false
   },
@@ -21441,62 +19848,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.54917,
-    "lon": -35.725,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.54028,
     "lon": -35.78583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.52833,
-    "lon": -35.60806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.51528,
-    "lon": -35.59667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.49,
-    "lon": -35.57944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maragogi",
-    "lat": -9.01083,
-    "lon": -35.22278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maragogi",
-    "lat": -9.01083,
-    "lon": -35.22278,
     "data": "21/06/2002",
     "nova": false
   },
@@ -21512,69 +19865,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Marechal Deodoro",
-    "lat": -9.71778,
-    "lon": -35.81806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Marechal Deodoro",
-    "lat": -9.71778,
-    "lon": -35.81806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Marechal Deodoro",
-    "lat": -9.71778,
-    "lon": -35.81806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.40972,
-    "lon": -36.63333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.38528,
-    "lon": -36.62556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.40972,
-    "lon": -36.63333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.40972,
-    "lon": -36.63333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Paripueira",
     "lat": -9.46556,
     "lon": -35.55111,
@@ -21593,105 +19883,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Penedo",
-    "lat": -10.28139,
-    "lon": -36.57417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Penedo",
-    "lat": -10.28139,
-    "lon": -36.57417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Penedo",
-    "lat": -10.28139,
-    "lon": -36.57417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pilar",
-    "lat": -9.60556,
-    "lon": -35.95778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pilar",
-    "lat": -9.59944,
-    "lon": -35.95611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pilar",
-    "lat": -9.60556,
-    "lon": -35.95778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pilar",
-    "lat": -9.59944,
-    "lon": -35.95611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Rio Largo",
-    "lat": -9.52444,
-    "lon": -35.80083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Rio Largo",
-    "lat": -9.49556,
-    "lon": -35.81333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Rio Largo",
-    "lat": -9.49,
-    "lon": -35.84444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Rio Largo",
-    "lat": -9.4825,
-    "lon": -35.84333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Rio Largo",
     "lat": -9.52444,
     "lon": -35.80083,
@@ -21702,53 +19893,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Rio Largo",
-    "lat": -9.49556,
-    "lon": -35.81333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Rio Largo",
-    "lat": -9.49,
-    "lon": -35.84444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Rio Largo",
-    "lat": -9.4825,
-    "lon": -35.84333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Rio Largo",
-    "lat": -9.4825,
-    "lon": -35.84333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Satuba",
-    "lat": -9.5725,
-    "lon": -35.83389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Satuba",
-    "lat": -9.5725,
-    "lon": -35.83389,
+    "lat": -9.52444,
+    "lon": -35.80083,
     "data": "21/06/2002",
     "nova": false
   },
@@ -22358,33 +20504,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.40833,
-    "lon": -36.63639,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.40833,
-    "lon": -36.63639,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.40833,
-    "lon": -36.63639,
-    "data": "21/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Paripueira",
     "lat": -9.46575,
     "lon": -35.553583,
@@ -22574,153 +20693,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Arapiraca",
-    "lat": -9.74722,
-    "lon": -36.65667,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
-    "lat": -9.74722,
-    "lon": -36.65667,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Atalaia",
-    "lat": -9.51333,
-    "lon": -36.01083,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Coruripe",
-    "lat": -10.15,
-    "lon": -36.13972,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Coruripe",
-    "lat": -10.12417,
-    "lon": -36.17278,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Coruripe",
-    "lat": -10.15,
-    "lon": -36.13972,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Coruripe",
-    "lat": -10.12417,
-    "lon": -36.17278,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Coruripe",
-    "lat": -10.12417,
-    "lon": -36.17278,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Delmiro Gouveia",
-    "lat": -9.38194,
-    "lon": -38.00333,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Delmiro Gouveia",
-    "lat": -9.38194,
-    "lon": -38.00333,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Delmiro Gouveia",
-    "lat": -9.38194,
-    "lon": -38.00333,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66361,
-    "lon": -35.73639,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Maceió",
     "lat": -9.66194,
     "lon": -35.69889,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66111,
-    "lon": -35.76222,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.65694,
-    "lon": -35.7,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.54167,
-    "lon": -35.72194,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.66361,
-    "lon": -35.73639,
     "data": "22/04/2004",
     "nova": false
   },
@@ -22735,145 +20710,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.65694,
-    "lon": -35.7,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.54167,
-    "lon": -35.72194,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66361,
-    "lon": -35.73639,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
     "lat": -9.66194,
     "lon": -35.69889,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.54167,
-    "lon": -35.72194,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maragogi",
-    "lat": -8.95306,
-    "lon": -35.1775,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maragogi",
-    "lat": -8.95306,
-    "lon": -35.1775,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Matriz de Camaragibe",
-    "lat": -9.14583,
-    "lon": -35.5175,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Matriz de Camaragibe",
-    "lat": -9.14583,
-    "lon": -35.5175,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Novo Lino",
-    "lat": -8.94333,
-    "lon": -35.66389,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Novo Lino",
-    "lat": -8.94333,
-    "lon": -35.66389,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Penedo",
-    "lat": -10.29,
-    "lon": -36.58528,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Penedo",
-    "lat": -10.29,
-    "lon": -36.58528,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Penedo",
-    "lat": -10.29,
-    "lon": -36.58528,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santana do Ipanema",
-    "lat": -9.3825,
-    "lon": -37.23861,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Luís do Quitunde",
-    "lat": -9.3125,
-    "lon": -35.5675,
     "data": "22/04/2004",
     "nova": false
   },
@@ -23424,15 +21264,6 @@
     "lat": -9.89722,
     "lon": -36.2212,
     "data": "23/04/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Palestina",
-    "lat": -9.67167,
-    "lon": -37.32889,
-    "data": "23/06/2009",
     "nova": false
   },
   {
@@ -25984,24 +23815,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Joaquim Gomes",
-    "lat": -9.14444,
-    "lon": -35.76944,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Joaquim Gomes",
-    "lat": -9.05833,
-    "lon": -35.73694,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Boca da Mata",
     "lat": -9.64222,
@@ -26196,15 +24009,6 @@
     "lat": -9.53194,
     "lon": -36.43278,
     "data": "26/12/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Girau do Ponciano",
-    "lat": -9.88333,
-    "lon": -36.83417,
-    "data": "26/12/2017",
     "nova": false
   },
   {
@@ -26877,44 +24681,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maceió",
-    "lat": -9.67194,
-    "lon": -35.74583,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66806,
-    "lon": -35.74,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
     "lat": -9.66444,
     "lon": -35.7425,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.66361,
-    "lon": -35.69667,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.64917,
-    "lon": -35.70111,
     "data": "27/12/2012",
     "nova": false
   },
@@ -26949,15 +24717,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Maceió",
-    "lat": -9.66806,
-    "lon": -35.74,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
     "lat": -9.57722,
     "lon": -35.785,
     "data": "27/12/2012",
@@ -26976,35 +24735,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Maceió",
-    "lat": -9.67194,
-    "lon": -35.74583,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.66806,
-    "lon": -35.74,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
     "lat": -9.66444,
     "lon": -35.7425,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.64917,
-    "lon": -35.70111,
     "data": "27/12/2012",
     "nova": false
   },
@@ -28527,15 +26259,6 @@
     "lat": -9.911389,
     "lon": -36.361667,
     "data": "28/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Chã Preta",
-    "lat": -9.25444,
-    "lon": -36.30333,
-    "data": "28/12/2016",
     "nova": false
   },
   {

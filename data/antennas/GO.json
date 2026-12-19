@@ -2,15 +2,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Goiânia",
-    "lat": -16.68778,
-    "lon": -49.25917,
-    "data": "-",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Valparaíso de Goiás",
     "lat": -16.07833,
     "lon": -47.98306,
@@ -149,15 +140,6 @@
     "municipio": "Aparecida de Goiânia",
     "lat": -16.7465,
     "lon": -49.2636,
-    "data": "01/03/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caldas Novas",
-    "lat": -17.69339,
-    "lon": -48.58514,
     "data": "01/03/2021",
     "nova": false
   },
@@ -615,15 +597,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Goiânia",
-    "lat": -16.681264,
-    "lon": -49.288281,
-    "data": "01/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Goiânia",
     "lat": -16.676164,
     "lon": -49.240742,
     "data": "01/07/2004",
@@ -678,15 +651,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Goiânia",
-    "lat": -16.681264,
-    "lon": -49.288281,
-    "data": "01/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
     "lat": -16.676164,
     "lon": -49.240742,
     "data": "01/07/2004",
@@ -734,15 +698,6 @@
     "municipio": "Goiânia",
     "lat": -16.689928,
     "lon": -49.269969,
-    "data": "01/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.681264,
-    "lon": -49.288281,
     "data": "01/07/2004",
     "nova": false
   },
@@ -1469,6 +1424,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Jataí",
+    "lat": -17.872022,
+    "lon": -51.730431,
+    "data": "01/09/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Jataí",
     "lat": -17.872022,
     "lon": -51.730431,
@@ -3618,6 +3582,60 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Aporé",
+    "lat": -18.9598,
+    "lon": -51.9302,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aporé",
+    "lat": -18.9598,
+    "lon": -51.9302,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Catalão",
+    "lat": -18.153208,
+    "lon": -47.925866,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Catalão",
+    "lat": -18.153208,
+    "lon": -47.925866,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Goiânia",
+    "lat": -16.59193,
+    "lon": -49.268684,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Goiânia",
+    "lat": -16.59193,
+    "lon": -49.268684,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Pirenópolis",
@@ -5142,15 +5160,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Caldas Novas",
-    "lat": -17.742194,
-    "lon": -48.625053,
-    "data": "03/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caldas Novas",
     "lat": -17.739092,
     "lon": -48.628317,
     "data": "03/08/2021",
@@ -5178,15 +5187,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Caldas Novas",
-    "lat": -17.742194,
-    "lon": -48.625053,
-    "data": "03/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caldas Novas",
     "lat": -17.739092,
     "lon": -48.628317,
     "data": "03/08/2021",
@@ -5207,15 +5207,6 @@
     "municipio": "Caldas Novas",
     "lat": -17.693389,
     "lon": -48.585139,
-    "data": "03/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Caldas Novas",
-    "lat": -17.742194,
-    "lon": -48.625053,
     "data": "03/08/2021",
     "nova": false
   },
@@ -6593,15 +6584,6 @@
     "municipio": "Goiânia",
     "lat": -16.62913,
     "lon": -49.36302,
-    "data": "04/06/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.62891,
-    "lon": -49.3628,
     "data": "04/06/2020",
     "nova": false
   },
@@ -18417,15 +18399,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Águas Lindas de Goiás",
-    "lat": -15.73254,
-    "lon": -48.285174,
-    "data": "07/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Águas Lindas de Goiás",
     "lat": -15.729028,
     "lon": -48.288917,
     "data": "07/06/2023",
@@ -22511,42 +22484,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Planaltina",
-    "lat": -15.459167,
-    "lon": -47.608333,
-    "data": "09/01/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Planaltina",
-    "lat": -15.459167,
-    "lon": -47.608333,
-    "data": "09/01/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Planaltina",
-    "lat": -15.459167,
-    "lon": -47.608333,
-    "data": "09/01/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Planaltina",
-    "lat": -15.459167,
-    "lon": -47.608333,
-    "data": "09/01/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Santo Antônio do Descoberto",
     "lat": -16.121389,
     "lon": -48.318333,
@@ -25824,24 +25761,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.7077,
-    "lon": -49.2731,
-    "data": "10/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.7075,
-    "lon": -49.27306,
-    "data": "10/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.6945,
     "lon": -49.272361,
     "data": "10/07/2019",
@@ -25907,15 +25826,6 @@
     "municipio": "Goiânia",
     "lat": -16.709819,
     "lon": -49.241731,
-    "data": "10/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Goiânia",
-    "lat": -16.7077,
-    "lon": -49.2731,
     "data": "10/07/2019",
     "nova": false
   },
@@ -28173,15 +28083,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.65867,
-    "lon": -49.25797,
-    "data": "11/02/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.64278,
     "lon": -49.26139,
     "data": "11/02/2020",
@@ -28202,15 +28103,6 @@
     "municipio": "Goiânia",
     "lat": -16.67944,
     "lon": -49.27833,
-    "data": "11/02/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Goiânia",
-    "lat": -16.65867,
-    "lon": -49.25797,
     "data": "11/02/2020",
     "nova": false
   },
@@ -28852,42 +28744,6 @@
     "lon": -48.079242,
     "data": "11/06/2026",
     "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Anápolis",
-    "lat": -16.40667,
-    "lon": -48.94194,
-    "data": "11/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Anápolis",
-    "lat": -16.40667,
-    "lon": -48.94194,
-    "data": "11/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
-    "lat": -16.40667,
-    "lon": -48.94194,
-    "data": "11/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Anápolis",
-    "lat": -16.40667,
-    "lon": -48.94194,
-    "data": "11/07/2013",
-    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -31439,33 +31295,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "São João d'Aliança",
-    "lat": -14.709361,
-    "lon": -47.570028,
-    "data": "12/03/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São João d'Aliança",
-    "lat": -14.709361,
-    "lon": -47.570028,
-    "data": "12/03/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São João d'Aliança",
-    "lat": -14.709361,
-    "lon": -47.570028,
-    "data": "12/03/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "São Miguel do Araguaia",
     "lat": -13.219139,
     "lon": -50.574917,
@@ -31917,15 +31746,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Trindade",
-    "lat": -16.660306,
-    "lon": -49.485028,
-    "data": "12/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Trindade",
     "lat": -16.660281,
     "lon": -49.485003,
     "data": "12/06/2025",
@@ -32249,42 +32069,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Goiânia",
-    "lat": -16.670608,
-    "lon": -49.246369,
-    "data": "12/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.670608,
-    "lon": -49.246369,
-    "data": "12/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.670608,
-    "lon": -49.246369,
-    "data": "12/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Goiânia",
-    "lat": -16.670608,
-    "lon": -49.246369,
-    "data": "12/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Novo Gama",
     "lat": -16.0775,
     "lon": -48.03556,
@@ -32846,15 +32630,6 @@
     "municipio": "Goiânia",
     "lat": -16.709181,
     "lon": -49.236225,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Goiânia",
-    "lat": -16.70235,
-    "lon": -49.271903,
     "data": "12/11/1999",
     "nova": false
   },
@@ -32927,15 +32702,6 @@
     "municipio": "Goiânia",
     "lat": -16.709181,
     "lon": -49.236225,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.70235,
-    "lon": -49.271903,
     "data": "12/11/1999",
     "nova": false
   },
@@ -33026,15 +32792,6 @@
     "municipio": "Goiânia",
     "lat": -16.709181,
     "lon": -49.236225,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.70235,
-    "lon": -49.271903,
     "data": "12/11/1999",
     "nova": false
   },
@@ -41819,33 +41576,6 @@
     "municipio": "Ipameri",
     "lat": -17.722678,
     "lon": -48.157339,
-    "data": "15/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Nova Veneza",
-    "lat": -16.361444,
-    "lon": -49.332111,
-    "data": "15/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Nova Veneza",
-    "lat": -16.361444,
-    "lon": -49.332111,
-    "data": "15/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Nova Veneza",
-    "lat": -16.361444,
-    "lon": -49.332111,
     "data": "15/07/2004",
     "nova": false
   },
@@ -54075,6 +53805,15 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Goiânia",
+    "lat": -16.7077,
+    "lon": -49.2731,
+    "data": "19/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Goiânia",
     "lat": -16.6696,
     "lon": -49.3317,
     "data": "19/05/2026",
@@ -54104,6 +53843,15 @@
     "municipio": "Goiânia",
     "lat": -16.749833,
     "lon": -49.394833,
+    "data": "19/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Goiânia",
+    "lat": -16.7077,
+    "lon": -49.2731,
     "data": "19/05/2026",
     "nova": true
   },
@@ -60222,15 +59970,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Goiânia",
-    "lat": -16.727978,
-    "lon": -49.318114,
-    "data": "21/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Goiânia",
     "lat": -16.687328,
     "lon": -49.240158,
     "data": "21/09/2000",
@@ -60251,15 +59990,6 @@
     "municipio": "Goiânia",
     "lat": -16.64203,
     "lon": -49.30881,
-    "data": "21/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.727978,
-    "lon": -49.318114,
     "data": "21/09/2000",
     "nova": false
   },
@@ -60294,15 +60024,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.727978,
-    "lon": -49.318114,
-    "data": "21/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.687328,
     "lon": -49.240158,
     "data": "21/09/2000",
@@ -60323,15 +60044,6 @@
     "municipio": "Goiânia",
     "lat": -16.64203,
     "lon": -49.30881,
-    "data": "21/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Goiânia",
-    "lat": -16.727978,
-    "lon": -49.318114,
     "data": "21/09/2000",
     "nova": false
   },
@@ -73980,15 +73692,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.674417,
-    "lon": -49.251206,
-    "data": "27/03/2024",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Aparecida de Goiânia",
@@ -77837,15 +77540,6 @@
     "municipio": "Valparaíso de Goiás",
     "lat": -16.05028,
     "lon": -47.99944,
-    "data": "28/02/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Águas Lindas de Goiás",
-    "lat": -15.76472,
-    "lon": -48.27333,
     "data": "28/02/2018",
     "nova": false
   },
@@ -86172,15 +85866,6 @@
     "lat": -16.625014,
     "lon": -49.317339,
     "data": "31/05/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Formosa",
-    "lat": -15.498889,
-    "lon": -47.485,
-    "data": "31/05/2023",
     "nova": false
   },
   {

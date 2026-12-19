@@ -2871,33 +2871,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Uruçuí",
-    "lat": -7.23611,
-    "lon": -44.55722,
-    "data": "03/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Uruçuí",
-    "lat": -7.23611,
-    "lon": -44.55722,
-    "data": "03/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Uruçuí",
-    "lat": -7.23611,
-    "lon": -44.55722,
-    "data": "03/09/2009",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Altos",
@@ -4226,24 +4199,6 @@
     "municipio": "Prata do Piauí",
     "lat": -5.669639,
     "lon": -42.201,
-    "data": "04/04/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Simplício Mendes",
-    "lat": -7.86306,
-    "lon": -41.90583,
-    "data": "04/04/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Simplício Mendes",
-    "lat": -7.86306,
-    "lon": -41.90583,
     "data": "04/04/2018",
     "nova": false
   },
@@ -5988,15 +5943,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Luís Correia",
-    "lat": -2.89167,
-    "lon": -41.62972,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Luís Correia",
     "lat": -2.88028,
     "lon": -41.66667,
     "data": "06/11/2002",
@@ -6022,28 +5968,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnaíba",
-    "lat": -2.90917,
-    "lon": -41.77778,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Parnaíba",
     "lat": -2.91722,
     "lon": -41.75556,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnaíba",
-    "lat": -2.90917,
-    "lon": -41.77778,
     "data": "06/11/2002",
     "nova": false
   },
@@ -6058,24 +5986,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Parnaíba",
-    "lat": -2.90917,
-    "lon": -41.77778,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.22417,
-    "lon": -42.75,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Teresina",
     "lat": -5.06056,
@@ -6096,98 +6006,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Teresina",
-    "lat": -5.22417,
-    "lon": -42.75,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.19,
-    "lon": -42.75806,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.15417,
-    "lon": -42.78167,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.13806,
-    "lon": -42.78889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.12694,
-    "lon": -42.80306,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.11389,
-    "lon": -42.79722,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.08972,
-    "lon": -42.80889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.08139,
-    "lon": -42.79056,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.07333,
-    "lon": -42.78056,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
     "lat": -5.06056,
     "lon": -42.81917,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.05139,
-    "lon": -42.75278,
     "data": "06/11/2002",
     "nova": false
   },
@@ -6283,24 +6103,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.10417,
-    "lon": -42.73139,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -4.98278,
-    "lon": -42.82444,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Teresina",
     "lat": -5.13333,
@@ -6310,55 +6112,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -5.10417,
-    "lon": -42.73139,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -5.01194,
-    "lon": -42.77778,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -4.98278,
-    "lon": -42.82444,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Teresina",
     "lat": -5.13333,
     "lon": -42.77556,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.01194,
-    "lon": -42.77778,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -4.98278,
-    "lon": -42.82444,
     "data": "06/12/2012",
     "nova": false
   },
@@ -10341,24 +10098,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Miguel Alves",
-    "lat": -4.17167,
-    "lon": -42.89806,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Miguel Alves",
-    "lat": -4.17167,
-    "lon": -42.89806,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Teresina",
@@ -11781,6 +11520,15 @@
     "nova": true
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Esperantina",
+    "lat": -3.866269,
+    "lon": -42.309239,
+    "data": "12/08/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Floriano",
@@ -12898,10 +12646,37 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "José de Freitas",
+    "lat": -4.75917,
+    "lon": -42.57444,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "José de Freitas",
+    "lat": -4.75917,
+    "lon": -42.57444,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "José de Freitas",
     "lat": -4.75917,
     "lon": -42.57444,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Luís Correia",
+    "lat": -2.90417,
+    "lon": -41.55722,
     "data": "13/03/2009",
     "nova": false
   },
@@ -12997,6 +12772,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Parnaíba",
+    "lat": -2.90917,
+    "lon": -41.77778,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Parnaíba",
     "lat": -2.916639,
@@ -13024,6 +12808,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Parnaíba",
+    "lat": -2.90917,
+    "lon": -41.77778,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
     "lat": -2.916639,
@@ -13046,6 +12839,15 @@
     "municipio": "Parnaíba",
     "lat": -2.910361,
     "lon": -41.759167,
+    "data": "13/03/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Parnaíba",
+    "lat": -2.90917,
+    "lon": -41.77778,
     "data": "13/03/2009",
     "nova": false
   },
@@ -13979,6 +13781,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.094306,
+    "lon": -42.709806,
+    "data": "13/05/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Teresina",
     "lat": -5.094306,
     "lon": -42.709806,
@@ -16166,33 +15977,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Parnaíba",
-    "lat": -2.90444,
-    "lon": -41.75917,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnaíba",
-    "lat": -2.90444,
-    "lon": -41.75917,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Parnaíba",
-    "lat": -2.90444,
-    "lon": -41.75917,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Teresina",
     "lat": -5.09972,
     "lon": -42.75222,
@@ -16723,28 +16507,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.06556,
-    "lon": -42.77639,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Teresina",
     "lat": -5.104194,
     "lon": -42.731638,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -5.06556,
-    "lon": -42.77639,
     "data": "17/04/2013",
     "nova": false
   },
@@ -16759,28 +16525,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.06556,
-    "lon": -42.77639,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Teresina",
     "lat": -5.104194,
     "lon": -42.731638,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Teresina",
-    "lat": -5.06556,
-    "lon": -42.77639,
     "data": "17/04/2013",
     "nova": false
   },
@@ -17784,15 +17532,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.09,
-    "lon": -42.81306,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Caracol",
@@ -18173,33 +17912,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Barras",
-    "lat": -4.24583,
-    "lon": -42.29417,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barras",
-    "lat": -4.24583,
-    "lon": -42.29417,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Barras",
-    "lat": -4.24583,
-    "lon": -42.29417,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Esperantina",
     "lat": -3.89583,
     "lon": -42.23444,
@@ -18212,60 +17924,6 @@
     "municipio": "Esperantina",
     "lat": -3.89583,
     "lon": -42.23444,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "José de Freitas",
-    "lat": -4.75917,
-    "lon": -42.57444,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "José de Freitas",
-    "lat": -4.75917,
-    "lon": -42.57444,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Luís Correia",
-    "lat": -2.90417,
-    "lon": -41.55722,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pedro II",
-    "lat": -4.42722,
-    "lon": -41.45944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pedro II",
-    "lat": -4.42722,
-    "lon": -41.45944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pedro II",
-    "lat": -4.42722,
-    "lon": -41.45944,
     "data": "18/08/2004",
     "nova": false
   },
@@ -18474,15 +18132,6 @@
     "lat": -8.372778,
     "lon": -45.131389,
     "data": "18/10/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.10667,
-    "lon": -42.73722,
-    "data": "18/11/2011",
     "nova": false
   },
   {
@@ -20616,15 +20265,6 @@
     "lat": -4.143625,
     "lon": -41.784164,
     "data": "20/11/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto",
-    "lat": -3.89444,
-    "lon": -42.7175,
-    "data": "20/11/2009",
     "nova": false
   },
   {
@@ -24652,33 +24292,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Luís Correia",
-    "lat": -2.90417,
-    "lon": -41.5575,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Luís Correia",
-    "lat": -2.90417,
-    "lon": -41.5575,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Luís Correia",
-    "lat": -2.90417,
-    "lon": -41.5575,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Parnaíba",
     "lat": -2.91861,
@@ -26282,42 +25895,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Cocal de Telha",
-    "lat": -4.55639,
-    "lon": -41.96556,
-    "data": "25/03/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cocal de Telha",
-    "lat": -4.55639,
-    "lon": -41.96556,
-    "data": "25/03/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jatobá do Piauí",
-    "lat": -4.76944,
-    "lon": -41.81889,
-    "data": "25/03/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Jatobá do Piauí",
-    "lat": -4.76944,
-    "lon": -41.81889,
-    "data": "25/03/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Luís Correia",
     "lat": -3.00694,
     "lon": -41.4725,
@@ -27375,60 +26952,6 @@
     "lat": -5.099778,
     "lon": -42.815189,
     "data": "26/11/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Altos",
-    "lat": -5.03806,
-    "lon": -42.46222,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Altos",
-    "lat": -5.03806,
-    "lon": -42.46222,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campo Maior",
-    "lat": -4.82694,
-    "lon": -42.16528,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campo Maior",
-    "lat": -4.82694,
-    "lon": -42.16528,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Piracuruca",
-    "lat": -3.93167,
-    "lon": -41.70778,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Piripiri",
-    "lat": -4.26694,
-    "lon": -41.77556,
-    "data": "26/12/2002",
     "nova": false
   },
   {
@@ -28626,15 +28149,6 @@
     "lat": -7.60444,
     "lon": -41.47972,
     "data": "27/11/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnaíba",
-    "lat": -2.93556,
-    "lon": -41.755,
-    "data": "27/12/2012",
     "nova": false
   },
   {
@@ -30089,42 +29603,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Piripiri",
-    "lat": -4.24583,
-    "lon": -41.73333,
-    "data": "29/01/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Piripiri",
-    "lat": -4.24583,
-    "lon": -41.73333,
-    "data": "29/01/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Lagoa do Piauí",
-    "lat": -5.415,
-    "lon": -42.64333,
-    "data": "29/01/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Lagoa do Piauí",
-    "lat": -5.415,
-    "lon": -42.64333,
-    "data": "29/01/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Passagem Franca do Piauí",
     "lat": -5.88556,
     "lon": -42.44167,
@@ -30393,33 +29871,6 @@
     "nova": true
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -4.99194,
-    "lon": -42.83667,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -4.99194,
-    "lon": -42.83667,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -4.99194,
-    "lon": -42.83667,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Teresina",
@@ -30624,24 +30075,6 @@
     "lat": -6.87293,
     "lon": -41.47447,
     "data": "29/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Lagoa do Piauí",
-    "lat": -5.415003,
-    "lon": -42.643333,
-    "data": "29/09/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Lagoa do Piauí",
-    "lat": -5.415003,
-    "lon": -42.643333,
-    "data": "29/09/2022",
     "nova": false
   },
   {
@@ -31650,24 +31083,6 @@
     "lat": -5.10001,
     "lon": -42.7528,
     "data": "30/11/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnaíba",
-    "lat": -2.94417,
-    "lon": -41.77556,
-    "data": "30/12/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Parnaíba",
-    "lat": -2.94417,
-    "lon": -41.77556,
-    "data": "30/12/2016",
     "nova": false
   },
   {
@@ -31937,15 +31352,6 @@
     "municipio": "Teresina",
     "lat": -5.0266,
     "lon": -42.742333,
-    "data": "31/03/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Teresina",
-    "lat": -5.094306,
-    "lon": -42.709806,
     "data": "31/03/2025",
     "nova": false
   },

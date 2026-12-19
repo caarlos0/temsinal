@@ -1377,6 +1377,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Costa Rica",
+    "lat": -18.456753,
+    "lon": -52.980064,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Bonito",
@@ -5725,6 +5734,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Cassilândia",
+    "lat": -19.119856,
+    "lon": -51.737347,
+    "data": "06/10/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Corumbá",
     "lat": -19.01118,
@@ -6369,24 +6387,6 @@
     "lat": -21.42268,
     "lon": -54.77717,
     "data": "07/05/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Selvíria",
-    "lat": -20.366944,
-    "lon": -51.420556,
-    "data": "07/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Selvíria",
-    "lat": -20.366944,
-    "lon": -51.420556,
-    "data": "07/06/2023",
     "nova": false
   },
   {
@@ -8444,6 +8444,24 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
+    "municipio": "Campo Grande",
+    "lat": -20.413167,
+    "lon": -54.632942,
+    "data": "09/04/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Campo Grande",
+    "lat": -20.494178,
+    "lon": -54.593333,
+    "data": "09/04/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
     "municipio": "Campo Grande",
     "lat": -20.413167,
     "lon": -54.632942,
@@ -11486,33 +11504,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Campo Grande",
-    "lat": -20.432481,
-    "lon": -54.583464,
-    "data": "12/02/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.432481,
-    "lon": -54.583464,
-    "data": "12/02/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Campo Grande",
-    "lat": -20.432481,
-    "lon": -54.583464,
-    "data": "12/02/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Coxim",
     "lat": -18.49725,
     "lon": -54.747667,
@@ -11624,15 +11615,6 @@
     "municipio": "Dourados",
     "lat": -22.18472,
     "lon": -54.66722,
-    "data": "12/02/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Nova Andradina",
-    "lat": -22.25806,
-    "lon": -53.34333,
     "data": "12/02/2014",
     "nova": false
   },
@@ -14745,26 +14727,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Ponta Porã",
-    "lat": -22.54333,
-    "lon": -55.72861,
-    "data": "14/12/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ponta Porã",
     "lat": -22.53917,
     "lon": -55.72917,
-    "data": "14/12/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ponta Porã",
-    "lat": -22.53611,
-    "lon": -55.73139,
     "data": "14/12/2018",
     "nova": false
   },
@@ -14781,26 +14745,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Ponta Porã",
-    "lat": -22.54333,
-    "lon": -55.72861,
-    "data": "14/12/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ponta Porã",
     "lat": -22.53917,
     "lon": -55.72917,
-    "data": "14/12/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ponta Porã",
-    "lat": -22.53611,
-    "lon": -55.73139,
     "data": "14/12/2018",
     "nova": false
   },
@@ -15989,33 +15935,6 @@
     "municipio": "Campo Grande",
     "lat": -20.455597,
     "lon": -54.610461,
-    "data": "15/10/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Chapadão do Sul",
-    "lat": -18.802611,
-    "lon": -52.622194,
-    "data": "15/10/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Chapadão do Sul",
-    "lat": -18.802611,
-    "lon": -52.622194,
-    "data": "15/10/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Chapadão do Sul",
-    "lat": -18.802611,
-    "lon": -52.622194,
     "data": "15/10/2015",
     "nova": false
   },
@@ -18145,15 +18064,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
-    "lat": -20.42972,
-    "lon": -54.655,
-    "data": "18/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Campo Grande",
     "lat": -20.487361,
@@ -18167,15 +18077,6 @@
     "municipio": "Campo Grande",
     "lat": -20.479033,
     "lon": -54.475794,
-    "data": "18/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campo Grande",
-    "lat": -20.42972,
-    "lon": -54.655,
     "data": "18/05/2009",
     "nova": false
   },
@@ -18199,15 +18100,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.42972,
-    "lon": -54.655,
-    "data": "18/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Campo Grande",
     "lat": -20.487361,
@@ -18221,15 +18113,6 @@
     "municipio": "Campo Grande",
     "lat": -20.479033,
     "lon": -54.475794,
-    "data": "18/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Campo Grande",
-    "lat": -20.42972,
-    "lon": -54.655,
     "data": "18/05/2009",
     "nova": false
   },
@@ -24833,78 +24716,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Naviraí",
-    "lat": -23.054111,
-    "lon": -54.191056,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Naviraí",
-    "lat": -23.054111,
-    "lon": -54.191056,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Naviraí",
-    "lat": -23.054111,
-    "lon": -54.191056,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Naviraí",
-    "lat": -23.054111,
-    "lon": -54.191056,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Nova Andradina",
-    "lat": -22.258,
-    "lon": -53.368111,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Nova Andradina",
-    "lat": -22.258,
-    "lon": -53.368111,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Nova Andradina",
-    "lat": -22.258,
-    "lon": -53.368111,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Nova Andradina",
-    "lat": -22.258,
-    "lon": -53.368111,
-    "data": "23/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Água Clara",
     "lat": -20.44425,
     "lon": -52.873889,
@@ -27342,15 +27153,6 @@
     "nova": true
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Murtinho",
-    "lat": -21.7,
-    "lon": -57.88778,
-    "data": "25/06/2007",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Rochedo",
@@ -27830,24 +27632,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Rio Verde de Mato Grosso",
-    "lat": -18.909328,
-    "lon": -54.838547,
-    "data": "26/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Rio Verde de Mato Grosso",
-    "lat": -18.909328,
-    "lon": -54.838547,
-    "data": "26/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Três Lagoas",
     "lat": -20.751167,
     "lon": -51.668611,
@@ -27945,24 +27729,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
-    "lat": -20.43889,
-    "lon": -54.60028,
-    "data": "26/05/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
-    "lat": -20.43806,
-    "lon": -54.57056,
-    "data": "26/05/2000",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Campo Grande",
@@ -28031,24 +27797,6 @@
     "municipio": "Ivinhema",
     "lat": -22.3025,
     "lon": -53.8275,
-    "data": "26/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Miranda",
-    "lat": -20.21167,
-    "lon": -56.31278,
-    "data": "26/07/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Miranda",
-    "lat": -20.21167,
-    "lon": -56.31278,
     "data": "26/07/1999",
     "nova": false
   },
@@ -29082,15 +28830,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Campo Grande",
-    "lat": -20.413167,
-    "lon": -54.632942,
-    "data": "27/08/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
     "lat": -20.41306,
     "lon": -54.56055,
     "data": "27/08/2020",
@@ -29642,15 +29381,6 @@
     "municipio": "Campo Grande",
     "lat": -20.543492,
     "lon": -54.611592,
-    "data": "27/11/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.494178,
-    "lon": -54.593333,
     "data": "27/11/2018",
     "nova": false
   },
@@ -33518,42 +33248,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Maracaju",
-    "lat": -21.609639,
-    "lon": -55.167361,
-    "data": "29/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maracaju",
-    "lat": -21.609639,
-    "lon": -55.167361,
-    "data": "29/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maracaju",
-    "lat": -21.609639,
-    "lon": -55.167361,
-    "data": "29/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Maracaju",
-    "lat": -21.609639,
-    "lon": -55.167361,
-    "data": "29/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Naviraí",
     "lat": -23.063189,
     "lon": -54.201953,
@@ -33770,6 +33464,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Rio Verde de Mato Grosso",
+    "lat": -18.92639,
+    "lon": -54.83861,
+    "data": "29/07/2004",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Rio Verde de Mato Grosso",
     "lat": -18.92639,
     "lon": -54.83861,
@@ -34056,15 +33759,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Três Lagoas",
-    "lat": -20.80944,
-    "lon": -51.68583,
-    "data": "29/10/2012",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ribas do Rio Pardo",
@@ -34256,24 +33950,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Porto Murtinho",
-    "lat": -21.70222,
-    "lon": -57.82944,
-    "data": "29/11/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Porto Murtinho",
-    "lat": -21.70222,
-    "lon": -57.82944,
-    "data": "29/11/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Aral Moreira",
     "lat": -22.949167,
     "lon": -55.629806,
@@ -34422,24 +34098,6 @@
     "lat": -20.4833,
     "lon": -54.648611,
     "data": "29/11/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Angélica",
-    "lat": -22.15917,
-    "lon": -53.77389,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Antônio João",
-    "lat": -22.18917,
-    "lon": -55.94667,
-    "data": "29/12/2005",
     "nova": false
   },
   {

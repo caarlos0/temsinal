@@ -1910,15 +1910,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Queimadas",
-    "lat": -7.29139,
-    "lon": -35.88972,
-    "data": "02/11/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Santa Rita",
     "lat": -7.15306,
     "lon": -34.96389,
@@ -1941,6 +1932,15 @@
     "lat": -7.1225,
     "lon": -34.98056,
     "data": "02/11/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "São Domingos do Cariri",
+    "lat": -7.63444,
+    "lon": -36.43194,
+    "data": "03/01/2020",
     "nova": false
   },
   {
@@ -2539,6 +2539,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Cabedelo",
+    "lat": -7.00556,
+    "lon": -34.82778,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Cabedelo",
     "lat": -7.09889,
@@ -2561,6 +2570,15 @@
     "municipio": "Cabedelo",
     "lat": -7.04722,
     "lon": -34.84667,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Cabedelo",
+    "lat": -7.00556,
+    "lon": -34.82778,
     "data": "03/12/2008",
     "nova": false
   },
@@ -2748,6 +2766,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
+    "lat": -7.16694,
+    "lon": -34.8625,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "João Pessoa",
     "lat": -7.161203,
     "lon": -34.872111,
     "data": "03/12/2008",
@@ -2786,15 +2813,6 @@
     "municipio": "João Pessoa",
     "lat": -7.147944,
     "lon": -34.845222,
-    "data": "03/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.1445,
-    "lon": -34.813,
     "data": "03/12/2008",
     "nova": false
   },
@@ -3162,15 +3180,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.1445,
-    "lon": -34.813,
-    "data": "03/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.143167,
     "lon": -34.886944,
     "data": "03/12/2008",
@@ -3488,15 +3497,6 @@
     "municipio": "João Pessoa",
     "lat": -7.147944,
     "lon": -34.845222,
-    "data": "03/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.1445,
-    "lon": -34.813,
     "data": "03/12/2008",
     "nova": false
   },
@@ -3873,15 +3873,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "João Pessoa",
-    "lat": -7.1445,
-    "lon": -34.813,
-    "data": "03/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "João Pessoa",
     "lat": -7.143167,
     "lon": -34.886944,
     "data": "03/12/2008",
@@ -4233,6 +4224,15 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Santa Rita",
+    "lat": -7.13139,
+    "lon": -34.97889,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Santa Rita",
     "lat": -7.12125,
     "lon": -34.979389,
     "data": "03/12/2008",
@@ -4278,6 +4278,15 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Santa Rita",
+    "lat": -7.13139,
+    "lon": -34.97889,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Santa Rita",
     "lat": -7.12125,
     "lon": -34.979389,
     "data": "03/12/2008",
@@ -4316,6 +4325,15 @@
     "municipio": "Santa Rita",
     "lat": -7.132194,
     "lon": -34.957666,
+    "data": "03/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santa Rita",
+    "lat": -7.13139,
+    "lon": -34.97889,
     "data": "03/12/2008",
     "nova": false
   },
@@ -4443,69 +4461,6 @@
     "lat": -7.17197,
     "lon": -34.89333,
     "data": "04/03/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.24806,
-    "lon": -35.87694,
-    "data": "04/04/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.23667,
-    "lon": -35.90583,
-    "data": "04/04/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.23472,
-    "lon": -35.875,
-    "data": "04/04/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.22028,
-    "lon": -35.92222,
-    "data": "04/04/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.21778,
-    "lon": -35.90167,
-    "data": "04/04/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.20389,
-    "lon": -35.88028,
-    "data": "04/04/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.19278,
-    "lon": -35.89583,
-    "data": "04/04/2016",
     "nova": false
   },
   {
@@ -4871,36 +4826,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Brejo do Cruz",
-    "lat": -6.350028,
-    "lon": -37.498444,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Carrapateira",
     "lat": -7.037444,
     "lon": -38.346306,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Catingueira",
-    "lat": -7.126583,
-    "lon": -37.608556,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itapororoca",
-    "lat": -6.830417,
-    "lon": -35.246667,
     "data": "04/05/2021",
     "nova": false
   },
@@ -4919,15 +4847,6 @@
     "municipio": "Juru",
     "lat": -7.547444,
     "lon": -37.806694,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Matinhas",
-    "lat": -7.122694,
-    "lon": -35.770667,
     "data": "04/05/2021",
     "nova": false
   },
@@ -4964,15 +4883,6 @@
     "municipio": "Parari",
     "lat": -7.318022,
     "lon": -36.655636,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Paulista",
-    "lat": -6.600056,
-    "lon": -37.615528,
     "data": "04/05/2021",
     "nova": false
   },
@@ -5036,15 +4946,6 @@
     "municipio": "São José dos Cordeiros",
     "lat": -7.391806,
     "lon": -36.807944,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São João do Tigre",
-    "lat": -8.079806,
-    "lon": -36.849833,
     "data": "04/05/2021",
     "nova": false
   },
@@ -6615,33 +6516,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11861,
-    "lon": -34.885,
-    "data": "06/01/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11861,
-    "lon": -34.885,
-    "data": "06/01/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11861,
-    "lon": -34.885,
-    "data": "06/01/2005",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
@@ -7462,24 +7336,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.2175,
-    "lon": -35.90889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.215,
-    "lon": -35.87556,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Campina Grande",
     "lat": -7.23444,
@@ -7489,199 +7345,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.2175,
-    "lon": -35.90889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.215,
-    "lon": -35.87556,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Campina Grande",
     "lat": -7.23444,
     "lon": -35.87528,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.2175,
-    "lon": -35.90889,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.215,
-    "lon": -35.87556,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12639,
-    "lon": -34.87944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12028,
-    "lon": -34.84528,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.10003,
-    "lon": -34.8347,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12639,
-    "lon": -34.87944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12028,
-    "lon": -34.84528,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.10003,
-    "lon": -34.8347,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12639,
-    "lon": -34.87944,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12028,
-    "lon": -34.84528,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.10003,
-    "lon": -34.8347,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mamanguape",
-    "lat": -6.83306,
-    "lon": -35.11667,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Patos",
-    "lat": -7.03222,
-    "lon": -37.28833,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Patos",
-    "lat": -7.02694,
-    "lon": -37.27694,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Patos",
-    "lat": -7.0075,
-    "lon": -37.28417,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Patos",
-    "lat": -7.03222,
-    "lon": -37.28833,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Patos",
-    "lat": -7.02694,
-    "lon": -37.27694,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Patos",
-    "lat": -7.0075,
-    "lon": -37.28417,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Patos",
-    "lat": -7.02694,
-    "lon": -37.27694,
     "data": "06/11/2002",
     "nova": false
   },
@@ -8705,15 +8372,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.22917,
-    "lon": -35.93583,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "João Pessoa",
     "lat": -7.1825,
     "lon": -34.87194,
@@ -8731,24 +8389,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.13219,
-    "lon": -34.847,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12433,
-    "lon": -34.8831,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
     "lat": -7.15181,
@@ -8758,55 +8398,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.13219,
-    "lon": -34.847,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12433,
-    "lon": -34.8831,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
     "lat": -7.15181,
     "lon": -34.8329,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.13219,
-    "lon": -34.847,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12433,
-    "lon": -34.8831,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Patos",
-    "lat": -7.02111,
-    "lon": -37.28444,
     "data": "08/04/2014",
     "nova": false
   },
@@ -9299,24 +8894,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "São João do Rio do Peixe",
-    "lat": -6.724806,
-    "lon": -38.447083,
-    "data": "08/11/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São João do Rio do Peixe",
-    "lat": -6.724806,
-    "lon": -38.447083,
-    "data": "08/11/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Catolé do Rocha",
     "lat": -6.343917,
     "lon": -37.746969,
@@ -9698,51 +9275,6 @@
     "municipio": "Brejo do Cruz",
     "lat": -6.33639,
     "lon": -37.50333,
-    "data": "09/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Gurinhém",
-    "lat": -7.125,
-    "lon": -35.42556,
-    "data": "09/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Gurinhém",
-    "lat": -7.125,
-    "lon": -35.42556,
-    "data": "09/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Patos",
-    "lat": -7.05194,
-    "lon": -37.27472,
-    "data": "09/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Patos",
-    "lat": -7.05194,
-    "lon": -37.27472,
-    "data": "09/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Patos",
-    "lat": -7.05194,
-    "lon": -37.27472,
     "data": "09/07/2013",
     "nova": false
   },
@@ -10167,33 +9699,6 @@
     "lat": -7.18029,
     "lon": -34.84157,
     "data": "10/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cajazeiras",
-    "lat": -6.888969,
-    "lon": -38.559719,
-    "data": "10/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cajazeiras",
-    "lat": -6.888969,
-    "lon": -38.559719,
-    "data": "10/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Cajazeiras",
-    "lat": -6.888969,
-    "lon": -38.559719,
-    "data": "10/05/2023",
     "nova": false
   },
   {
@@ -12294,15 +11799,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cacimbas",
-    "lat": -7.21028,
-    "lon": -37.05806,
-    "data": "11/10/2019",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
@@ -12371,15 +11867,6 @@
     "municipio": "Campina Grande",
     "lat": -7.25681,
     "lon": -35.8228,
-    "data": "12/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.09806,
-    "lon": -34.845,
     "data": "12/02/2003",
     "nova": false
   },
@@ -12479,15 +11966,6 @@
     "municipio": "Conde",
     "lat": -7.31444,
     "lon": -34.81194,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.17642,
-    "lon": -34.931,
     "data": "12/05/2015",
     "nova": false
   },
@@ -14754,53 +14232,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Campina Grande",
-    "lat": -7.21778,
-    "lon": -35.90167,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
     "lat": -7.20694,
     "lon": -35.89417,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Conde",
-    "lat": -7.26139,
-    "lon": -34.90583,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Conde",
-    "lat": -7.26139,
-    "lon": -34.90583,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cubati",
-    "lat": -6.86528,
-    "lon": -36.35,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.23056,
-    "lon": -34.808,
     "data": "13/12/2013",
     "nova": false
   },
@@ -14844,24 +14277,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.1515,
-    "lon": -34.8095,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11617,
-    "lon": -34.863,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.09833,
     "lon": -34.85806,
     "data": "13/12/2013",
@@ -14871,42 +14286,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.16992,
-    "lon": -34.9093,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.15975,
-    "lon": -34.8406,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.1515,
-    "lon": -34.8095,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11617,
-    "lon": -34.863,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
     "lat": -7.15975,
     "lon": -34.8406,
     "data": "13/12/2013",
@@ -14916,17 +14295,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
-    "lat": -7.1515,
-    "lon": -34.8095,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11617,
-    "lon": -34.863,
+    "lat": -7.15975,
+    "lon": -34.8406,
     "data": "13/12/2013",
     "nova": false
   },
@@ -15873,87 +15243,6 @@
     "lat": -7.12971,
     "lon": -34.82991,
     "data": "14/03/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Boa Vista",
-    "lat": -7.26306,
-    "lon": -36.24306,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabaceiras",
-    "lat": -7.49222,
-    "lon": -36.28917,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabaceiras",
-    "lat": -7.49222,
-    "lon": -36.28917,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caturité",
-    "lat": -7.41833,
-    "lon": -36.02028,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caturité",
-    "lat": -7.41833,
-    "lon": -36.02028,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Gurjão",
-    "lat": -7.24639,
-    "lon": -36.4875,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Gurjão",
-    "lat": -7.24639,
-    "lon": -36.4875,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Riachão do Poço",
-    "lat": -7.14611,
-    "lon": -35.26361,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Riachão do Poço",
-    "lat": -7.14611,
-    "lon": -35.26361,
-    "data": "14/04/2010",
     "nova": false
   },
   {
@@ -17785,15 +17074,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.13333,
-    "lon": -34.88028,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
     "lat": -7.174444,
@@ -19531,24 +18811,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.1628033,
-    "lon": -34.8337574,
-    "data": "18/03/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.1628033,
-    "lon": -34.8337574,
-    "data": "18/03/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Serraria",
     "lat": -6.819661,
@@ -19671,15 +18933,6 @@
     "lat": -7.09169,
     "lon": -34.83505,
     "data": "18/07/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.16944,
-    "lon": -34.88194,
-    "data": "18/08/2014",
     "nova": false
   },
   {
@@ -20162,33 +19415,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Bayeux",
-    "lat": -7.12667,
-    "lon": -34.91861,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bayeux",
-    "lat": -7.12667,
-    "lon": -34.91861,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Bayeux",
-    "lat": -7.12667,
-    "lon": -34.91861,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Campina Grande",
     "lat": -7.25028,
     "lon": -35.92444,
@@ -20199,26 +19425,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Campina Grande",
-    "lat": -7.24917,
-    "lon": -35.89889,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
     "lat": -7.21722,
     "lon": -35.88472,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.24917,
-    "lon": -35.89889,
     "data": "19/04/2005",
     "nova": false
   },
@@ -20235,15 +19443,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Campina Grande",
-    "lat": -7.24917,
-    "lon": -35.89889,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
     "lat": -7.21722,
     "lon": -35.88472,
     "data": "19/04/2005",
@@ -20252,135 +19451,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Guarabira",
-    "lat": -6.85778,
-    "lon": -35.49028,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Guarabira",
-    "lat": -6.85778,
-    "lon": -35.49028,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.20361,
-    "lon": -34.84556,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.18083,
-    "lon": -34.86167,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.175,
-    "lon": -34.83972,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.14778,
-    "lon": -34.845,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "João Pessoa",
     "lat": -7.1325,
     "lon": -34.84083,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12278,
-    "lon": -34.87778,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11889,
-    "lon": -34.85417,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11056,
-    "lon": -34.83389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.10625,
-    "lon": -34.8562,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.20361,
-    "lon": -34.84556,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.18083,
-    "lon": -34.86167,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.175,
-    "lon": -34.83972,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.14778,
-    "lon": -34.845,
     "data": "19/04/2005",
     "nova": false
   },
@@ -20395,118 +19468,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12278,
-    "lon": -34.87778,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11889,
-    "lon": -34.85417,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11056,
-    "lon": -34.83389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.10625,
-    "lon": -34.8562,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.20361,
-    "lon": -34.84556,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.18083,
-    "lon": -34.86167,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.175,
-    "lon": -34.83972,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.14778,
-    "lon": -34.845,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
     "lat": -7.1325,
     "lon": -34.84083,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12278,
-    "lon": -34.87778,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11889,
-    "lon": -34.85417,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11056,
-    "lon": -34.83389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.10625,
-    "lon": -34.8562,
     "data": "19/04/2005",
     "nova": false
   },
@@ -20616,24 +19581,6 @@
     "lat": -7.183556,
     "lon": -34.815556,
     "data": "19/04/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Arara",
-    "lat": -6.82944,
-    "lon": -35.75917,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cuitegi",
-    "lat": -6.90167,
-    "lon": -35.5225,
-    "data": "19/05/2009",
     "nova": false
   },
   {
@@ -20656,78 +19603,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.17972,
-    "lon": -34.89306,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.09556,
-    "lon": -34.8675,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.17972,
-    "lon": -34.89306,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.09556,
-    "lon": -34.8675,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.17972,
-    "lon": -34.89306,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.09556,
-    "lon": -34.8675,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Nova Floresta",
-    "lat": -6.45389,
-    "lon": -36.20389,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Serra Redonda",
-    "lat": -7.18833,
-    "lon": -35.68278,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
     "lat": -7.164833,
@@ -20768,6 +19643,15 @@
     "municipio": "Maturéia",
     "lat": -7.252861,
     "lon": -37.384194,
+    "data": "19/05/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Patos",
+    "lat": -7.05194,
+    "lon": -37.27472,
     "data": "19/05/2017",
     "nova": false
   },
@@ -20795,6 +19679,15 @@
     "municipio": "Patos",
     "lat": -7.03417,
     "lon": -37.28833,
+    "data": "19/05/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Patos",
+    "lat": -7.02694,
+    "lon": -37.27694,
     "data": "19/05/2017",
     "nova": false
   },
@@ -21953,24 +20846,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Caaporã",
-    "lat": -7.51333,
-    "lon": -34.91556,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caaporã",
-    "lat": -7.51333,
-    "lon": -34.91556,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Cabedelo",
     "lat": -7.03556,
     "lon": -34.84,
@@ -22664,51 +21539,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Alcantil",
-    "lat": -7.74306,
-    "lon": -36.05833,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Alcantil",
-    "lat": -7.74306,
-    "lon": -36.05833,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Baraúna",
-    "lat": -6.64306,
-    "lon": -36.25444,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Barra de Santana",
-    "lat": -7.52361,
-    "lon": -35.99111,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barra de Santana",
-    "lat": -7.52361,
-    "lon": -35.99111,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Caraúbas",
     "lat": -7.7275,
     "lon": -36.49167,
@@ -22727,33 +21557,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Montadas",
-    "lat": -7.08694,
-    "lon": -35.95972,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Nova Palmeira",
-    "lat": -6.68,
-    "lon": -36.42,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pedra Lavrada",
-    "lat": -6.75722,
-    "lon": -36.46222,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Riacho de Santo Antônio",
     "lat": -7.69222,
     "lon": -36.15583,
@@ -22766,51 +21569,6 @@
     "municipio": "Riacho de Santo Antônio",
     "lat": -7.69222,
     "lon": -36.15583,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Serra Grande",
-    "lat": -7.21472,
-    "lon": -38.36833,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Domingos do Cariri",
-    "lat": -7.63444,
-    "lon": -36.43194,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Domingos do Cariri",
-    "lat": -7.63444,
-    "lon": -36.43194,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José dos Ramos",
-    "lat": -7.24722,
-    "lon": -35.38167,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José dos Ramos",
-    "lat": -7.24722,
-    "lon": -35.38167,
     "data": "20/04/2010",
     "nova": false
   },
@@ -23429,99 +22187,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Cajazeiras",
-    "lat": -6.89472,
-    "lon": -38.55028,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cajazeiras",
-    "lat": -6.89472,
-    "lon": -38.55028,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cajazeiras",
-    "lat": -6.89472,
-    "lon": -38.55028,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.2425,
-    "lon": -35.92667,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.22722,
-    "lon": -35.91889,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Campina Grande",
     "lat": -7.2225,
     "lon": -35.87833,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.2425,
-    "lon": -35.92667,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.22722,
-    "lon": -35.91889,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.2425,
-    "lon": -35.92667,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.22722,
-    "lon": -35.91889,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Desterro",
-    "lat": -7.28861,
-    "lon": -37.08694,
     "data": "21/01/2010",
     "nova": false
   },
@@ -23574,24 +22242,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.14381,
-    "lon": -34.8754,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12,
-    "lon": -34.87444,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.11597,
     "lon": -34.8801,
     "data": "21/01/2010",
@@ -23601,44 +22251,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.14381,
-    "lon": -34.8754,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12,
-    "lon": -34.87444,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.11597,
     "lon": -34.8801,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.14381,
-    "lon": -34.8754,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12,
-    "lon": -34.87444,
     "data": "21/01/2010",
     "nova": false
   },
@@ -23666,15 +22280,6 @@
     "municipio": "Santa Rita",
     "lat": -7.14722,
     "lon": -34.97361,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Sebastião de Lagoa de Roça",
-    "lat": -7.10389,
-    "lon": -35.86639,
     "data": "21/01/2010",
     "nova": false
   },
@@ -23933,171 +22538,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Bayeux",
-    "lat": -7.14306,
-    "lon": -34.94361,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Bayeux",
-    "lat": -7.129133,
-    "lon": -34.931053,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bayeux",
-    "lat": -7.129133,
-    "lon": -34.931053,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Bayeux",
-    "lat": -7.129133,
-    "lon": -34.931053,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -7.09778,
-    "lon": -34.84639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -7.04306,
-    "lon": -34.84556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -7.03972,
-    "lon": -34.84028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -7.01639,
-    "lon": -34.83444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -7.00556,
-    "lon": -34.82778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -6.98639,
-    "lon": -34.82944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -7.09778,
-    "lon": -34.84639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -7.04306,
-    "lon": -34.84556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -7.03972,
-    "lon": -34.84028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -7.01639,
-    "lon": -34.83444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -7.00556,
-    "lon": -34.82778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -6.98639,
-    "lon": -34.82944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabedelo",
-    "lat": -7.09778,
-    "lon": -34.84639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Campina Grande",
     "lat": -7.2525,
     "lon": -35.88778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.24833,
-    "lon": -35.87611,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24132,53 +22575,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Campina Grande",
-    "lat": -7.225,
-    "lon": -35.89528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
     "lat": -7.22028,
     "lon": -35.885,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.22,
-    "lon": -35.86389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.21306,
-    "lon": -35.89583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.205,
-    "lon": -35.88083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.19224,
-    "lon": -35.897,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24195,62 +22593,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Campina Grande",
-    "lat": -7.24833,
-    "lon": -35.87611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.225,
-    "lon": -35.89528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
     "lat": -7.22028,
     "lon": -35.885,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.22,
-    "lon": -35.86389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.21306,
-    "lon": -35.89583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.205,
-    "lon": -35.88083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.19224,
-    "lon": -35.897,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24267,98 +22611,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Campina Grande",
-    "lat": -7.24833,
-    "lon": -35.87611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.225,
-    "lon": -35.89528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
     "lat": -7.22028,
     "lon": -35.885,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.22,
-    "lon": -35.86389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.21306,
-    "lon": -35.89583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.205,
-    "lon": -35.88083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.19224,
-    "lon": -35.897,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Conde",
-    "lat": -7.28333,
-    "lon": -34.805,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Guarabira",
-    "lat": -6.85139,
-    "lon": -35.48944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Guarabira",
-    "lat": -6.85139,
-    "lon": -35.48944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.20139,
-    "lon": -34.84,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24375,71 +22629,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.18061,
-    "lon": -34.842,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.17806,
-    "lon": -34.87944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.16806,
     "lon": -34.8856,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.16694,
-    "lon": -34.8625,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.165,
-    "lon": -34.83222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.163,
-    "lon": -34.7994,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.15333,
-    "lon": -34.875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.14861,
-    "lon": -34.90944,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24456,53 +22647,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.14194,
-    "lon": -34.88639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.13694,
-    "lon": -34.85139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.135,
     "lon": -34.82667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.13436,
-    "lon": -34.876,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.13417,
-    "lon": -34.91389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.13372,
-    "lon": -34.8214,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24528,15 +22674,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.12447,
-    "lon": -34.8534,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.12389,
     "lon": -34.825,
     "data": "21/06/2002",
@@ -24546,53 +22683,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.12111,
-    "lon": -34.83472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12083,
-    "lon": -34.86667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12,
-    "lon": -34.89139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11972,
-    "lon": -34.85944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.11889,
     "lon": -34.88278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11694,
-    "lon": -34.87722,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24609,89 +22701,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.11158,
-    "lon": -34.8567,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11084,
-    "lon": -34.8425,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11056,
-    "lon": -34.88056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.10694,
-    "lon": -34.83222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.10556,
-    "lon": -34.86278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.09333,
-    "lon": -34.83694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.08639,
     "lon": -34.8364,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.07472,
-    "lon": -34.83306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.06286,
-    "lon": -34.8486,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.20139,
-    "lon": -34.84,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24708,89 +22719,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.18061,
-    "lon": -34.842,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.17806,
-    "lon": -34.87944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.16806,
     "lon": -34.8856,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.163,
-    "lon": -34.7994,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.15333,
-    "lon": -34.875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.14861,
-    "lon": -34.90944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.13694,
-    "lon": -34.85139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.13436,
-    "lon": -34.876,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.13417,
-    "lon": -34.91389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.13372,
-    "lon": -34.8214,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24807,62 +22737,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.12447,
-    "lon": -34.8534,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12111,
-    "lon": -34.83472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12083,
-    "lon": -34.86667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12,
-    "lon": -34.89139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11972,
-    "lon": -34.85944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.11889,
     "lon": -34.88278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11694,
-    "lon": -34.87722,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24879,89 +22755,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.11158,
-    "lon": -34.8567,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11084,
-    "lon": -34.8425,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11056,
-    "lon": -34.88056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.10694,
-    "lon": -34.83222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.10556,
-    "lon": -34.86278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.09333,
-    "lon": -34.83694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.08639,
     "lon": -34.8364,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.07472,
-    "lon": -34.83306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.06286,
-    "lon": -34.8486,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.20139,
-    "lon": -34.84,
     "data": "21/06/2002",
     "nova": false
   },
@@ -24978,89 +22773,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
-    "lat": -7.18061,
-    "lon": -34.842,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.17806,
-    "lon": -34.87944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
     "lat": -7.16806,
     "lon": -34.8856,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.163,
-    "lon": -34.7994,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.15333,
-    "lon": -34.875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.14861,
-    "lon": -34.90944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.13694,
-    "lon": -34.85139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.13436,
-    "lon": -34.876,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.13417,
-    "lon": -34.91389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.13372,
-    "lon": -34.8214,
     "data": "21/06/2002",
     "nova": false
   },
@@ -25077,62 +22791,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
-    "lat": -7.12447,
-    "lon": -34.8534,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12111,
-    "lon": -34.83472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12083,
-    "lon": -34.86667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12,
-    "lon": -34.89139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11972,
-    "lon": -34.85944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
     "lat": -7.11889,
     "lon": -34.88278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11694,
-    "lon": -34.87722,
     "data": "21/06/2002",
     "nova": false
   },
@@ -25149,170 +22809,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
-    "lat": -7.11158,
-    "lon": -34.8567,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11084,
-    "lon": -34.8425,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11056,
-    "lon": -34.88056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.10694,
-    "lon": -34.83222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.10556,
-    "lon": -34.86278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.09333,
-    "lon": -34.83694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
     "lat": -7.08639,
     "lon": -34.8364,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.07472,
-    "lon": -34.83306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.06286,
-    "lon": -34.8486,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Lucena",
-    "lat": -6.9,
-    "lon": -34.87028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Lucena",
-    "lat": -6.9,
-    "lon": -34.87028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Rita",
-    "lat": -7.15306,
-    "lon": -34.96389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Rita",
-    "lat": -7.14306,
-    "lon": -34.99417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Rita",
-    "lat": -7.1225,
-    "lon": -34.98028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Rita",
-    "lat": -7.15306,
-    "lon": -34.96389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Rita",
-    "lat": -7.14306,
-    "lon": -34.99417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Rita",
-    "lat": -7.1225,
-    "lon": -34.98028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santa Rita",
-    "lat": -7.14306,
-    "lon": -34.99417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santa Rita",
-    "lat": -7.1225,
-    "lon": -34.98028,
     "data": "21/06/2002",
     "nova": false
   },
@@ -27038,54 +24536,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Areia",
-    "lat": -6.9664,
-    "lon": -35.7022,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Areia",
-    "lat": -6.9664,
-    "lon": -35.7022,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -6.97139,
-    "lon": -34.83222,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -6.97139,
-    "lon": -34.83222,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Catolé do Rocha",
     "lat": -6.34389,
     "lon": -37.74694,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Esperança",
-    "lat": -7.02083,
-    "lon": -35.85722,
     "data": "22/04/2004",
     "nova": false
   },
@@ -27109,33 +24562,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.1625,
-    "lon": -34.87139,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.15528,
-    "lon": -34.8375,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.09697,
-    "lon": -34.8341,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
     "lat": -7.19528,
@@ -27145,55 +24571,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.15528,
-    "lon": -34.8375,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.09697,
-    "lon": -34.8341,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
     "lat": -7.19528,
     "lon": -34.85389,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.15528,
-    "lon": -34.8375,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.09697,
-    "lon": -34.8341,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pombal",
-    "lat": -6.77111,
-    "lon": -37.79917,
     "data": "22/04/2004",
     "nova": false
   },
@@ -27212,15 +24593,6 @@
     "municipio": "Rio Tinto",
     "lat": -6.80278,
     "lon": -35.08361,
-    "data": "22/04/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sapé",
-    "lat": -7.09611,
-    "lon": -35.23167,
     "data": "22/04/2004",
     "nova": false
   },
@@ -28874,36 +26246,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Areial",
-    "lat": -7.04861,
-    "lon": -35.92417,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Cubati",
     "lat": -6.8825,
     "lon": -36.32917,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Diamante",
-    "lat": -7.42667,
-    "lon": -38.26611,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fagundes",
-    "lat": -7.3525,
-    "lon": -35.78222,
     "data": "23/06/2009",
     "nova": false
   },
@@ -28919,69 +26264,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Jacaraú",
-    "lat": -6.61667,
-    "lon": -35.29056,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juarez Távora",
-    "lat": -7.18194,
-    "lon": -35.58972,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juripiranga",
-    "lat": -7.375,
-    "lon": -35.23722,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pirpirituba",
-    "lat": -6.78139,
-    "lon": -35.49833,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Inês",
-    "lat": -7.62778,
-    "lon": -38.56028,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Mamede",
-    "lat": -6.92778,
-    "lon": -37.09639,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Vicente do Seridó",
-    "lat": -6.93528,
-    "lon": -36.40083,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Taperoá",
     "lat": -7.20722,
     "lon": -36.825,
@@ -28990,15 +26272,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tenório",
-    "lat": -6.94028,
-    "lon": -36.62694,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Cajazeiras",
     "lat": -6.89611,
@@ -29099,33 +26372,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Cabedelo",
-    "lat": -7.07806,
-    "lon": -34.84944,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cabedelo",
-    "lat": -7.07806,
-    "lon": -34.84944,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cabedelo",
-    "lat": -7.07806,
-    "lon": -34.84944,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Campina Grande",
     "lat": -7.29139,
     "lon": -35.88972,
@@ -29143,37 +26389,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.18222,
-    "lon": -34.82694,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.17639,
-    "lon": -34.91833,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.18222,
-    "lon": -34.82694,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.18222,
-    "lon": -34.82694,
+    "municipio": "Campina Grande",
+    "lat": -7.29139,
+    "lon": -35.88972,
     "data": "23/11/2006",
     "nova": false
   },
@@ -29297,33 +26516,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Araçagi",
-    "lat": -6.85028,
-    "lon": -35.38083,
-    "data": "24/02/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Araçagi",
-    "lat": -6.85028,
-    "lon": -35.38083,
-    "data": "24/02/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Araçagi",
-    "lat": -6.85028,
-    "lon": -35.38083,
-    "data": "24/02/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Cajazeirinhas",
     "lat": -6.96111,
     "lon": -37.80028,
@@ -29388,15 +26580,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.12025,
-    "lon": -34.877083,
-    "data": "24/02/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.09639,
     "lon": -34.835,
     "data": "24/02/2011",
@@ -29406,26 +26589,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.12025,
-    "lon": -34.877083,
-    "data": "24/02/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.09639,
     "lon": -34.835,
-    "data": "24/02/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12025,
-    "lon": -34.877083,
     "data": "24/02/2011",
     "nova": false
   },
@@ -32970,44 +30135,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "João Pessoa",
-    "lat": -7.12047,
-    "lon": -34.8772,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11889,
-    "lon": -34.8881,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
     "lat": -7.11778,
     "lon": -34.84083,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.10822,
-    "lon": -34.8278,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.10025,
-    "lon": -34.8438,
     "data": "26/10/2012",
     "nova": false
   },
@@ -33024,44 +30153,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.12047,
-    "lon": -34.8772,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11889,
-    "lon": -34.8881,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.11778,
     "lon": -34.84083,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.10822,
-    "lon": -34.8278,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.10025,
-    "lon": -34.8438,
     "data": "26/10/2012",
     "nova": false
   },
@@ -33078,53 +30171,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
-    "lat": -7.12047,
-    "lon": -34.8772,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11889,
-    "lon": -34.8881,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
     "lat": -7.11778,
     "lon": -34.84083,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.10822,
-    "lon": -34.8278,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.10025,
-    "lon": -34.8438,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Rita",
-    "lat": -7.13222,
-    "lon": -34.9575,
     "data": "26/10/2012",
     "nova": false
   },
@@ -33134,15 +30182,6 @@
     "municipio": "Santa Rita",
     "lat": -7.12944,
     "lon": -34.9875,
-    "data": "26/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Rita",
-    "lat": -7.13222,
-    "lon": -34.9575,
     "data": "26/10/2012",
     "nova": false
   },
@@ -33212,15 +30251,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Caaporã",
-    "lat": -7.49778,
-    "lon": -34.98389,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Campina Grande",
     "lat": -7.27694,
     "lon": -35.75333,
@@ -33242,15 +30272,6 @@
     "municipio": "Cruz do Espírito Santo",
     "lat": -7.20306,
     "lon": -35.11361,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Gurinhém",
-    "lat": -7.18917,
-    "lon": -35.41056,
     "data": "26/12/2002",
     "nova": false
   },
@@ -33314,15 +30335,6 @@
     "municipio": "Santa Rita",
     "lat": -6.99,
     "lon": -35.07028,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sobrado",
-    "lat": -7.1925,
-    "lon": -35.23139,
     "data": "26/12/2002",
     "nova": false
   },
@@ -34581,35 +31593,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Campina Grande",
-    "lat": -7.23667,
-    "lon": -35.90583,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.23278,
-    "lon": -35.89028,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
     "lat": -7.22694,
     "lon": -35.88,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.21806,
-    "lon": -35.85833,
     "data": "27/12/2012",
     "nova": false
   },
@@ -34620,33 +31605,6 @@
     "lat": -7.17333,
     "lon": -34.86167,
     "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Lucena",
-    "lat": -6.94111,
-    "lon": -34.86917,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Lucena",
-    "lat": -6.94111,
-    "lon": -34.86917,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.19917,
-    "lon": -35.95222,
-    "data": "28/01/2020",
     "nova": false
   },
   {
@@ -36199,37 +33157,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.0977778,
-    "lon": -34.8341667,
-    "data": "29/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.161978,
-    "lon": -34.830761,
-    "data": "29/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
     "lat": -7.144219,
     "lon": -34.875708,
-    "data": "29/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.0977778,
-    "lon": -34.8341667,
     "data": "29/03/2022",
     "nova": false
   },
@@ -36686,72 +33617,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Campina Grande",
-    "lat": -7.23444,
-    "lon": -35.86889,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
-    "lat": -7.23444,
-    "lon": -35.86889,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.23444,
-    "lon": -35.86889,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "João Pessoa",
     "lat": -7.18481,
     "lon": -34.8812,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.12639,
-    "lon": -34.88528,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.11419,
-    "lon": -34.8364,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.10889,
-    "lon": -34.86861,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Pessoa",
-    "lat": -7.1,
-    "lon": -34.83861,
     "data": "29/12/2005",
     "nova": false
   },
@@ -36766,100 +33634,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.12639,
-    "lon": -34.88528,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.11419,
-    "lon": -34.8364,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.1,
-    "lon": -34.83861,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
     "lat": -7.18481,
     "lon": -34.8812,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.12639,
-    "lon": -34.88528,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.11419,
-    "lon": -34.8364,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.1,
-    "lon": -34.83861,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Rita",
-    "lat": -7.13139,
-    "lon": -34.97889,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Rita",
-    "lat": -7.13139,
-    "lon": -34.97889,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santa Rita",
-    "lat": -7.13139,
-    "lon": -34.97889,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Solânea",
-    "lat": -6.75694,
-    "lon": -35.66028,
     "data": "29/12/2005",
     "nova": false
   },
@@ -37712,15 +34490,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Bananeiras",
-    "lat": -6.70639,
-    "lon": -35.5525,
-    "data": "31/03/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Caturité",
     "lat": -7.417556,
     "lon": -36.021861,
@@ -37985,33 +34754,6 @@
     "municipio": "João Pessoa",
     "lat": -7.131305,
     "lon": -34.88075,
-    "data": "31/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeirinho",
-    "lat": -7.06972,
-    "lon": -36.57583,
-    "data": "31/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Juazeirinho",
-    "lat": -7.06972,
-    "lon": -36.57583,
-    "data": "31/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Juazeirinho",
-    "lat": -7.06972,
-    "lon": -36.57583,
     "data": "31/05/2015",
     "nova": false
   },

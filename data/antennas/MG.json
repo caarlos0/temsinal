@@ -2898,24 +2898,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Patos de Minas",
-    "lat": -18.568203,
-    "lon": -46.511758,
-    "data": "01/06/2026",
-    "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Patos de Minas",
-    "lat": -18.568203,
-    "lon": -46.511758,
-    "data": "01/06/2026",
-    "nova": true
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Belo Horizonte",
@@ -6810,69 +6792,6 @@
     "lat": -20.00333,
     "lon": -44.045,
     "data": "02/03/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.93861,
-    "lon": -43.94,
-    "data": "02/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.912633,
-    "lon": -43.940147,
-    "data": "02/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.93861,
-    "lon": -43.94,
-    "data": "02/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.912633,
-    "lon": -43.940147,
-    "data": "02/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.93861,
-    "lon": -43.94,
-    "data": "02/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.912633,
-    "lon": -43.940147,
-    "data": "02/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.912633,
-    "lon": -43.940147,
-    "data": "02/04/2007",
     "nova": false
   },
   {
@@ -14493,15 +14412,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Juiz de Fora",
-    "lat": -21.76972,
-    "lon": -43.35389,
-    "data": "03/12/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juiz de Fora",
     "lat": -21.766331,
     "lon": -43.341469,
     "data": "03/12/1999",
@@ -14529,15 +14439,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Juiz de Fora",
-    "lat": -21.76972,
-    "lon": -43.35389,
-    "data": "03/12/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Juiz de Fora",
     "lat": -21.766331,
     "lon": -43.341469,
     "data": "03/12/1999",
@@ -14558,15 +14459,6 @@
     "municipio": "Juiz de Fora",
     "lat": -21.67,
     "lon": -43.43417,
-    "data": "03/12/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Juiz de Fora",
-    "lat": -21.76972,
-    "lon": -43.35389,
     "data": "03/12/1999",
     "nova": false
   },
@@ -31485,15 +31377,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Gonçalo do Rio Abaixo",
-    "lat": -19.85417,
-    "lon": -43.24167,
-    "data": "05/02/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Gonçalo do Rio Abaixo",
     "lat": -19.84528,
     "lon": -43.38417,
     "data": "05/02/2001",
@@ -36239,15 +36122,6 @@
     "municipio": "Belo Horizonte",
     "lat": -19.94083,
     "lon": -43.93417,
-    "data": "05/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Itabirito",
-    "lat": -20.19806,
-    "lon": -43.85389,
     "data": "05/10/2004",
     "nova": false
   },
@@ -61292,24 +61166,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Divinópolis",
-    "lat": -20.1736,
-    "lon": -44.91985,
-    "data": "09/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Divinópolis",
-    "lat": -20.1736,
-    "lon": -44.91985,
-    "data": "09/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Ribeirão das Neves",
     "lat": -19.7502,
     "lon": -44.089906,
@@ -84268,24 +84124,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Coromandel",
-    "lat": -18.4731,
-    "lon": -47.2003,
-    "data": "11/11/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Coromandel",
-    "lat": -18.4731,
-    "lon": -47.2003,
-    "data": "11/11/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Governador Valadares",
     "lat": -18.83348,
@@ -86909,33 +86747,6 @@
     "municipio": "São João Nepomuceno",
     "lat": -21.54556,
     "lon": -42.97417,
-    "data": "12/03/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Várzea da Palma",
-    "lat": -17.61222,
-    "lon": -44.74083,
-    "data": "12/03/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Várzea da Palma",
-    "lat": -17.61222,
-    "lon": -44.74083,
-    "data": "12/03/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Várzea da Palma",
-    "lat": -17.61222,
-    "lon": -44.74083,
     "data": "12/03/1999",
     "nova": false
   },
@@ -96639,15 +96450,6 @@
     "lat": -22.25929,
     "lon": -45.69753,
     "data": "13/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.915636,
-    "lon": -43.939458,
-    "data": "13/07/2023",
     "nova": false
   },
   {
@@ -115047,15 +114849,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cataguases",
-    "lat": -21.38444,
-    "lon": -42.69611,
-    "data": "14/09/2017",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Carmo da Cachoeira",
@@ -124104,26 +123897,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Montes Claros",
-    "lat": -16.7925,
-    "lon": -43.85361,
-    "data": "15/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Montes Claros",
     "lat": -16.73556,
     "lon": -43.86334,
-    "data": "15/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Montes Claros",
-    "lat": -16.7925,
-    "lon": -43.85361,
     "data": "15/06/2021",
     "nova": false
   },
@@ -124151,15 +123926,6 @@
     "municipio": "Montes Claros",
     "lat": -16.723111,
     "lon": -43.859639,
-    "data": "15/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Montes Claros",
-    "lat": -16.7925,
-    "lon": -43.85361,
     "data": "15/06/2021",
     "nova": false
   },
@@ -136954,24 +136720,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itabira",
-    "lat": -19.64583,
-    "lon": -43.21306,
-    "data": "16/09/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Itabira",
-    "lat": -19.64583,
-    "lon": -43.21306,
-    "data": "16/09/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Nanuque",
     "lat": -17.85139,
@@ -139821,7 +139569,7 @@
     "lat": -19.82542,
     "lon": -44.0806,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -139830,7 +139578,7 @@
     "lat": -19.77423,
     "lon": -43.98956,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -139839,7 +139587,7 @@
     "lat": -19.82542,
     "lon": -44.0806,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -139848,7 +139596,7 @@
     "lat": -19.77423,
     "lon": -43.98956,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -141752,33 +141500,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Nova Lima",
-    "lat": -19.98611,
-    "lon": -43.94806,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Nova Lima",
-    "lat": -19.98611,
-    "lon": -43.94806,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Nova Lima",
-    "lat": -19.98611,
-    "lon": -43.94806,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Pedro Leopoldo",
     "lat": -19.655,
     "lon": -44.05806,
@@ -141800,15 +141521,6 @@
     "municipio": "Pedro Leopoldo",
     "lat": -19.655,
     "lon": -44.05806,
-    "data": "17/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pedro Leopoldo",
-    "lat": -19.65056,
-    "lon": -44.00972,
     "data": "17/04/2013",
     "nova": false
   },
@@ -144182,15 +143894,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.874694,
-    "lon": -41.974806,
-    "data": "17/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Sabará",
     "lat": -19.883,
     "lon": -43.847389,
@@ -144706,15 +144409,6 @@
     "tecnologia": "2G",
     "municipio": "Belo Horizonte",
     "lat": -19.95528,
-    "lon": -43.95861,
-    "data": "17/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.95528,
     "lon": -43.94972,
     "data": "17/08/1999",
     "nova": false
@@ -144867,24 +144561,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Belo Horizonte",
-    "lat": -19.92194,
-    "lon": -43.95083,
-    "data": "17/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.92083,
-    "lon": -43.91667,
-    "data": "17/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Horizonte",
     "lat": -19.92,
     "lon": -43.94,
     "data": "17/08/1999",
@@ -145139,15 +144815,6 @@
     "municipio": "Belo Horizonte",
     "lat": -19.95944,
     "lon": -43.9575,
-    "data": "17/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.95528,
-    "lon": -43.95861,
     "data": "17/08/1999",
     "nova": false
   },
@@ -145553,15 +145220,6 @@
     "municipio": "Belo Horizonte",
     "lat": -19.95944,
     "lon": -43.9575,
-    "data": "17/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.95528,
-    "lon": -43.95861,
     "data": "17/08/1999",
     "nova": false
   },
@@ -158743,24 +158401,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Três Corações",
-    "lat": -21.69361,
-    "lon": -45.24972,
-    "data": "19/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Três Corações",
-    "lat": -21.66222,
-    "lon": -45.32194,
-    "data": "19/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Virgolândia",
     "lat": -18.465347,
@@ -169499,15 +169139,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Guanhães",
-    "lat": -18.799375,
-    "lon": -42.96505,
-    "data": "20/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Igarapé",
     "lat": -20.03036,
     "lon": -44.31456,
@@ -172722,89 +172353,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Governador Valadares",
-    "lat": -18.90583,
-    "lon": -41.95333,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.89111,
-    "lon": -41.98833,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.87167,
-    "lon": -41.95694,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.86306,
-    "lon": -41.94889,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
     "lat": -18.86278,
     "lon": -41.96972,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.85611,
-    "lon": -41.94278,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.85417,
-    "lon": -41.94611,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.84806,
-    "lon": -41.94611,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.84611,
-    "lon": -41.93056,
-    "data": "21/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Governador Valadares",
-    "lat": -18.83222,
-    "lon": -41.89417,
     "data": "21/01/2016",
     "nova": false
   },
@@ -178274,51 +177824,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Contagem",
-    "lat": -19.969528,
-    "lon": -44.061444,
-    "data": "21/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Contagem",
-    "lat": -19.969528,
-    "lon": -44.061444,
-    "data": "21/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Divinópolis",
-    "lat": -20.138889,
-    "lon": -44.885333,
-    "data": "21/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pará de Minas",
-    "lat": -19.829056,
-    "lon": -44.606417,
-    "data": "21/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pará de Minas",
-    "lat": -19.829056,
-    "lon": -44.606417,
-    "data": "21/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Mariana",
     "lat": -20.297769,
     "lon": -43.451131,
@@ -181769,15 +181274,6 @@
     "municipio": "Antônio Carlos",
     "lat": -21.28694,
     "lon": -43.83389,
-    "data": "21/12/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.91444,
-    "lon": -43.91111,
     "data": "21/12/2015",
     "nova": false
   },
@@ -187742,15 +187238,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Ipatinga",
-    "lat": -19.50917,
-    "lon": -42.54944,
-    "data": "23/02/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Varginha",
     "lat": -21.56528,
     "lon": -45.44722,
@@ -188915,33 +188402,6 @@
     "municipio": "Campina Verde",
     "lat": -19.53861,
     "lon": -49.49694,
-    "data": "23/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campo Florido",
-    "lat": -19.75639,
-    "lon": -48.57139,
-    "data": "23/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Campo Florido",
-    "lat": -19.75639,
-    "lon": -48.57139,
-    "data": "23/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Campo Florido",
-    "lat": -19.75639,
-    "lon": -48.57139,
     "data": "23/05/2005",
     "nova": false
   },
@@ -191991,15 +191451,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Uberlândia",
-    "lat": -18.9225,
-    "lon": -48.27722,
-    "data": "23/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Uberlândia",
     "lat": -18.92083,
     "lon": -48.30917,
     "data": "23/05/2005",
@@ -192288,15 +191739,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Uberlândia",
-    "lat": -18.9225,
-    "lon": -48.27722,
-    "data": "23/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Uberlândia",
     "lat": -18.92083,
     "lon": -48.30917,
     "data": "23/05/2005",
@@ -192578,15 +192020,6 @@
     "municipio": "Uberlândia",
     "lat": -18.92333,
     "lon": -48.2875,
-    "data": "23/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Uberlândia",
-    "lat": -18.9225,
-    "lon": -48.27722,
     "data": "23/05/2005",
     "nova": false
   },
@@ -192884,15 +192317,6 @@
     "municipio": "Uberlândia",
     "lat": -18.92333,
     "lon": -48.2875,
-    "data": "23/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Uberlândia",
-    "lat": -18.9225,
-    "lon": -48.27722,
     "data": "23/05/2005",
     "nova": false
   },
@@ -201530,24 +200954,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Frutal",
-    "lat": -20.02389,
-    "lon": -48.93861,
-    "data": "23/10/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Frutal",
-    "lat": -20.01806,
-    "lon": -48.92833,
-    "data": "23/10/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Teófilo Otoni",
     "lat": -17.8775,
     "lon": -41.49639,
@@ -206416,15 +205822,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Montes Claros",
-    "lat": -16.72639,
-    "lon": -43.86611,
-    "data": "24/09/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "São Bento Abade",
     "lat": -21.59222,
@@ -207019,15 +206416,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Contagem",
-    "lat": -19.91333,
-    "lon": -44.04278,
-    "data": "24/10/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Contagem",
     "lat": -19.9739,
@@ -207064,15 +206452,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Contagem",
-    "lat": -19.91333,
-    "lon": -44.04278,
-    "data": "24/10/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Contagem",
     "lat": -19.9739,
@@ -207104,15 +206483,6 @@
     "municipio": "Contagem",
     "lat": -19.944306,
     "lon": -44.053719,
-    "data": "24/10/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Contagem",
-    "lat": -19.91333,
-    "lon": -44.04278,
     "data": "24/10/2001",
     "nova": false
   },
@@ -210803,24 +210173,6 @@
     "municipio": "Estrela do Sul",
     "lat": -18.73611,
     "lon": -47.68583,
-    "data": "25/03/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Montes Claros",
-    "lat": -16.74194,
-    "lon": -43.86972,
-    "data": "25/03/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Montes Claros",
-    "lat": -16.74194,
-    "lon": -43.86972,
     "data": "25/03/2020",
     "nova": false
   },
@@ -217809,15 +217161,6 @@
     "nova": true
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Divinópolis",
-    "lat": -20.173542,
-    "lon": -44.920681,
-    "data": "26/05/2026",
-    "nova": true
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Divinópolis",
@@ -217832,15 +217175,6 @@
     "municipio": "Divinópolis",
     "lat": -20.10749,
     "lon": -44.90411,
-    "data": "26/05/2026",
-    "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Divinópolis",
-    "lat": -20.173542,
-    "lon": -44.920681,
     "data": "26/05/2026",
     "nova": true
   },
@@ -220215,62 +219549,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Barbacena",
-    "lat": -21.23889,
-    "lon": -43.7725,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Barbacena",
     "lat": -21.21833,
     "lon": -43.77278,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Barbacena",
-    "lat": -21.21472,
-    "lon": -43.7425,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Barbacena",
-    "lat": -21.20944,
-    "lon": -43.75583,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.99083,
-    "lon": -44.04472,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.99,
-    "lon": -44.05694,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Conselheiro Lafaiete",
-    "lat": -20.66611,
-    "lon": -43.78889,
     "data": "26/08/2016",
     "nova": false
   },
@@ -220280,15 +219560,6 @@
     "municipio": "Conselheiro Lafaiete",
     "lat": -20.66028,
     "lon": -43.78944,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Conselheiro Lafaiete",
-    "lat": -20.65389,
-    "lon": -43.77417,
     "data": "26/08/2016",
     "nova": false
   },
@@ -220622,24 +219893,6 @@
     "municipio": "Teófilo Otoni",
     "lat": -17.84278,
     "lon": -41.51694,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ubá",
-    "lat": -21.11389,
-    "lon": -42.94361,
-    "data": "26/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ubá",
-    "lat": -21.09833,
-    "lon": -42.95389,
     "data": "26/08/2016",
     "nova": false
   },
@@ -227295,15 +226548,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Frutal",
-    "lat": -20.02806,
-    "lon": -48.91472,
-    "data": "27/02/2018",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Itaúna",
@@ -227363,15 +226607,6 @@
     "municipio": "Nova Lima",
     "lat": -20.01,
     "lon": -43.85489,
-    "data": "27/02/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ouro Preto",
-    "lat": -20.38111,
-    "lon": -43.48444,
     "data": "27/02/2018",
     "nova": false
   },
@@ -227408,15 +226643,6 @@
     "municipio": "Ponte Nova",
     "lat": -20.40121,
     "lon": -42.89284,
-    "data": "27/02/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ribeirão das Neves",
-    "lat": -19.77028,
-    "lon": -44.145,
     "data": "27/02/2018",
     "nova": false
   },
@@ -230249,15 +229475,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Canápolis",
-    "lat": -18.87556,
-    "lon": -49.26639,
-    "data": "27/09/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Patos de Minas",
     "lat": -18.58972,
     "lon": -46.515,
@@ -230347,15 +229564,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Uberlândia",
-    "lat": -18.91056,
-    "lon": -48.26056,
-    "data": "27/09/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Uberlândia",
     "lat": -18.976878,
@@ -230374,15 +229582,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Uberlândia",
-    "lat": -18.91056,
-    "lon": -48.26056,
-    "data": "27/09/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Uberlândia",
     "lat": -18.976878,
@@ -230396,15 +229595,6 @@
     "municipio": "Uberlândia",
     "lat": -18.92083,
     "lon": -48.28444,
-    "data": "27/09/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Uberlândia",
-    "lat": -18.91056,
-    "lon": -48.26056,
     "data": "27/09/2005",
     "nova": false
   },
@@ -263838,15 +263028,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Belo Horizonte",
-    "lat": -19.88,
-    "lon": -43.91278,
-    "data": "30/11/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belo Horizonte",
     "lat": -19.866411,
     "lon": -43.908681,
     "data": "30/11/2000",
@@ -264252,15 +263433,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Belo Horizonte",
-    "lat": -19.88,
-    "lon": -43.91278,
-    "data": "30/11/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belo Horizonte",
     "lat": -19.866411,
     "lon": -43.908681,
     "data": "30/11/2000",
@@ -264659,15 +263831,6 @@
     "municipio": "Belo Horizonte",
     "lat": -19.88444,
     "lon": -43.96139,
-    "data": "30/11/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belo Horizonte",
-    "lat": -19.88,
-    "lon": -43.91278,
     "data": "30/11/2000",
     "nova": false
   },
@@ -267481,15 +266644,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santo Antônio do Amparo",
-    "lat": -20.8889,
-    "lon": -44.8484,
-    "data": "30/11/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Santo Antônio do Amparo",
     "lat": -20.95,
@@ -267503,15 +266657,6 @@
     "municipio": "Santo Antônio do Amparo",
     "lat": -20.95,
     "lon": -44.90028,
-    "data": "30/11/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santo Antônio do Amparo",
-    "lat": -20.8889,
-    "lon": -44.8484,
     "data": "30/11/2000",
     "nova": false
   },
@@ -267644,6 +266789,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
+    "municipio": "Três Corações",
+    "lat": -21.66222,
+    "lon": -45.32194,
+    "data": "30/11/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
     "municipio": "Três Corações",
     "lat": -21.66222,
     "lon": -45.32194,

@@ -2342,15 +2342,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Carnaubais",
-    "lat": -5.336806,
-    "lon": -36.835031,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Felipe Guerra",
     "lat": -5.597,
     "lon": -37.701,
@@ -2372,15 +2363,6 @@
     "municipio": "Frutuoso Gomes",
     "lat": -6.16225,
     "lon": -37.840281,
-    "data": "04/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Lajes",
-    "lat": -5.703333,
-    "lon": -36.25225,
     "data": "04/05/2021",
     "nova": false
   },
@@ -4989,62 +4971,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.80972,
-    "lon": -35.23,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.8075,
     "lon": -35.22333,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.77278,
-    "lon": -35.1975,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.80972,
-    "lon": -35.23,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.77278,
-    "lon": -35.1975,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.80972,
-    "lon": -35.23,
-    "data": "06/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.77278,
-    "lon": -35.1975,
     "data": "06/11/2002",
     "nova": false
   },
@@ -5073,177 +5001,6 @@
     "lat": -5.84025,
     "lon": -35.201472,
     "data": "06/11/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.9,
-    "lon": -35.24528,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.9,
-    "lon": -35.24528,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Guamaré",
-    "lat": -5.10889,
-    "lon": -36.32389,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Guamaré",
-    "lat": -5.10889,
-    "lon": -36.32389,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.14944,
-    "lon": -37.35639,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.14944,
-    "lon": -37.35639,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.84111,
-    "lon": -35.24694,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.83333,
-    "lon": -35.21278,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.72444,
-    "lon": -35.2375,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.84111,
-    "lon": -35.24694,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.83333,
-    "lon": -35.21278,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.72444,
-    "lon": -35.2375,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.84111,
-    "lon": -35.24694,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.83333,
-    "lon": -35.21278,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.72444,
-    "lon": -35.2375,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.90083,
-    "lon": -35.19833,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.90083,
-    "lon": -35.19833,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.78472,
-    "lon": -35.28583,
-    "data": "07/02/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.78472,
-    "lon": -35.28583,
-    "data": "07/02/2006",
     "nova": false
   },
   {
@@ -5457,26 +5214,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Natal",
-    "lat": -5.871133,
-    "lon": -35.212083,
-    "data": "07/11/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
     "lat": -5.79329,
     "lon": -35.20622,
-    "data": "07/11/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Natal",
-    "lat": -5.871133,
-    "lon": -35.212083,
     "data": "07/11/2024",
     "nova": false
   },
@@ -5835,15 +5574,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.8225,
-    "lon": -35.24611,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.77031,
     "lon": -35.2706,
     "data": "08/04/2014",
@@ -5880,15 +5610,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
-    "lat": -5.8225,
-    "lon": -35.24611,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
     "lat": -5.77031,
     "lon": -35.2706,
     "data": "08/04/2014",
@@ -5907,35 +5628,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Natal",
-    "lat": -5.8225,
-    "lon": -35.24611,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
     "lat": -5.77031,
     "lon": -35.2706,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.9125,
-    "lon": -35.27583,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.9125,
-    "lon": -35.27583,
     "data": "08/04/2014",
     "nova": false
   },
@@ -7191,24 +6885,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ruy Barbosa",
-    "lat": -5.88028,
-    "lon": -35.93472,
-    "data": "09/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ruy Barbosa",
-    "lat": -5.88028,
-    "lon": -35.93472,
-    "data": "09/07/2013",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Natal",
@@ -8229,15 +7905,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.811389,
-    "lon": -35.206667,
-    "data": "09/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.7985,
     "lon": -35.184,
     "data": "09/12/2008",
@@ -8285,15 +7952,6 @@
     "municipio": "Natal",
     "lat": -5.762167,
     "lon": -35.279861,
-    "data": "09/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.758889,
-    "lon": -35.247222,
     "data": "09/12/2008",
     "nova": false
   },
@@ -8454,15 +8112,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
-    "lat": -5.811389,
-    "lon": -35.206667,
-    "data": "09/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
     "lat": -5.7985,
     "lon": -35.184,
     "data": "09/12/2008",
@@ -8510,15 +8159,6 @@
     "municipio": "Natal",
     "lat": -5.762167,
     "lon": -35.279861,
-    "data": "09/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.758889,
-    "lon": -35.247222,
     "data": "09/12/2008",
     "nova": false
   },
@@ -8679,15 +8319,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Natal",
-    "lat": -5.811389,
-    "lon": -35.206667,
-    "data": "09/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
     "lat": -5.7985,
     "lon": -35.184,
     "data": "09/12/2008",
@@ -8735,15 +8366,6 @@
     "municipio": "Natal",
     "lat": -5.762167,
     "lon": -35.279861,
-    "data": "09/12/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.758889,
-    "lon": -35.247222,
     "data": "09/12/2008",
     "nova": false
   },
@@ -9204,15 +8826,6 @@
     "lat": -6.040861,
     "lon": -35.373056,
     "data": "09/12/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Canguaretama",
-    "lat": -6.38028,
-    "lon": -35.13083,
-    "data": "10/01/2018",
     "nova": false
   },
   {
@@ -10899,24 +10512,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Extremoz",
-    "lat": -5.7,
-    "lon": -35.19528,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Extremoz",
-    "lat": -5.7,
-    "lon": -35.19528,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Natal",
@@ -11130,42 +10725,6 @@
     "lat": -5.841111,
     "lon": -35.2463,
     "data": "12/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.83472,
-    "lon": -35.20806,
-    "data": "12/11/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.73528,
-    "lon": -35.2362,
-    "data": "12/11/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.73528,
-    "lon": -35.2362,
-    "data": "12/11/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.73528,
-    "lon": -35.2362,
-    "data": "12/11/2014",
     "nova": false
   },
   {
@@ -12061,6 +11620,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Monte das Gameleiras",
+    "lat": -6.44111,
+    "lon": -35.78472,
+    "data": "13/11/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Monte das Gameleiras",
     "lat": -6.44111,
@@ -12119,6 +11687,15 @@
     "municipio": "Serra de São Bento",
     "lat": -6.415,
     "lon": -35.70528,
+    "data": "13/11/2018",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Serrinha",
+    "lat": -6.27889,
+    "lon": -35.49556,
     "data": "13/11/2018",
     "nova": false
   },
@@ -12893,33 +12470,6 @@
     "municipio": "Bom Jesus",
     "lat": -5.98222,
     "lon": -35.58083,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Coronel Ezequiel",
-    "lat": -6.3875,
-    "lon": -36.21333,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Lagoa de Velhos",
-    "lat": -6.00389,
-    "lon": -35.87111,
-    "data": "14/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Lagoa de Velhos",
-    "lat": -6.00389,
-    "lon": -35.87111,
     "data": "14/04/2010",
     "nova": false
   },
@@ -14572,46 +14122,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.82583,
-    "lon": -35.2136,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
     "lat": -5.85,
     "lon": -35.20611,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.82583,
-    "lon": -35.21361,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.82583,
-    "lon": -35.2136,
-    "data": "15/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.82583,
-    "lon": -35.2136,
     "data": "15/07/2014",
     "nova": false
   },
@@ -16823,33 +16337,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.169861,
-    "lon": -37.346778,
-    "data": "17/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.169861,
-    "lon": -37.346778,
-    "data": "17/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Mossoró",
-    "lat": -5.16972,
-    "lon": -37.34667,
-    "data": "17/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Nísia Floresta",
     "lat": -6.11222,
     "lon": -35.12667,
@@ -17285,6 +16772,24 @@
     "municipio": "Major Sales",
     "lat": -6.406056,
     "lon": -38.32225,
+    "data": "17/12/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Parnamirim",
+    "lat": -5.88861,
+    "lon": -35.24833,
+    "data": "17/12/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Parnamirim",
+    "lat": -5.88861,
+    "lon": -35.24833,
     "data": "17/12/2009",
     "nova": false
   },
@@ -17745,15 +17250,6 @@
     "lat": -4.836528,
     "lon": -37.257583,
     "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Grossos",
-    "lat": -4.98278,
-    "lon": -37.15361,
-    "data": "18/08/2015",
     "nova": false
   },
   {
@@ -18461,24 +17957,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Apodi",
-    "lat": -5.66111,
-    "lon": -37.79806,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Apodi",
-    "lat": -5.66111,
-    "lon": -37.79806,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Caraúbas",
     "lat": -5.79583,
     "lon": -37.56,
@@ -18489,15 +17967,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Ceará-Mirim",
-    "lat": -5.64139,
-    "lon": -35.42389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ceará-Mirim",
     "lat": -5.59056,
     "lon": -35.23083,
     "data": "19/04/2005",
@@ -18507,152 +17976,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Ceará-Mirim",
-    "lat": -5.64139,
-    "lon": -35.42389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ceará-Mirim",
     "lat": -5.59056,
     "lon": -35.23083,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "João Câmara",
-    "lat": -5.5375,
-    "lon": -35.81389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "João Câmara",
-    "lat": -5.5375,
-    "lon": -35.81389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "João Câmara",
-    "lat": -5.5375,
-    "lon": -35.81389,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Macaíba",
-    "lat": -5.88,
-    "lon": -35.29306,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Martins",
-    "lat": -6.08611,
-    "lon": -37.92667,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maxaranguape",
-    "lat": -5.52167,
-    "lon": -35.25806,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.20389,
-    "lon": -37.33083,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.18944,
-    "lon": -37.34528,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.18278,
-    "lon": -37.34111,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.16306,
-    "lon": -37.35528,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.18944,
-    "lon": -37.34528,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.18278,
-    "lon": -37.34111,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.18944,
-    "lon": -37.34528,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.86722,
-    "lon": -35.20333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.86083,
-    "lon": -35.22083,
     "data": "19/04/2005",
     "nova": false
   },
@@ -18662,69 +17987,6 @@
     "municipio": "Natal",
     "lat": -5.84533,
     "lon": -35.1824,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.81417,
-    "lon": -35.23722,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.81056,
-    "lon": -35.2175,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.80139,
-    "lon": -35.23194,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.79639,
-    "lon": -35.21861,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.79361,
-    "lon": -35.21639,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.78861,
-    "lon": -35.20556,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.76333,
-    "lon": -35.25833,
     "data": "19/04/2005",
     "nova": false
   },
@@ -18739,42 +18001,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.75361,
-    "lon": -35.26333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.74361,
-    "lon": -35.24028,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.74194,
-    "lon": -35.25167,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.86722,
-    "lon": -35.20333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
     "lat": -5.84533,
@@ -18784,235 +18010,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.81417,
-    "lon": -35.23722,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.81056,
-    "lon": -35.2175,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.80139,
-    "lon": -35.23194,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.79361,
-    "lon": -35.21639,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.78861,
-    "lon": -35.20556,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.76333,
-    "lon": -35.25833,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.75361,
-    "lon": -35.26333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.74361,
-    "lon": -35.24028,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.74194,
-    "lon": -35.25167,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.86722,
-    "lon": -35.20333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Natal",
     "lat": -5.84533,
     "lon": -35.1824,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.81417,
-    "lon": -35.23722,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.81056,
-    "lon": -35.2175,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.80139,
-    "lon": -35.23194,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.79361,
-    "lon": -35.21639,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.78861,
-    "lon": -35.20556,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.76333,
-    "lon": -35.25833,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.75361,
-    "lon": -35.26333,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.74361,
-    "lon": -35.24028,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.74194,
-    "lon": -35.25167,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Nísia Floresta",
-    "lat": -6.08833,
-    "lon": -35.20944,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.90944,
-    "lon": -35.26528,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pau dos Ferros",
-    "lat": -6.11556,
-    "lon": -38.20861,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Santa Cruz",
-    "lat": -6.229,
-    "lon": -36.0196,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santa Cruz",
-    "lat": -6.229,
-    "lon": -36.0196,
-    "data": "19/04/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santa Cruz",
-    "lat": -6.229,
-    "lon": -36.0196,
     "data": "19/04/2005",
     "nova": false
   },
@@ -19244,72 +18245,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Carnaúba dos Dantas",
-    "lat": -6.56167,
-    "lon": -36.58556,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jandaíra",
-    "lat": -5.35556,
-    "lon": -36.12861,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaçanã",
-    "lat": -6.42667,
-    "lon": -36.20139,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Lagoa Salgada",
     "lat": -6.12167,
     "lon": -35.47611,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Lagoa d'Anta",
-    "lat": -6.39111,
-    "lon": -35.59778,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.20139,
-    "lon": -37.31222,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.20139,
-    "lon": -37.31222,
-    "data": "19/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parazinho",
-    "lat": -5.22639,
-    "lon": -35.83917,
     "data": "19/05/2009",
     "nova": false
   },
@@ -20514,15 +19452,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Extremoz",
-    "lat": -5.72389,
-    "lon": -35.20667,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Extremoz",
     "lat": -5.70417,
     "lon": -35.29222,
     "data": "20/04/2009",
@@ -20541,15 +19470,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Extremoz",
-    "lat": -5.72389,
-    "lon": -35.20667,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Extremoz",
     "lat": -5.70417,
     "lon": -35.29222,
     "data": "20/04/2009",
@@ -20561,15 +19481,6 @@
     "municipio": "Extremoz",
     "lat": -5.64361,
     "lon": -35.21889,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Extremoz",
-    "lat": -5.72389,
-    "lon": -35.20667,
     "data": "20/04/2009",
     "nova": false
   },
@@ -20955,15 +19866,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Mossoró",
-    "lat": -5.1875,
-    "lon": -37.34417,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
     "lat": -5.18167,
     "lon": -37.35389,
     "data": "20/04/2009",
@@ -21065,15 +19967,6 @@
     "municipio": "Mossoró",
     "lat": -5.191333,
     "lon": -37.366333,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.1875,
-    "lon": -37.34417,
     "data": "20/04/2009",
     "nova": false
   },
@@ -21371,6 +20264,15 @@
     "municipio": "Natal",
     "lat": -5.81639,
     "lon": -35.19917,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Natal",
+    "lat": -5.80972,
+    "lon": -35.23,
     "data": "20/04/2009",
     "nova": false
   },
@@ -21702,6 +20604,15 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
+    "lat": -5.80972,
+    "lon": -35.23,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Natal",
     "lat": -5.809694,
     "lon": -35.201056,
     "data": "20/04/2009",
@@ -22010,6 +20921,15 @@
     "municipio": "Natal",
     "lat": -5.8165,
     "lon": -35.210556,
+    "data": "20/04/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Natal",
+    "lat": -5.80972,
+    "lon": -35.23,
     "data": "20/04/2009",
     "nova": false
   },
@@ -22961,33 +21881,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Barcelona",
-    "lat": -5.9475,
-    "lon": -35.92611,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barcelona",
-    "lat": -5.9475,
-    "lon": -35.92611,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Januário Cicco",
-    "lat": -6.15917,
-    "lon": -35.6,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Jundiá",
     "lat": -6.27,
     "lon": -35.32778,
@@ -23000,141 +21893,6 @@
     "municipio": "Jundiá",
     "lat": -6.27,
     "lon": -35.32778,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Lagoa de Pedras",
-    "lat": -6.14917,
-    "lon": -35.43611,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Lagoa de Pedras",
-    "lat": -6.14917,
-    "lon": -35.43611,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Monte das Gameleiras",
-    "lat": -6.44111,
-    "lon": -35.78472,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Monte das Gameleiras",
-    "lat": -6.44111,
-    "lon": -35.78472,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Passagem",
-    "lat": -6.27972,
-    "lon": -35.37667,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Passagem",
-    "lat": -6.27972,
-    "lon": -35.37667,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Senador Elói de Souza",
-    "lat": -6.03556,
-    "lon": -35.69278,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Senador Elói de Souza",
-    "lat": -6.03556,
-    "lon": -35.69278,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Serra de São Bento",
-    "lat": -6.42278,
-    "lon": -35.70944,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Serra de São Bento",
-    "lat": -6.42278,
-    "lon": -35.70944,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Serrinha",
-    "lat": -6.27889,
-    "lon": -35.49556,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Serrinha",
-    "lat": -6.27889,
-    "lon": -35.49556,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sítio Novo",
-    "lat": -6.10417,
-    "lon": -35.90861,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Sítio Novo",
-    "lat": -6.10417,
-    "lon": -35.90861,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Várzea",
-    "lat": -6.34417,
-    "lon": -35.375,
     "data": "20/04/2010",
     "nova": false
   },
@@ -23414,6 +22172,15 @@
     "municipio": "Ceará-Mirim",
     "lat": -5.57736,
     "lon": -35.2299,
+    "data": "20/07/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Natal",
+    "lat": -5.811389,
+    "lon": -35.206667,
     "data": "20/07/2026",
     "nova": true
   },
@@ -24347,51 +23114,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.82472,
-    "lon": -35.20222,
-    "data": "20/12/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.86139,
-    "lon": -35.19278,
-    "data": "20/12/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.86139,
-    "lon": -35.19278,
-    "data": "20/12/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.86139,
-    "lon": -35.19278,
-    "data": "20/12/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Natal",
-    "lat": -5.86139,
-    "lon": -35.19278,
-    "data": "20/12/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Parnamirim",
     "lat": -5.92365,
     "lon": -35.205797,
@@ -24500,69 +23222,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.19639,
-    "lon": -37.34833,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.17389,
-    "lon": -37.36806,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.19639,
-    "lon": -37.34833,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.17389,
-    "lon": -37.36806,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.17389,
-    "lon": -37.36806,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.82611,
-    "lon": -35.255,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.72625,
-    "lon": -35.2754,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Natal",
     "lat": -5.72389,
     "lon": -35.2475,
@@ -24571,60 +23230,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.82611,
-    "lon": -35.255,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.72625,
-    "lon": -35.2754,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.82611,
-    "lon": -35.255,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.72625,
-    "lon": -35.2754,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.77583,
-    "lon": -35.27778,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.77583,
-    "lon": -35.27778,
-    "data": "21/01/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Touros",
     "lat": -5.199028,
@@ -25175,258 +23780,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Caicó",
-    "lat": -6.46472,
-    "lon": -37.09167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caicó",
-    "lat": -6.45611,
-    "lon": -37.09583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caicó",
-    "lat": -6.45611,
-    "lon": -37.09583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Currais Novos",
-    "lat": -6.26194,
-    "lon": -36.51667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Currais Novos",
-    "lat": -6.25111,
-    "lon": -36.51722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Currais Novos",
-    "lat": -6.26194,
-    "lon": -36.51667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Currais Novos",
-    "lat": -6.25111,
-    "lon": -36.51722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Extremoz",
-    "lat": -5.72333,
-    "lon": -35.2025,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Extremoz",
-    "lat": -5.70389,
-    "lon": -35.2919,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Extremoz",
-    "lat": -5.69558,
-    "lon": -35.2221,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Extremoz",
-    "lat": -5.72333,
-    "lon": -35.2025,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Extremoz",
-    "lat": -5.70389,
-    "lon": -35.2919,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Extremoz",
-    "lat": -5.69558,
-    "lon": -35.2221,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Extremoz",
-    "lat": -5.70389,
-    "lon": -35.2919,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Macaíba",
-    "lat": -5.8675,
-    "lon": -35.33333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Macaíba",
-    "lat": -5.85722,
-    "lon": -35.35417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Macaíba",
-    "lat": -5.8675,
-    "lon": -35.33333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.21889,
-    "lon": -37.32778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.20556,
-    "lon": -37.335,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.20028,
-    "lon": -37.35444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.19225,
-    "lon": -37.340556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.18528,
-    "lon": -37.36667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.17972,
-    "lon": -37.35333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.17278,
-    "lon": -37.33667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.16278,
-    "lon": -37.35528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.21889,
-    "lon": -37.32778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.20556,
-    "lon": -37.335,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.20028,
-    "lon": -37.35444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Mossoró",
     "lat": -5.19225,
     "lon": -37.340556,
@@ -25437,26 +23790,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Mossoró",
-    "lat": -5.18528,
-    "lon": -37.36667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.17972,
-    "lon": -37.35333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.17278,
-    "lon": -37.33667,
+    "lat": -5.19225,
+    "lon": -37.340556,
     "data": "21/06/2002",
     "nova": false
   },
@@ -25491,15 +23826,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.88083,
-    "lon": -35.17417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.87388889,
     "lon": -35.20461111,
     "data": "21/06/2002",
@@ -25509,134 +23835,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.86972,
-    "lon": -35.22,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.86758333,
-    "lon": -35.18875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.86389,
-    "lon": -35.21139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.86194,
-    "lon": -35.19667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.85944,
-    "lon": -35.23583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.85556,
     "lon": -35.2063,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.85444,
-    "lon": -35.25333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.85194,
-    "lon": -35.24333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.84444,
-    "lon": -35.20194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.84222,
-    "lon": -35.20917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.83861,
-    "lon": -35.21861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.83141667,
-    "lon": -35.20494444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.82867,
-    "lon": -35.1829,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.82833,
-    "lon": -35.24556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.82833,
-    "lon": -35.21806,
     "data": "21/06/2002",
     "nova": false
   },
@@ -25671,71 +23871,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.81722,
-    "lon": -35.20722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.81694,
-    "lon": -35.19861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.81583,
-    "lon": -35.21833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.81508333,
-    "lon": -35.22613889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.81139,
     "lon": -35.18167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.80889,
-    "lon": -35.20972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.80889,
-    "lon": -35.20139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.80111,
-    "lon": -35.21056,
     "data": "21/06/2002",
     "nova": false
   },
@@ -25752,161 +23889,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.79972,
-    "lon": -35.23833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.79944,
-    "lon": -35.20194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.79833,
-    "lon": -35.22472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.79222,
-    "lon": -35.20944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.79028,
-    "lon": -35.19139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.79,
-    "lon": -35.20194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.78472,
-    "lon": -35.20639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.78417,
-    "lon": -35.19611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.77889,
-    "lon": -35.20333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.77333,
-    "lon": -35.25444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.76611,
-    "lon": -35.26611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.7625,
-    "lon": -35.28111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.75417,
-    "lon": -35.24667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.74694,
-    "lon": -35.20611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.74278,
     "lon": -35.28972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.7425,
-    "lon": -35.26583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.73278,
-    "lon": -35.24528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.88083,
-    "lon": -35.17417,
     "data": "21/06/2002",
     "nova": false
   },
@@ -25923,51 +23907,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
-    "lat": -5.86972,
-    "lon": -35.22,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.86758333,
-    "lon": -35.18875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.86389,
-    "lon": -35.21139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.86194,
-    "lon": -35.19667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.85944,
-    "lon": -35.23583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
     "lat": -5.85556,
     "lon": -35.2063,
     "data": "21/06/2002",
@@ -25977,116 +23916,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
-    "lat": -5.85444,
-    "lon": -35.25333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.85194,
-    "lon": -35.24333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.84444,
-    "lon": -35.20194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.84222,
-    "lon": -35.20917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.83861,
-    "lon": -35.21861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.83141667,
-    "lon": -35.20494444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.82867,
-    "lon": -35.1829,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.82833,
-    "lon": -35.24556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.82833,
-    "lon": -35.21806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
     "lat": -5.82444,
     "lon": -35.21167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.81722,
-    "lon": -35.20722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.81583,
-    "lon": -35.21833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.81508333,
-    "lon": -35.22613889,
     "data": "21/06/2002",
     "nova": false
   },
@@ -26101,199 +23932,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.80889,
-    "lon": -35.20972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.80111,
-    "lon": -35.21056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.79972,
-    "lon": -35.23833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.79833,
-    "lon": -35.22472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.79028,
-    "lon": -35.19139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.78472,
-    "lon": -35.20639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.78417,
-    "lon": -35.19611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.77889,
-    "lon": -35.20333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.77333,
-    "lon": -35.25444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.76611,
-    "lon": -35.26611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.7625,
-    "lon": -35.28111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.75417,
-    "lon": -35.24667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.74694,
-    "lon": -35.20611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.7425,
-    "lon": -35.26583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.73278,
-    "lon": -35.24528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.88083,
-    "lon": -35.17417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Natal",
     "lat": -5.87388889,
     "lon": -35.20461111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.86972,
-    "lon": -35.22,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.86758333,
-    "lon": -35.18875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.86389,
-    "lon": -35.21139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.86194,
-    "lon": -35.19667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.85944,
-    "lon": -35.23583,
     "data": "21/06/2002",
     "nova": false
   },
@@ -26310,251 +23952,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Natal",
-    "lat": -5.85444,
-    "lon": -35.25333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.85194,
-    "lon": -35.24333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.84444,
-    "lon": -35.20194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.84222,
-    "lon": -35.20917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.83861,
-    "lon": -35.21861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.83141667,
-    "lon": -35.20494444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.82867,
-    "lon": -35.1829,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.82833,
-    "lon": -35.24556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.82833,
-    "lon": -35.21806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
     "lat": -5.82444,
     "lon": -35.21167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.81722,
-    "lon": -35.20722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.81583,
-    "lon": -35.21833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.81508333,
-    "lon": -35.22613889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.80889,
-    "lon": -35.20972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.80111,
-    "lon": -35.21056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.79972,
-    "lon": -35.23833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.79833,
-    "lon": -35.22472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.79028,
-    "lon": -35.19139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.78472,
-    "lon": -35.20639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.78417,
-    "lon": -35.19611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.77889,
-    "lon": -35.20333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.77333,
-    "lon": -35.25444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.76611,
-    "lon": -35.26611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.7625,
-    "lon": -35.28111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.75417,
-    "lon": -35.24667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.74694,
-    "lon": -35.20611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.7425,
-    "lon": -35.26583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.73278,
-    "lon": -35.24528,
     "data": "21/06/2002",
     "nova": false
   },
@@ -26578,15 +23977,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Nísia Floresta",
-    "lat": -6.00861,
-    "lon": -35.10944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Nísia Floresta",
     "lat": -6.045,
@@ -26596,100 +23986,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Nísia Floresta",
-    "lat": -6.00861,
-    "lon": -35.10944,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Parnamirim",
     "lat": -5.97833,
     "lon": -35.12694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.94722,
-    "lon": -35.15694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.94444,
-    "lon": -35.265,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.92694,
-    "lon": -35.26833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.91972,
-    "lon": -35.27611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.91806,
-    "lon": -35.26167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.88972,
-    "lon": -35.20083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.88861,
-    "lon": -35.24833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.88583,
-    "lon": -35.23417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.88083,
-    "lon": -35.21083,
     "data": "21/06/2002",
     "nova": false
   },
@@ -26704,118 +24004,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.94444,
-    "lon": -35.265,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.92694,
-    "lon": -35.26833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.91972,
-    "lon": -35.27611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.91806,
-    "lon": -35.26167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.88972,
-    "lon": -35.20083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.88861,
-    "lon": -35.24833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.88583,
-    "lon": -35.23417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.88083,
-    "lon": -35.21083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Parnamirim",
     "lat": -5.97833,
     "lon": -35.12694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Parnamirim",
-    "lat": -5.91806,
-    "lon": -35.26167,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Parnamirim",
-    "lat": -5.88083,
-    "lon": -35.21083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tibau do Sul",
-    "lat": -6.23222,
-    "lon": -35.04917,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Touros",
-    "lat": -5.19889,
-    "lon": -35.4633,
     "data": "21/06/2002",
     "nova": false
   },
@@ -27963,15 +25155,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.84139,
-    "lon": -35.18194,
-    "data": "22/09/2010",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Natal",
@@ -28685,54 +25868,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Afonso Bezerra",
-    "lat": -5.5,
-    "lon": -36.50694,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Campo Redondo",
-    "lat": -6.24417,
-    "lon": -36.18333,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Carnaubais",
     "lat": -5.3375,
     "lon": -36.83417,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Equador",
-    "lat": -6.94528,
-    "lon": -36.715,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Equador",
-    "lat": -6.94528,
-    "lon": -36.715,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Japi",
-    "lat": -6.47083,
-    "lon": -35.94361,
     "data": "23/06/2009",
     "nova": false
   },
@@ -28746,51 +25884,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Montanhas",
-    "lat": -6.48778,
-    "lon": -35.285,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Passa e Fica",
-    "lat": -6.42806,
-    "lon": -35.64889,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Poço Branco",
-    "lat": -5.61972,
-    "lon": -35.65722,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Serra Caiada",
-    "lat": -6.10556,
-    "lon": -35.71111,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Serra do Mel",
-    "lat": -5.17111,
-    "lon": -37.03889,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Mossoró",
@@ -28918,33 +26011,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.8875,
-    "lon": -35.17111,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.8875,
-    "lon": -35.17111,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.8875,
-    "lon": -35.17111,
-    "data": "23/11/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Angicos",
     "lat": -5.67278,
@@ -28994,15 +26060,6 @@
     "municipio": "Mossoró",
     "lat": -5.21222,
     "lon": -37.34,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.16972,
-    "lon": -37.34667,
     "data": "23/11/2015",
     "nova": false
   },
@@ -29138,6 +26195,15 @@
     "municipio": "Natal",
     "lat": -5.726333,
     "lon": -35.275444,
+    "data": "23/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Parnamirim",
+    "lat": -5.9125,
+    "lon": -35.27583,
     "data": "23/11/2015",
     "nova": false
   },
@@ -29457,15 +26523,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José do Campestre",
-    "lat": -6.310306,
-    "lon": -35.709694,
-    "data": "24/02/2022",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Brejinho",
@@ -29553,6 +26610,15 @@
     "lat": -6.05635,
     "lon": -35.2375,
     "data": "24/05/2012",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Extremoz",
+    "lat": -5.7,
+    "lon": -35.19528,
+    "data": "24/05/2021",
     "nova": false
   },
   {
@@ -30150,33 +27216,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.793333,
-    "lon": -35.32888,
-    "data": "26/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.793333,
-    "lon": -35.32888,
-    "data": "26/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.793333,
-    "lon": -35.32888,
-    "data": "26/03/2022",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Mossoró",
@@ -30692,27 +27731,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Canguaretama",
-    "lat": -6.45139,
-    "lon": -35.11056,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Goianinha",
     "lat": -6.34972,
     "lon": -35.1675,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Goianinha",
-    "lat": -6.27083,
-    "lon": -35.20806,
     "data": "26/12/2002",
     "nova": false
   },
@@ -30726,60 +27747,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Mipibu",
-    "lat": -6.07,
-    "lon": -35.23944,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São José de Mipibu",
-    "lat": -6.00861,
-    "lon": -35.25722,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Mipibu",
-    "lat": -6.07,
-    "lon": -35.23944,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São José de Mipibu",
-    "lat": -6.00861,
-    "lon": -35.25722,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São José de Mipibu",
-    "lat": -6.07,
-    "lon": -35.23944,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tibau",
-    "lat": -4.83889,
-    "lon": -37.25306,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Ceará-Mirim",
@@ -30885,15 +27852,6 @@
     "lat": -6.218497,
     "lon": -36.0179,
     "data": "26/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Canguaretama",
-    "lat": -6.37222,
-    "lon": -35.13361,
-    "data": "26/12/2017",
     "nova": false
   },
   {
@@ -32160,24 +29118,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Natal",
-    "lat": -5.75972,
-    "lon": -35.2475,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.82444,
-    "lon": -35.26389,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
     "lat": -5.73581,
     "lon": -35.2544,
     "data": "28/01/2014",
@@ -32187,26 +29127,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Natal",
-    "lat": -5.82444,
-    "lon": -35.26389,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
     "lat": -5.73581,
     "lon": -35.2544,
-    "data": "28/01/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.82444,
-    "lon": -35.26389,
     "data": "28/01/2014",
     "nova": false
   },
@@ -32652,24 +29574,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.76111,
-    "lon": -35.19694,
-    "data": "28/08/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.75278,
-    "lon": -35.20278,
-    "data": "28/08/2015",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Natal",
@@ -32706,24 +29610,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.76111,
-    "lon": -35.19694,
-    "data": "28/08/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.75278,
-    "lon": -35.20278,
-    "data": "28/08/2015",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Natal",
@@ -32756,24 +29642,6 @@
     "municipio": "Natal",
     "lat": -5.824,
     "lon": -35.218361,
-    "data": "28/08/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.76111,
-    "lon": -35.19694,
-    "data": "28/08/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.75278,
-    "lon": -35.20278,
     "data": "28/08/2015",
     "nova": false
   },
@@ -34012,24 +30880,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.7585,
-    "lon": -35.2469,
-    "data": "29/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.7585,
-    "lon": -35.2469,
-    "data": "29/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Parnamirim",
     "lat": -5.88863889,
@@ -34061,33 +30911,6 @@
     "municipio": "Natal",
     "lat": -5.82667,
     "lon": -35.21139,
-    "data": "29/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.76306,
-    "lon": -35.36917,
-    "data": "29/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.76306,
-    "lon": -35.36917,
-    "data": "29/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -5.76306,
-    "lon": -35.36917,
     "data": "29/05/2014",
     "nova": false
   },
@@ -34241,6 +31064,15 @@
     "municipio": "Caicó",
     "lat": -6.44194,
     "lon": -37.08278,
+    "data": "29/08/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Lagoa de Pedras",
+    "lat": -6.14917,
+    "lon": -35.43611,
     "data": "29/08/2017",
     "nova": false
   },
@@ -35538,15 +32370,6 @@
     "lat": -6.272944,
     "lon": -36.524722,
     "data": "30/12/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.17194,
-    "lon": -37.37639,
-    "data": "30/12/2015",
     "nova": false
   },
   {

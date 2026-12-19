@@ -1,14 +1,5 @@
 [
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Barcarena",
-    "lat": -1.57667,
-    "lon": -48.77528,
-    "data": "-",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Altamira",
@@ -1488,24 +1479,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Belém",
-    "lat": -1.35944,
-    "lon": -48.45056,
-    "data": "02/09/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belém",
-    "lat": -1.35944,
-    "lon": -48.45056,
-    "data": "02/09/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belém",
     "lat": -1.42694,
     "lon": -48.47389,
     "data": "02/09/2021",
@@ -1861,6 +1834,114 @@
     "lon": -48.94917,
     "data": "02/12/2021",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Abaetetuba",
+    "lat": -1.74013,
+    "lon": -48.85573,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Abaetetuba",
+    "lat": -1.74013,
+    "lon": -48.85573,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Belém",
+    "lat": -1.43426,
+    "lon": -48.45114,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Belém",
+    "lat": -1.416567,
+    "lon": -48.479117,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Belém",
+    "lat": -1.43426,
+    "lon": -48.45114,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Belém",
+    "lat": -1.416567,
+    "lon": -48.479117,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Goianésia do Pará",
+    "lat": -3.84969,
+    "lon": -49.1064,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Goianésia do Pará",
+    "lat": -3.84969,
+    "lon": -49.1064,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Marabá",
+    "lat": -5.324839,
+    "lon": -49.088266,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Marabá",
+    "lat": -5.324839,
+    "lon": -49.088266,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Moju",
+    "lat": -1.894784,
+    "lon": -48.774519,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Moju",
+    "lat": -1.894784,
+    "lon": -48.774519,
+    "data": "02/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -3629,6 +3710,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Moju",
+    "lat": -1.89194,
+    "lon": -48.76361,
+    "data": "04/08/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Moju",
     "lat": -1.89194,
     "lon": -48.76361,
@@ -5648,15 +5738,6 @@
     "municipio": "Curuçá",
     "lat": -0.823481,
     "lon": -47.857411,
-    "data": "05/05/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Moju",
-    "lat": -2.03852,
-    "lon": -48.81658,
     "data": "05/05/2025",
     "nova": false
   },
@@ -9081,6 +9162,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Concórdia do Pará",
+    "lat": -2.00083,
+    "lon": -47.94528,
+    "data": "05/12/2017",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Almeirim",
@@ -10595,6 +10685,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Salinópolis",
+    "lat": -0.599369,
+    "lon": -47.31115,
+    "data": "06/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Salinópolis",
     "lat": -0.599369,
     "lon": -47.31115,
@@ -19027,28 +19126,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Salinópolis",
-    "lat": -0.59972,
-    "lon": -47.30972,
-    "data": "09/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Salinópolis",
     "lat": -0.65306,
     "lon": -47.26833,
-    "data": "09/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salinópolis",
-    "lat": -0.59972,
-    "lon": -47.30972,
     "data": "09/06/2021",
     "nova": false
   },
@@ -19083,15 +19164,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Salinópolis",
-    "lat": -0.59972,
-    "lon": -47.30972,
-    "data": "09/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salinópolis",
     "lat": -0.59528,
     "lon": -47.31861,
     "data": "09/06/2021",
@@ -19103,15 +19175,6 @@
     "municipio": "Salinópolis",
     "lat": -0.65306,
     "lon": -47.26833,
-    "data": "09/06/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salinópolis",
-    "lat": -0.59972,
-    "lon": -47.30972,
     "data": "09/06/2021",
     "nova": false
   },
@@ -22123,6 +22186,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Belém",
+    "lat": -1.39028,
+    "lon": -48.465,
+    "data": "10/11/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Itupiranga",
     "lat": -5.13583,
@@ -22815,6 +22887,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Itaituba",
+    "lat": -4.24222,
+    "lon": -55.97389,
+    "data": "11/05/2016",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Abaetetuba",
@@ -23211,24 +23292,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paragominas",
-    "lat": -2.9999,
-    "lon": -47.34872,
-    "data": "11/06/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Paragominas",
-    "lat": -2.9999,
-    "lon": -47.34872,
-    "data": "11/06/2024",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Belém",
@@ -23376,8 +23439,26 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Belém",
+    "lat": -1.2842,
+    "lon": -48.45825,
+    "data": "11/07/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Belém",
     "lat": -1.2774,
     "lon": -48.474038,
+    "data": "11/07/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Belém",
+    "lat": -1.2652,
+    "lon": -48.439667,
     "data": "11/07/2025",
     "nova": false
   },
@@ -24103,6 +24184,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Canaã dos Carajás",
+    "lat": -6.50972,
+    "lon": -49.85278,
+    "data": "11/08/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Conceição do Araguaia",
     "lat": -8.28556,
@@ -24338,6 +24428,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Eldorado do Carajás",
+    "lat": -6.10361,
+    "lon": -49.34944,
+    "data": "11/08/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Eldorado do Carajás",
     "lat": -6.10361,
     "lon": -49.34944,
@@ -27523,37 +27622,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belém",
-    "lat": -1.44611,
-    "lon": -48.48944,
-    "data": "12/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belém",
-    "lat": -1.44611,
-    "lon": -48.48944,
-    "data": "12/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Belém",
     "lat": -1.30556,
     "lon": -48.46167,
-    "data": "12/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belém",
-    "lat": -1.44611,
-    "lon": -48.48944,
     "data": "12/07/2021",
     "nova": false
   },
@@ -27572,15 +27644,6 @@
     "municipio": "Belém",
     "lat": -1.30556,
     "lon": -48.46167,
-    "data": "12/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Belém",
-    "lat": -1.44611,
-    "lon": -48.48944,
     "data": "12/07/2021",
     "nova": false
   },
@@ -29225,15 +29288,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Acará",
-    "lat": -2.0485,
-    "lon": -48.2815,
-    "data": "13/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Ananindeua",
     "lat": -1.34425,
     "lon": -48.4015,
@@ -29270,6 +29324,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Cametá",
+    "lat": -2.2371,
+    "lon": -49.354903,
+    "data": "13/06/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Cametá",
     "lat": -2.2371,
     "lon": -49.354903,
@@ -32671,7 +32734,25 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Altamira",
+    "lat": -3.1652,
+    "lon": -52.21991,
+    "data": "14/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Altamira",
+    "lat": -3.1652,
+    "lon": -52.21991,
+    "data": "14/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Altamira",
     "lat": -3.1652,
     "lon": -52.21991,
@@ -33041,6 +33122,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Eldorado do Carajás",
+    "lat": -6.10361,
+    "lon": -49.37472,
+    "data": "14/06/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Eldorado do Carajás",
     "lat": -6.10361,
     "lon": -49.37472,
@@ -34619,6 +34709,15 @@
     "municipio": "Paragominas",
     "lat": -2.97833,
     "lon": -47.34311,
+    "data": "14/12/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Paragominas",
+    "lat": -2.99386,
+    "lon": -47.34258,
     "data": "14/12/2020",
     "nova": false
   },
@@ -38215,6 +38314,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Faro",
+    "lat": -2.17,
+    "lon": -56.74694,
+    "data": "16/10/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Marabá",
     "lat": -5.37639,
@@ -39123,33 +39231,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Acará",
-    "lat": -2.15662,
-    "lon": -48.40387,
-    "data": "16/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Acará",
-    "lat": -2.12502,
-    "lon": -48.51483,
-    "data": "16/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Acará",
-    "lat": -1.8385,
-    "lon": -48.08241,
-    "data": "16/12/2024",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Ananindeua",
@@ -39449,15 +39530,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "São Domingos do Capim",
-    "lat": -1.997531,
-    "lon": -47.896411,
-    "data": "16/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Tailândia",
     "lat": -2.9247,
     "lon": -48.94584,
@@ -39480,7 +39552,7 @@
     "lat": -6.10567,
     "lon": -49.34736,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -39489,7 +39561,7 @@
     "lat": -0.64775,
     "lon": -47.32204,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -40754,6 +40826,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Irituia",
+    "lat": -1.67417,
+    "lon": -47.49833,
+    "data": "17/08/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Irituia",
     "lat": -1.67417,
     "lon": -47.49833,
@@ -42684,15 +42765,6 @@
     "lat": -6.309039,
     "lon": -51.132719,
     "data": "18/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Canaã dos Carajás",
-    "lat": -6.428511,
-    "lon": -50.018,
-    "data": "18/07/2025",
     "nova": false
   },
   {
@@ -46702,24 +46774,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santarém",
-    "lat": -2.509161,
-    "lon": -54.956814,
-    "data": "18/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Santarém",
-    "lat": -2.509161,
-    "lon": -54.956814,
-    "data": "18/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Ananindeua",
     "lat": -1.32966,
@@ -47107,6 +47161,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Moju",
+    "lat": -1.90722,
+    "lon": -48.76944,
+    "data": "19/01/2001",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Redenção",
     "lat": -8.03583,
@@ -47464,42 +47527,6 @@
     "lon": -54.69783,
     "data": "19/03/2026",
     "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belém",
-    "lat": -1.4625,
-    "lon": -48.50222,
-    "data": "19/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belém",
-    "lat": -1.4625,
-    "lon": -48.50222,
-    "data": "19/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belém",
-    "lat": -1.4625,
-    "lon": -48.50222,
-    "data": "19/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Belém",
-    "lat": -1.4625,
-    "lon": -48.50222,
-    "data": "19/04/2007",
-    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -56017,6 +56044,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aurora do Pará",
+    "lat": -2.28985,
+    "lon": -47.565019,
+    "data": "22/12/2023",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Colares",
     "lat": -0.928339,
@@ -59761,6 +59797,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aurora do Pará",
+    "lat": -2.32361,
+    "lon": -47.56472,
+    "data": "24/12/2013",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Barcarena",
     "lat": -1.50278,
@@ -61066,28 +61111,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Belém",
-    "lat": -1.38444,
-    "lon": -48.45917,
-    "data": "25/07/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Belém",
     "lat": -1.42667,
     "lon": -48.45583,
-    "data": "25/07/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Belém",
-    "lat": -1.38444,
-    "lon": -48.45917,
     "data": "25/07/2008",
     "nova": false
   },
@@ -61106,15 +61133,6 @@
     "municipio": "Belém",
     "lat": -1.42667,
     "lon": -48.45583,
-    "data": "25/07/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Belém",
-    "lat": -1.38444,
-    "lon": -48.45917,
     "data": "25/07/2008",
     "nova": false
   },
@@ -75641,15 +75659,6 @@
     "municipio": "Mãe do Rio",
     "lat": -2.04713,
     "lon": -47.55323,
-    "data": "30/09/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Paragominas",
-    "lat": -2.99386,
-    "lon": -47.34258,
     "data": "30/09/2008",
     "nova": false
   },

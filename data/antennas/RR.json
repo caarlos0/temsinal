@@ -1693,6 +1693,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Boa Vista",
+    "lat": 2.808039,
+    "lon": -60.698939,
+    "data": "11/07/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Boa Vista",
     "lat": 2.8105514,
@@ -2325,15 +2334,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Boa Vista",
-    "lat": 2.811775,
-    "lon": -60.701908,
-    "data": "13/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Boa Vista",
     "lat": 2.826258,
     "lon": -60.692061,
     "data": "13/07/2009",
@@ -2361,15 +2361,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Boa Vista",
-    "lat": 2.811775,
-    "lon": -60.701908,
-    "data": "13/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Boa Vista",
     "lat": 2.826258,
     "lon": -60.692061,
     "data": "13/07/2009",
@@ -2390,15 +2381,6 @@
     "municipio": "Boa Vista",
     "lat": 2.80306,
     "lon": -60.68139,
-    "data": "13/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Boa Vista",
-    "lat": 2.811775,
-    "lon": -60.701908,
     "data": "13/07/2009",
     "nova": false
   },
@@ -4874,15 +4856,6 @@
     "municipio": "Boa Vista",
     "lat": 2.84639,
     "lon": -60.64861,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Boa Vista",
-    "lat": 2.85056,
-    "lon": -60.70194,
     "data": "25/04/2014",
     "nova": false
   },

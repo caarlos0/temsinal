@@ -846,6 +846,33 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Candeias do Jamari",
+    "lat": -9.025917,
+    "lon": -63.418536,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Candeias do Jamari",
+    "lat": -8.979267,
+    "lon": -63.424778,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.073,
+    "lon": -63.317219,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Jaru",
@@ -4224,15 +4251,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Ji-Paraná",
-    "lat": -10.876861,
-    "lon": -61.9065,
-    "data": "07/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ji-Paraná",
     "lat": -10.874194,
     "lon": -61.949139,
     "data": "07/06/2023",
@@ -5865,15 +5883,6 @@
     "lat": -10.84763,
     "lon": -61.96859,
     "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Velho",
-    "lat": -8.835,
-    "lon": -63.93944,
-    "data": "11/02/2003",
     "nova": false
   },
   {
@@ -9636,24 +9645,6 @@
     "lat": -10.42687,
     "lon": -62.13215,
     "data": "16/10/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Velho",
-    "lat": -8.7975,
-    "lon": -63.83,
-    "data": "16/11/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Velho",
-    "lat": -8.7975,
-    "lon": -63.83,
-    "data": "16/11/2010",
     "nova": false
   },
   {
@@ -17051,24 +17042,6 @@
     "municipio": "Ministro Andreazza",
     "lat": -11.197478,
     "lon": -61.518878,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mirante da Serra",
-    "lat": -11.03083,
-    "lon": -62.67389,
-    "data": "29/12/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mirante da Serra",
-    "lat": -11.03083,
-    "lon": -62.67389,
     "data": "29/12/2005",
     "nova": false
   },

@@ -1775,15 +1775,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Independência",
-    "lat": -5.59944,
-    "lon": -40.55944,
-    "data": "01/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Maranguape",
     "lat": -4.01167,
     "lon": -38.90083,
@@ -2169,42 +2160,6 @@
     "nova": true
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Amontada",
-    "lat": -3.37056,
-    "lon": -39.82667,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Amontada",
-    "lat": -3.37056,
-    "lon": -39.82667,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bela Cruz",
-    "lat": -3.05583,
-    "lon": -40.16861,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Bela Cruz",
-    "lat": -3.05583,
-    "lon": -40.16861,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Caucaia",
@@ -2288,51 +2243,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Lavras da Mangabeira",
-    "lat": -6.75333,
-    "lon": -38.96389,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Lavras da Mangabeira",
-    "lat": -6.75333,
-    "lon": -38.96389,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Massapê",
-    "lat": -3.52778,
-    "lon": -40.34472,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Massapê",
-    "lat": -3.52778,
-    "lon": -40.34472,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paracuru",
-    "lat": -3.42667,
-    "lon": -39.03139,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Quixeramobim",
     "lat": -5.17806,
     "lon": -39.2875,
@@ -2345,24 +2255,6 @@
     "municipio": "Quixeramobim",
     "lat": -5.17806,
     "lon": -39.2875,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Várzea Alegre",
-    "lat": -6.79139,
-    "lon": -39.29611,
-    "data": "02/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Várzea Alegre",
-    "lat": -6.79139,
-    "lon": -39.29611,
     "data": "02/01/2018",
     "nova": false
   },
@@ -2445,33 +2337,6 @@
     "lat": -5.36695,
     "lon": -38.20596,
     "data": "02/02/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.82639,
-    "lon": -38.56806,
-    "data": "02/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.82639,
-    "lon": -38.56806,
-    "data": "02/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.82639,
-    "lon": -38.56806,
-    "data": "02/03/2015",
     "nova": false
   },
   {
@@ -4996,6 +4861,60 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Caucaia",
+    "lat": -3.733942,
+    "lon": -38.655872,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Caucaia",
+    "lat": -3.733942,
+    "lon": -38.655872,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Fortaleza",
+    "lat": -3.734825,
+    "lon": -38.566169,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Fortaleza",
+    "lat": -3.734825,
+    "lon": -38.566169,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Sobral",
+    "lat": -3.689656,
+    "lon": -40.351889,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Sobral",
+    "lat": -3.689656,
+    "lon": -40.351889,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
     "lat": -3.801942,
@@ -6508,24 +6427,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.825194,
-    "lon": -38.556222,
-    "data": "04/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.825194,
-    "lon": -38.556222,
-    "data": "04/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.737611,
@@ -8016,33 +7917,6 @@
     "lat": -3.50492,
     "lon": -38.91181,
     "data": "05/07/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.204028,
-    "lon": -39.315778,
-    "data": "05/08/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.204028,
-    "lon": -39.315778,
-    "data": "05/08/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.204028,
-    "lon": -39.315778,
-    "data": "05/08/2009",
     "nova": false
   },
   {
@@ -10056,15 +9930,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Cascavel",
-    "lat": -4.13139,
-    "lon": -38.23722,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cascavel",
     "lat": -4.1225,
     "lon": -38.24778,
     "data": "06/12/2012",
@@ -10101,26 +9966,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Caucaia",
-    "lat": -3.72889,
-    "lon": -38.65306,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
     "lat": -3.72722,
     "lon": -38.66361,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.69306,
-    "lon": -38.60306,
     "data": "06/12/2012",
     "nova": false
   },
@@ -10218,15 +10065,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.83278,
-    "lon": -38.52222,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.82389,
     "lon": -38.60861,
     "data": "06/12/2012",
@@ -10290,24 +10128,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.7925,
-    "lon": -38.59306,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79056,
-    "lon": -38.46167,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.76639,
     "lon": -38.51083,
     "data": "06/12/2012",
@@ -10337,15 +10157,6 @@
     "municipio": "Fortaleza",
     "lat": -3.84694,
     "lon": -38.51278,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.83278,
-    "lon": -38.52222,
     "data": "06/12/2012",
     "nova": false
   },
@@ -10407,15 +10218,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.79056,
-    "lon": -38.46167,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.76639,
     "lon": -38.51083,
     "data": "06/12/2012",
@@ -10445,15 +10247,6 @@
     "municipio": "Fortaleza",
     "lat": -3.84694,
     "lon": -38.51278,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.83278,
-    "lon": -38.52222,
     "data": "06/12/2012",
     "nova": false
   },
@@ -10517,24 +10310,6 @@
     "municipio": "Fortaleza",
     "lat": -3.80194,
     "lon": -38.60861,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.7925,
-    "lon": -38.59306,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.79056,
-    "lon": -38.46167,
     "data": "06/12/2012",
     "nova": false
   },
@@ -10577,15 +10352,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.21694,
-    "lon": -39.29889,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Maracanaú",
     "lat": -3.87917,
     "lon": -38.60556,
@@ -10607,42 +10373,6 @@
     "municipio": "Maracanaú",
     "lat": -3.83028,
     "lon": -38.62417,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Morada Nova",
-    "lat": -5.10111,
-    "lon": -38.35694,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pedra Branca",
-    "lat": -5.45444,
-    "lon": -39.71861,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pedra Branca",
-    "lat": -5.45444,
-    "lon": -39.71861,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pedra Branca",
-    "lat": -5.45444,
-    "lon": -39.71861,
     "data": "06/12/2012",
     "nova": false
   },
@@ -10689,33 +10419,6 @@
     "lat": -4.33194,
     "lon": -40.15528,
     "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sobral",
-    "lat": -3.66306,
-    "lon": -40.37389,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Sobral",
-    "lat": -3.66306,
-    "lon": -40.37389,
-    "data": "06/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.73722,
-    "lon": -38.66306,
-    "data": "06/12/2019",
     "nova": false
   },
   {
@@ -10794,15 +10497,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.756194,
-    "lon": -38.487722,
-    "data": "07/01/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.755278,
     "lon": -38.523889,
     "data": "07/01/2009",
@@ -10866,15 +10560,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.756194,
-    "lon": -38.487722,
-    "data": "07/01/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.755278,
     "lon": -38.523889,
     "data": "07/01/2009",
@@ -10931,15 +10616,6 @@
     "municipio": "Fortaleza",
     "lat": -3.719389,
     "lon": -38.465389,
-    "data": "07/01/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.756194,
-    "lon": -38.487722,
     "data": "07/01/2009",
     "nova": false
   },
@@ -11567,24 +11243,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.775833,
-    "lon": -38.561944,
-    "data": "07/07/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.775833,
-    "lon": -38.561944,
-    "data": "07/07/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Ibaretama",
     "lat": -4.849931,
     "lon": -38.733464,
@@ -11597,15 +11255,6 @@
     "municipio": "Ibaretama",
     "lat": -4.849931,
     "lon": -38.733464,
-    "data": "07/07/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Jardim",
-    "lat": -7.59028,
-    "lon": -39.27361,
     "data": "07/07/2016",
     "nova": false
   },
@@ -13492,6 +13141,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Jijoca de Jericoacoara",
+    "lat": -2.79444,
+    "lon": -40.51528,
+    "data": "08/04/2010",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Jijoca de Jericoacoara",
     "lat": -2.79444,
@@ -13575,15 +13233,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.81083,
-    "lon": -38.51861,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.80111,
     "lon": -38.53806,
     "data": "08/04/2014",
@@ -13658,15 +13307,6 @@
     "municipio": "Fortaleza",
     "lat": -3.82,
     "lon": -38.58639,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.81083,
-    "lon": -38.51861,
     "data": "08/04/2014",
     "nova": false
   },
@@ -13764,15 +13404,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.81083,
-    "lon": -38.51861,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.80111,
     "lon": -38.53806,
     "data": "08/04/2014",
@@ -13838,24 +13469,6 @@
     "municipio": "Fortaleza",
     "lat": -3.71556,
     "lon": -38.57306,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.23611,
-    "lon": -39.33722,
-    "data": "08/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.22667,
-    "lon": -39.30917,
     "data": "08/04/2014",
     "nova": false
   },
@@ -15580,37 +15193,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pacajus",
-    "lat": -4.16833,
-    "lon": -38.4475,
-    "data": "08/12/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Pacajus",
     "lat": -4.17889,
     "lon": -38.48167,
-    "data": "08/12/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pacajus",
-    "lat": -4.16833,
-    "lon": -38.4475,
-    "data": "08/12/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santa Quitéria",
-    "lat": -4.34306,
-    "lon": -40.15083,
     "data": "08/12/2017",
     "nova": false
   },
@@ -16211,69 +15797,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Camocim",
-    "lat": -2.89806,
-    "lon": -40.84083,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.76083,
-    "lon": -38.61639,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.73389,
-    "lon": -38.65722,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.76083,
-    "lon": -38.61639,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.73389,
-    "lon": -38.65722,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.76083,
-    "lon": -38.61639,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.73389,
-    "lon": -38.65722,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Crato",
     "lat": -7.25083,
     "lon": -39.42333,
@@ -16283,33 +15806,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Crato",
-    "lat": -7.23167,
-    "lon": -39.40944,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.8525,
-    "lon": -38.48472,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.84194,
-    "lon": -38.52056,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Fortaleza",
     "lat": -3.83056,
     "lon": -38.49167,
@@ -16320,53 +15816,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.82861,
-    "lon": -38.46722,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.825,
-    "lon": -38.55611,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.82167,
-    "lon": -38.50917,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.81333,
     "lon": -38.61667,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79222,
-    "lon": -38.57917,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79028,
-    "lon": -38.47222,
     "data": "09/08/2002",
     "nova": false
   },
@@ -16392,107 +15843,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.77694,
-    "lon": -38.50083,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76972,
-    "lon": -38.57833,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76806,
-    "lon": -38.60556,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.75667,
     "lon": -38.50833,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.75361,
-    "lon": -38.5625,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73806,
-    "lon": -38.53472,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73417,
-    "lon": -38.45889,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73139,
-    "lon": -38.46778,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73083,
-    "lon": -38.59778,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73083,
-    "lon": -38.57611,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72972,
-    "lon": -38.52556,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72194,
-    "lon": -38.56694,
     "data": "09/08/2002",
     "nova": false
   },
@@ -16509,24 +15861,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.8525,
-    "lon": -38.48472,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.84194,
-    "lon": -38.52056,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.83056,
     "lon": -38.49167,
     "data": "09/08/2002",
@@ -16536,53 +15870,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.82861,
-    "lon": -38.46722,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.825,
-    "lon": -38.55611,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.82167,
-    "lon": -38.50917,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.81333,
     "lon": -38.61667,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.79222,
-    "lon": -38.57917,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.79028,
-    "lon": -38.47222,
     "data": "09/08/2002",
     "nova": false
   },
@@ -16608,107 +15897,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.77694,
-    "lon": -38.50083,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76972,
-    "lon": -38.57833,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76806,
-    "lon": -38.60556,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.75667,
     "lon": -38.50833,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.75361,
-    "lon": -38.5625,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73806,
-    "lon": -38.53472,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73417,
-    "lon": -38.45889,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73139,
-    "lon": -38.46778,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73083,
-    "lon": -38.59778,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73083,
-    "lon": -38.57611,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72972,
-    "lon": -38.52556,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72194,
-    "lon": -38.56694,
     "data": "09/08/2002",
     "nova": false
   },
@@ -16725,24 +15915,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.8525,
-    "lon": -38.48472,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.84194,
-    "lon": -38.52056,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.83056,
     "lon": -38.49167,
     "data": "09/08/2002",
@@ -16752,53 +15924,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.82861,
-    "lon": -38.46722,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.825,
-    "lon": -38.55611,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.82167,
-    "lon": -38.50917,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.81333,
     "lon": -38.61667,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.79222,
-    "lon": -38.57917,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.79028,
-    "lon": -38.47222,
     "data": "09/08/2002",
     "nova": false
   },
@@ -16824,107 +15951,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.77694,
-    "lon": -38.50083,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76972,
-    "lon": -38.57833,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76806,
-    "lon": -38.60556,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.75667,
     "lon": -38.50833,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.75361,
-    "lon": -38.5625,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73806,
-    "lon": -38.53472,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73417,
-    "lon": -38.45889,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73139,
-    "lon": -38.46778,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73083,
-    "lon": -38.59778,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73083,
-    "lon": -38.57611,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72972,
-    "lon": -38.52556,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72194,
-    "lon": -38.56694,
     "data": "09/08/2002",
     "nova": false
   },
@@ -16943,87 +15971,6 @@
     "municipio": "Juazeiro do Norte",
     "lat": -7.20472,
     "lon": -39.31917,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.85028,
-    "lon": -38.59417,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maracanaú",
-    "lat": -3.85028,
-    "lon": -38.59417,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maracanaú",
-    "lat": -3.85028,
-    "lon": -38.59417,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maranguape",
-    "lat": -3.8925,
-    "lon": -38.68694,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maranguape",
-    "lat": -3.8925,
-    "lon": -38.68694,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maranguape",
-    "lat": -3.8925,
-    "lon": -38.68694,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sobral",
-    "lat": -3.68639,
-    "lon": -40.35,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Sobral",
-    "lat": -3.68639,
-    "lon": -40.35,
-    "data": "09/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Sobral",
-    "lat": -3.68639,
-    "lon": -40.35,
     "data": "09/08/2002",
     "nova": false
   },
@@ -18492,24 +17439,6 @@
     "lat": -3.86775,
     "lon": -38.486083,
     "data": "10/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79444,
-    "lon": -38.47917,
-    "data": "10/08/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.79444,
-    "lon": -38.47917,
-    "data": "10/08/2010",
     "nova": false
   },
   {
@@ -20063,60 +18992,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Ipu",
-    "lat": -4.3175,
-    "lon": -40.70667,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ipu",
-    "lat": -4.3175,
-    "lon": -40.70667,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ipueiras",
-    "lat": -4.5425,
-    "lon": -40.72139,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itarema",
-    "lat": -2.92222,
-    "lon": -39.9225,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Itarema",
-    "lat": -2.92222,
-    "lon": -39.9225,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mauriti",
-    "lat": -7.38194,
-    "lon": -38.77083,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Mauriti",
     "lat": -7.37528,
     "lon": -38.76694,
@@ -20127,143 +19002,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Mauriti",
-    "lat": -7.38194,
-    "lon": -38.77083,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Mauriti",
     "lat": -7.37528,
     "lon": -38.76694,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Nova Russas",
-    "lat": -4.70778,
-    "lon": -40.56861,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Nova Russas",
-    "lat": -4.70722,
-    "lon": -40.55639,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Nova Russas",
-    "lat": -4.70778,
-    "lon": -40.56861,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Nova Russas",
-    "lat": -4.70722,
-    "lon": -40.55639,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parambu",
-    "lat": -6.21306,
-    "lon": -40.695,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Parambu",
-    "lat": -6.21306,
-    "lon": -40.695,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pentecoste",
-    "lat": -3.79056,
-    "lon": -39.27278,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pentecoste",
-    "lat": -3.79056,
-    "lon": -39.27278,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Trairi",
-    "lat": -3.27611,
-    "lon": -39.27778,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Trairi",
-    "lat": -3.27611,
-    "lon": -39.27778,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ubajara",
-    "lat": -3.85306,
-    "lon": -40.92111,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ubajara",
-    "lat": -3.85306,
-    "lon": -40.92111,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Viçosa do Ceará",
-    "lat": -3.56472,
-    "lon": -41.09556,
-    "data": "11/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Viçosa do Ceará",
-    "lat": -3.56472,
-    "lon": -41.09556,
     "data": "11/01/2018",
     "nova": false
   },
@@ -22231,15 +20971,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74111,
-    "lon": -38.47139,
-    "data": "11/12/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.855166,
@@ -22258,15 +20989,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74111,
-    "lon": -38.47139,
-    "data": "11/12/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
     "lat": -3.855166,
@@ -22280,15 +21002,6 @@
     "municipio": "Fortaleza",
     "lat": -3.80434,
     "lon": -38.52079,
-    "data": "11/12/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.74111,
-    "lon": -38.47139,
     "data": "11/12/2015",
     "nova": false
   },
@@ -23086,46 +21799,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72694,
-    "lon": -38.56972,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72694,
-    "lon": -38.56972,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.78639,
     "lon": -38.60556,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72694,
-    "lon": -38.56972,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.21278,
-    "lon": -39.3075,
     "data": "12/05/2015",
     "nova": false
   },
@@ -23144,15 +21821,6 @@
     "municipio": "Maracanaú",
     "lat": -3.85,
     "lon": -38.58167,
-    "data": "12/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tururu",
-    "lat": -3.59778,
-    "lon": -39.43583,
     "data": "12/05/2015",
     "nova": false
   },
@@ -26786,33 +25454,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Beberibe",
-    "lat": -4.183086,
-    "lon": -38.130478,
-    "data": "13/03/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Beberibe",
-    "lat": -4.183086,
-    "lon": -38.130478,
-    "data": "13/03/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Beberibe",
-    "lat": -4.183086,
-    "lon": -38.130478,
-    "data": "13/03/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Boa Viagem",
     "lat": -5.127706,
     "lon": -39.734758,
@@ -28254,15 +26895,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
-    "lat": -3.802111,
-    "lon": -38.574667,
-    "data": "13/03/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
     "lat": -3.7991,
     "lon": -38.46787,
     "data": "13/03/2025",
@@ -28382,15 +27014,6 @@
     "municipio": "Fortaleza",
     "lat": -3.739167,
     "lon": -38.540222,
-    "data": "13/03/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.736478,
-    "lon": -38.49685,
     "data": "13/03/2025",
     "nova": false
   },
@@ -28911,15 +27534,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.83528,
-    "lon": -38.5525,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.72083,
     "lon": -38.50972,
     "data": "13/12/2013",
@@ -28931,15 +27545,6 @@
     "municipio": "Fortaleza",
     "lat": -3.72083,
     "lon": -38.50972,
-    "data": "13/12/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.83528,
-    "lon": -38.5525,
     "data": "13/12/2013",
     "nova": false
   },
@@ -30267,42 +28872,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Quixadá",
-    "lat": -4.96944,
-    "lon": -39.02944,
-    "data": "14/06/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Viçosa do Ceará",
-    "lat": -3.56667,
-    "lon": -41.09278,
-    "data": "14/06/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Viçosa do Ceará",
-    "lat": -3.56667,
-    "lon": -41.09278,
-    "data": "14/06/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Viçosa do Ceará",
-    "lat": -3.56667,
-    "lon": -41.09278,
-    "data": "14/06/2013",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
@@ -30354,6 +28923,15 @@
     "lat": -3.7364722,
     "lon": -38.530275,
     "data": "14/06/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Granja",
+    "lat": -3.3525,
+    "lon": -41.26694,
+    "data": "14/07/2022",
     "nova": false
   },
   {
@@ -33149,15 +31727,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Canindé",
-    "lat": -4.6225,
-    "lon": -39.39,
-    "data": "15/07/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Caridade",
     "lat": -4.09778,
     "lon": -39.05778,
@@ -33206,15 +31775,6 @@
     "municipio": "Farias Brito",
     "lat": -6.823278,
     "lon": -39.52425,
-    "data": "15/07/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Granja",
-    "lat": -3.3525,
-    "lon": -41.26694,
     "data": "15/07/2016",
     "nova": false
   },
@@ -33468,6 +32028,15 @@
     "lat": -3.875556,
     "lon": -38.593056,
     "data": "15/08/2003",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Acopiara",
+    "lat": -6.09278,
+    "lon": -39.45306,
+    "data": "15/08/2008",
     "nova": false
   },
   {
@@ -34743,15 +33312,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.73056,
-    "lon": -38.57722,
-    "data": "15/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.730472,
     "lon": -38.565972,
     "data": "15/08/2008",
@@ -35330,15 +33890,6 @@
     "municipio": "Fortaleza",
     "lat": -3.731,
     "lon": -38.598111,
-    "data": "15/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73056,
-    "lon": -38.57722,
     "data": "15/08/2008",
     "nova": false
   },
@@ -35933,15 +34484,6 @@
     "municipio": "Fortaleza",
     "lat": -3.731,
     "lon": -38.598111,
-    "data": "15/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73056,
-    "lon": -38.57722,
     "data": "15/08/2008",
     "nova": false
   },
@@ -37101,24 +35643,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.82306,
-    "lon": -38.49306,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.81083,
-    "lon": -38.58528,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.7775,
     "lon": -38.62167,
     "data": "15/10/2004",
@@ -37139,33 +35663,6 @@
     "municipio": "Fortaleza",
     "lat": -3.73639,
     "lon": -38.4975,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72833,
-    "lon": -38.58639,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.82306,
-    "lon": -38.49306,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.81083,
-    "lon": -38.58528,
     "data": "15/10/2004",
     "nova": false
   },
@@ -37198,33 +35695,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72833,
-    "lon": -38.58639,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.82306,
-    "lon": -38.49306,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.81083,
-    "lon": -38.58528,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.7775,
@@ -37247,42 +35717,6 @@
     "municipio": "Fortaleza",
     "lat": -3.73639,
     "lon": -38.4975,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72833,
-    "lon": -38.58639,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Iguatu",
-    "lat": -6.37194,
-    "lon": -39.30306,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Iguatu",
-    "lat": -6.37194,
-    "lon": -39.30306,
-    "data": "15/10/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Iguatu",
-    "lat": -6.37194,
-    "lon": -39.30306,
     "data": "15/10/2004",
     "nova": false
   },
@@ -39342,71 +37776,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.77972,
-    "lon": -38.57444,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.75778,
-    "lon": -38.53306,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.755,
     "lon": -38.52389,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74639,
-    "lon": -38.46944,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74139,
-    "lon": -38.54333,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73472,
-    "lon": -38.55083,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.49389,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.7225,
-    "lon": -38.50944,
     "data": "16/09/2004",
     "nova": false
   },
@@ -39423,71 +37794,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.77972,
-    "lon": -38.57444,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.75778,
-    "lon": -38.53306,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.755,
     "lon": -38.52389,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74639,
-    "lon": -38.46944,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74139,
-    "lon": -38.54333,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73472,
-    "lon": -38.55083,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.49389,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.7225,
-    "lon": -38.50944,
     "data": "16/09/2004",
     "nova": false
   },
@@ -39504,71 +37812,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.77972,
-    "lon": -38.57444,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.75778,
-    "lon": -38.53306,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.755,
     "lon": -38.52389,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74639,
-    "lon": -38.46944,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74139,
-    "lon": -38.54333,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73472,
-    "lon": -38.55083,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.49389,
-    "data": "16/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.7225,
-    "lon": -38.50944,
     "data": "16/09/2004",
     "nova": false
   },
@@ -40136,15 +38381,6 @@
     "municipio": "Fortaleza",
     "lat": -3.784464,
     "lon": -38.583336,
-    "data": "16/10/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.77917,
-    "lon": -38.54083,
     "data": "16/10/2008",
     "nova": false
   },
@@ -40323,15 +38559,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.77917,
-    "lon": -38.54083,
-    "data": "16/10/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.75917,
     "lon": -38.48889,
     "data": "16/10/2008",
@@ -40478,15 +38705,6 @@
     "municipio": "Fortaleza",
     "lat": -3.784464,
     "lon": -38.583336,
-    "data": "16/10/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.77917,
-    "lon": -38.54083,
     "data": "16/10/2008",
     "nova": false
   },
@@ -41718,44 +39936,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.80639,
-    "lon": -38.5375,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.80028,
     "lon": -38.585,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.77778,
-    "lon": -38.55639,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76944,
-    "lon": -38.49083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.75972,
-    "lon": -38.57611,
     "data": "16/12/2004",
     "nova": false
   },
@@ -41790,53 +39972,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.73833,
-    "lon": -38.48861,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.728861,
-    "lon": -38.51967,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.72667,
     "lon": -38.53056,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72667,
-    "lon": -38.49083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72389,
-    "lon": -38.54917,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.80639,
-    "lon": -38.5375,
     "data": "16/12/2004",
     "nova": false
   },
@@ -41846,33 +39983,6 @@
     "municipio": "Fortaleza",
     "lat": -3.80028,
     "lon": -38.585,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.77778,
-    "lon": -38.55639,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76944,
-    "lon": -38.49083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.75972,
-    "lon": -38.57611,
     "data": "16/12/2004",
     "nova": false
   },
@@ -41907,53 +40017,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.73833,
-    "lon": -38.48861,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.728861,
-    "lon": -38.51967,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.72667,
     "lon": -38.53056,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72667,
-    "lon": -38.49083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72389,
-    "lon": -38.54917,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.80639,
-    "lon": -38.5375,
     "data": "16/12/2004",
     "nova": false
   },
@@ -41963,24 +40028,6 @@
     "municipio": "Fortaleza",
     "lat": -3.80028,
     "lon": -38.585,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76944,
-    "lon": -38.49083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.75972,
-    "lon": -38.57611,
     "data": "16/12/2004",
     "nova": false
   },
@@ -42015,89 +40062,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.73833,
-    "lon": -38.48861,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.728861,
-    "lon": -38.51967,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.72667,
     "lon": -38.53056,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72667,
-    "lon": -38.49083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72389,
-    "lon": -38.54917,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.84556,
-    "lon": -38.615,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pindoretama",
-    "lat": -4.03,
-    "lon": -38.30278,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sobral",
-    "lat": -3.69222,
-    "lon": -40.36083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Sobral",
-    "lat": -3.69222,
-    "lon": -40.36083,
-    "data": "16/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Sobral",
-    "lat": -3.69222,
-    "lon": -40.36083,
     "data": "16/12/2004",
     "nova": false
   },
@@ -43831,15 +41797,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aquiraz",
-    "lat": -3.94694,
-    "lon": -38.27694,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
     "lat": -3.83139,
@@ -43860,24 +41817,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.82028,
-    "lon": -38.52056,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.81972,
-    "lon": -38.45639,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.81444,
     "lon": -38.54139,
     "data": "17/12/2010",
@@ -43889,24 +41828,6 @@
     "municipio": "Fortaleza",
     "lat": -3.81306,
     "lon": -38.59944,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.7975,
-    "lon": -38.51639,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79583,
-    "lon": -38.54444,
     "data": "17/12/2010",
     "nova": false
   },
@@ -43986,26 +41907,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.76056,
-    "lon": -38.48083,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.76028,
     "lon": -38.60472,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.75,
-    "lon": -38.44806,
     "data": "17/12/2010",
     "nova": false
   },
@@ -44076,15 +41979,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.71417,
-    "lon": -38.47417,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.70583,
     "lon": -38.57361,
     "data": "17/12/2010",
@@ -44112,24 +42006,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.82028,
-    "lon": -38.52056,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.81972,
-    "lon": -38.45639,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.81444,
     "lon": -38.54139,
     "data": "17/12/2010",
@@ -44141,24 +42017,6 @@
     "municipio": "Fortaleza",
     "lat": -3.81306,
     "lon": -38.59944,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.7975,
-    "lon": -38.51639,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.79583,
-    "lon": -38.54444,
     "data": "17/12/2010",
     "nova": false
   },
@@ -44229,26 +42087,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.76056,
-    "lon": -38.48083,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.76028,
     "lon": -38.60472,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.75,
-    "lon": -38.44806,
     "data": "17/12/2010",
     "nova": false
   },
@@ -44319,15 +42159,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.71417,
-    "lon": -38.47417,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.70583,
     "lon": -38.57361,
     "data": "17/12/2010",
@@ -44355,24 +42186,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.82028,
-    "lon": -38.52056,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.81972,
-    "lon": -38.45639,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.81444,
     "lon": -38.54139,
     "data": "17/12/2010",
@@ -44384,24 +42197,6 @@
     "municipio": "Fortaleza",
     "lat": -3.81306,
     "lon": -38.59944,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.7975,
-    "lon": -38.51639,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.79583,
-    "lon": -38.54444,
     "data": "17/12/2010",
     "nova": false
   },
@@ -44481,26 +42276,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.76056,
-    "lon": -38.48083,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.76028,
     "lon": -38.60472,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.75,
-    "lon": -38.44806,
     "data": "17/12/2010",
     "nova": false
   },
@@ -44571,53 +42348,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.71417,
-    "lon": -38.47417,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.70583,
     "lon": -38.57361,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Itapipoca",
-    "lat": -3.49583,
-    "lon": -39.58833,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itapipoca",
-    "lat": -3.49583,
-    "lon": -39.58833,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Itapipoca",
-    "lat": -3.49583,
-    "lon": -39.58833,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jijoca de Jericoacoara",
-    "lat": -2.895,
-    "lon": -40.44917,
     "data": "17/12/2010",
     "nova": false
   },
@@ -44645,51 +42377,6 @@
     "municipio": "Milagres",
     "lat": -7.31278,
     "lon": -38.94389,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mulungu",
-    "lat": -4.31028,
-    "lon": -39.00222,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Mulungu",
-    "lat": -4.31028,
-    "lon": -39.00222,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sobral",
-    "lat": -3.67167,
-    "lon": -40.34083,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Sobral",
-    "lat": -3.67167,
-    "lon": -40.34083,
-    "data": "17/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Sobral",
-    "lat": -3.67167,
-    "lon": -40.34083,
     "data": "17/12/2010",
     "nova": false
   },
@@ -45488,54 +43175,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Acaraú",
-    "lat": -2.88417,
-    "lon": -40.12028,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Acopiara",
-    "lat": -6.09278,
-    "lon": -39.45306,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Boa Viagem",
-    "lat": -5.12556,
-    "lon": -39.73194,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.76806,
-    "lon": -38.65222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Caucaia",
     "lat": -3.69639,
     "lon": -38.87556,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.62861,
-    "lon": -38.7275,
     "data": "18/08/2004",
     "nova": false
   },
@@ -45550,154 +43192,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.76806,
-    "lon": -38.65222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.76806,
-    "lon": -38.65222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
     "lat": -3.83583,
     "lon": -38.48139,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.83361,
-    "lon": -38.56444,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.82194,
-    "lon": -38.59389,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.81778,
-    "lon": -38.47472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.805,
-    "lon": -38.50583,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.80194,
-    "lon": -38.47611,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79917,
-    "lon": -38.56472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79167,
-    "lon": -38.53472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.78361,
-    "lon": -38.58472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.77556,
-    "lon": -38.56222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.77278,
-    "lon": -38.46861,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.77028,
-    "lon": -38.58972,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76611,
-    "lon": -38.55667,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76278,
-    "lon": -38.56667,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74806,
-    "lon": -38.55417,
     "data": "18/08/2004",
     "nova": false
   },
@@ -45716,15 +43214,6 @@
     "municipio": "Fortaleza",
     "lat": -3.73139,
     "lon": -38.52944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73056,
-    "lon": -38.56583,
     "data": "18/08/2004",
     "nova": false
   },
@@ -45750,132 +43239,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.83361,
-    "lon": -38.56444,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.82194,
-    "lon": -38.59389,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.81778,
-    "lon": -38.47472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.805,
-    "lon": -38.50583,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.80194,
-    "lon": -38.47611,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.79917,
-    "lon": -38.56472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.79167,
-    "lon": -38.53472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.78361,
-    "lon": -38.58472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.77556,
-    "lon": -38.56222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.77278,
-    "lon": -38.46861,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.77028,
-    "lon": -38.58972,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76611,
-    "lon": -38.55667,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76278,
-    "lon": -38.56667,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74806,
-    "lon": -38.55417,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.7425,
     "lon": -38.48444,
     "data": "18/08/2004",
@@ -45887,15 +43250,6 @@
     "municipio": "Fortaleza",
     "lat": -3.73139,
     "lon": -38.52944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73056,
-    "lon": -38.56583,
     "data": "18/08/2004",
     "nova": false
   },
@@ -45921,132 +43275,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.83361,
-    "lon": -38.56444,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.82194,
-    "lon": -38.59389,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.81778,
-    "lon": -38.47472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.805,
-    "lon": -38.50583,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.80194,
-    "lon": -38.47611,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.79917,
-    "lon": -38.56472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.79167,
-    "lon": -38.53472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.78361,
-    "lon": -38.58472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.77556,
-    "lon": -38.56222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.77278,
-    "lon": -38.46861,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.77028,
-    "lon": -38.58972,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76611,
-    "lon": -38.55667,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76278,
-    "lon": -38.56667,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74806,
-    "lon": -38.55417,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.7425,
     "lon": -38.48444,
     "data": "18/08/2004",
@@ -46058,15 +43286,6 @@
     "municipio": "Fortaleza",
     "lat": -3.73139,
     "lon": -38.52944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73056,
-    "lon": -38.56583,
     "data": "18/08/2004",
     "nova": false
   },
@@ -46094,87 +43313,6 @@
     "municipio": "Fortim",
     "lat": -4.45472,
     "lon": -37.79472,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Guaramiranga",
-    "lat": -4.20806,
-    "lon": -38.97417,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Guaramiranga",
-    "lat": -4.23667,
-    "lon": -38.93222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Guaramiranga",
-    "lat": -4.23667,
-    "lon": -38.93222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Icapuí",
-    "lat": -4.71083,
-    "lon": -37.35583,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaguaribe",
-    "lat": -5.89111,
-    "lon": -38.62167,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jaguaruana",
-    "lat": -4.83778,
-    "lon": -37.7825,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.88611,
-    "lon": -38.62528,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maracanaú",
-    "lat": -3.88611,
-    "lon": -38.62528,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maracanaú",
-    "lat": -3.88611,
-    "lon": -38.62528,
     "data": "18/08/2004",
     "nova": false
   },
@@ -46184,78 +43322,6 @@
     "municipio": "Meruoca",
     "lat": -3.60139,
     "lon": -40.45861,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Mombaça",
-    "lat": -5.74667,
-    "lon": -39.62639,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Morada Nova",
-    "lat": -5.10694,
-    "lon": -38.37167,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paracuru",
-    "lat": -3.52806,
-    "lon": -39.07222,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paraipaba",
-    "lat": -3.43556,
-    "lon": -39.14639,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Redenção",
-    "lat": -4.21444,
-    "lon": -38.72056,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -3.50556,
-    "lon": -38.90944,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tabuleiro do Norte",
-    "lat": -5.24806,
-    "lon": -38.13056,
-    "data": "18/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tauá",
-    "lat": -6.00556,
-    "lon": -40.29194,
     "data": "18/08/2004",
     "nova": false
   },
@@ -46506,15 +43572,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.796525,
-    "lon": -38.502972,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.795972,
     "lon": -38.543889,
     "data": "18/08/2008",
@@ -46652,15 +43709,6 @@
     "municipio": "Fortaleza",
     "lat": -3.74639,
     "lon": -38.46972,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74583,
-    "lon": -38.48111,
     "data": "18/08/2008",
     "nova": false
   },
@@ -46830,15 +43878,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.796525,
-    "lon": -38.502972,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.795972,
     "lon": -38.543889,
     "data": "18/08/2008",
@@ -46976,15 +44015,6 @@
     "municipio": "Fortaleza",
     "lat": -3.74639,
     "lon": -38.46972,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74583,
-    "lon": -38.48111,
     "data": "18/08/2008",
     "nova": false
   },
@@ -47154,15 +44184,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.796525,
-    "lon": -38.502972,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.795972,
     "lon": -38.543889,
     "data": "18/08/2008",
@@ -47300,15 +44321,6 @@
     "municipio": "Fortaleza",
     "lat": -3.74639,
     "lon": -38.46972,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74583,
-    "lon": -38.48111,
     "data": "18/08/2008",
     "nova": false
   },
@@ -47469,15 +44481,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
-    "lat": -3.796525,
-    "lon": -38.502972,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
     "lat": -3.795972,
     "lon": -38.543889,
     "data": "18/08/2008",
@@ -47597,15 +44600,6 @@
     "municipio": "Fortaleza",
     "lat": -3.74889,
     "lon": -38.57306,
-    "data": "18/08/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.74583,
-    "lon": -38.48111,
     "data": "18/08/2008",
     "nova": false
   },
@@ -49683,24 +46677,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.85472,
-    "lon": -38.49944,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.7925,
-    "lon": -38.60306,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.70111,
     "lon": -38.58444,
     "data": "18/11/2011",
@@ -49710,44 +46686,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.85472,
-    "lon": -38.49944,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.7925,
-    "lon": -38.60306,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.70111,
     "lon": -38.58444,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.85472,
-    "lon": -38.49944,
-    "data": "18/11/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.7925,
-    "lon": -38.60306,
     "data": "18/11/2011",
     "nova": false
   },
@@ -50654,54 +47594,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Canindé",
-    "lat": -4.35861,
-    "lon": -39.31556,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Canindé",
-    "lat": -4.35861,
-    "lon": -39.31556,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Canindé",
-    "lat": -4.35861,
-    "lon": -39.31556,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72667,
-    "lon": -38.49778,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Fortaleza",
     "lat": -3.72111,
     "lon": -38.47889,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72667,
-    "lon": -38.49778,
     "data": "19/05/2003",
     "nova": false
   },
@@ -50718,26 +47613,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.72667,
-    "lon": -38.49778,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.72111,
     "lon": -38.47889,
-    "data": "19/05/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Iguatu",
-    "lat": -6.35806,
-    "lon": -39.29778,
     "data": "19/05/2003",
     "nova": false
   },
@@ -50810,15 +47687,6 @@
     "municipio": "Canindé",
     "lat": -4.210417,
     "lon": -39.733306,
-    "data": "19/05/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Choró",
-    "lat": -4.64944,
-    "lon": -39.07556,
     "data": "19/05/2017",
     "nova": false
   },
@@ -50864,6 +47732,15 @@
     "municipio": "Fortaleza",
     "lat": -3.72667,
     "lon": -38.56778,
+    "data": "19/05/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapipoca",
+    "lat": -3.49583,
+    "lon": -39.58833,
     "data": "19/05/2017",
     "nova": false
   },
@@ -50977,6 +47854,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Sobral",
+    "lat": -3.67167,
+    "lon": -40.34083,
+    "data": "19/05/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Tianguá",
     "lat": -3.617889,
@@ -50990,15 +47876,6 @@
     "municipio": "Tianguá",
     "lat": -3.617889,
     "lon": -40.906722,
-    "data": "19/05/2017",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Várzea Alegre",
-    "lat": -6.87111,
-    "lon": -39.36944,
     "data": "19/05/2017",
     "nova": false
   },
@@ -51276,15 +48153,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.74833,
-    "lon": -38.54806,
-    "data": "19/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.72444,
     "lon": -38.52861,
     "data": "19/07/2011",
@@ -51296,15 +48164,6 @@
     "municipio": "Fortaleza",
     "lat": -3.72417,
     "lon": -38.53417,
-    "data": "19/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72361,
-    "lon": -38.48528,
     "data": "19/07/2011",
     "nova": false
   },
@@ -51321,15 +48180,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.74833,
-    "lon": -38.54806,
-    "data": "19/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.72444,
     "lon": -38.52861,
     "data": "19/07/2011",
@@ -51341,15 +48191,6 @@
     "municipio": "Fortaleza",
     "lat": -3.72417,
     "lon": -38.53417,
-    "data": "19/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72361,
-    "lon": -38.48528,
     "data": "19/07/2011",
     "nova": false
   },
@@ -51366,15 +48207,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.74833,
-    "lon": -38.54806,
-    "data": "19/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.72444,
     "lon": -38.52861,
     "data": "19/07/2011",
@@ -51386,15 +48218,6 @@
     "municipio": "Fortaleza",
     "lat": -3.72417,
     "lon": -38.53417,
-    "data": "19/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72361,
-    "lon": -38.48528,
     "data": "19/07/2011",
     "nova": false
   },
@@ -53281,15 +50104,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.765,
-    "lon": -38.57472,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
     "lat": -3.80417,
@@ -53308,15 +50122,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.765,
-    "lon": -38.57472,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.80417,
@@ -53330,15 +50135,6 @@
     "municipio": "Fortaleza",
     "lat": -3.78833,
     "lon": -38.4825,
-    "data": "19/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.765,
-    "lon": -38.57472,
     "data": "19/12/2014",
     "nova": false
   },
@@ -53555,15 +50351,6 @@
     "municipio": "Fortaleza",
     "lat": -3.809841,
     "lon": -38.556702,
-    "data": "20/03/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.775833,
-    "lon": -38.561944,
     "data": "20/03/2025",
     "nova": false
   },
@@ -53805,15 +50592,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.749611,
-    "lon": -38.491333,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.73667,
     "lon": -38.48861,
     "data": "20/04/2009",
@@ -53832,15 +50610,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.749611,
-    "lon": -38.491333,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.73667,
     "lon": -38.48861,
     "data": "20/04/2009",
@@ -53859,15 +50628,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.749611,
-    "lon": -38.491333,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.73667,
     "lon": -38.48861,
     "data": "20/04/2009",
@@ -53879,15 +50639,6 @@
     "municipio": "Fortaleza",
     "lat": -3.722194,
     "lon": -38.535972,
-    "data": "20/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.749611,
-    "lon": -38.491333,
     "data": "20/04/2009",
     "nova": false
   },
@@ -54479,15 +51230,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Choró",
-    "lat": -4.84417,
-    "lon": -39.135,
-    "data": "20/04/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Moraújo",
     "lat": -3.46694,
     "lon": -40.67889,
@@ -54828,24 +51570,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Massapê",
-    "lat": -3.521888,
-    "lon": -40.342944,
-    "data": "20/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Massapê",
-    "lat": -3.521888,
-    "lon": -40.342944,
-    "data": "20/06/2023",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Itapajé",
@@ -54959,6 +51683,15 @@
     "municipio": "Bela Cruz",
     "lat": -3.05596,
     "lon": -40.17016,
+    "data": "20/07/2021",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Ipueiras",
+    "lat": -4.5425,
+    "lon": -40.72139,
     "data": "20/07/2021",
     "nova": false
   },
@@ -57341,216 +54074,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Aquiraz",
-    "lat": -4.04722,
-    "lon": -38.50694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Aquiraz",
-    "lat": -3.95861,
-    "lon": -38.36778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Aquiraz",
-    "lat": -3.94694,
-    "lon": -38.3,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Aquiraz",
-    "lat": -3.9025,
-    "lon": -38.3875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aquiraz",
-    "lat": -3.95861,
-    "lon": -38.36778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aquiraz",
-    "lat": -3.94694,
-    "lon": -38.3,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aquiraz",
-    "lat": -3.9025,
-    "lon": -38.3875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aquiraz",
-    "lat": -3.9025,
-    "lon": -38.34861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Aquiraz",
-    "lat": -3.9025,
-    "lon": -38.3875,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Aquiraz",
-    "lat": -3.85389,
-    "lon": -38.39389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Aracati",
-    "lat": -4.56528,
-    "lon": -37.77139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Aracati",
-    "lat": -4.55056,
-    "lon": -37.67583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Aracati",
-    "lat": -4.52556,
-    "lon": -37.70222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aracati",
-    "lat": -4.56528,
-    "lon": -37.77139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aracati",
-    "lat": -4.55056,
-    "lon": -37.67583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Aracati",
-    "lat": -4.52556,
-    "lon": -37.70222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Aracati",
-    "lat": -4.56528,
-    "lon": -37.77139,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Aracati",
-    "lat": -4.55056,
-    "lon": -37.67583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Aracati",
-    "lat": -4.52556,
-    "lon": -37.70222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Barbalha",
-    "lat": -7.28333,
-    "lon": -39.31972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barbalha",
-    "lat": -7.28333,
-    "lon": -39.31972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Beberibe",
-    "lat": -4.22028,
-    "lon": -38.04639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Beberibe",
     "lat": -4.21,
     "lon": -38.21667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Beberibe",
-    "lat": -4.18639,
-    "lon": -38.07806,
     "data": "21/06/2002",
     "nova": false
   },
@@ -57566,63 +54092,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Beberibe",
-    "lat": -4.15333,
-    "lon": -38.11472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cascavel",
-    "lat": -4.13139,
-    "lon": -38.24389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Cascavel",
-    "lat": -4.03917,
-    "lon": -38.20028,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Cascavel",
-    "lat": -4.13139,
-    "lon": -38.24389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cascavel",
-    "lat": -4.13139,
-    "lon": -38.24389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Caucaia",
     "lat": -3.7975,
     "lon": -38.64833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.76611,
-    "lon": -38.63389,
     "data": "21/06/2002",
     "nova": false
   },
@@ -57648,53 +54120,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Caucaia",
-    "lat": -3.73028,
-    "lon": -38.69194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.69444,
-    "lon": -38.6225,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.68056,
-    "lon": -38.66056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
     "lat": -3.6725,
     "lon": -38.7325,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Caucaia",
-    "lat": -3.65083,
-    "lon": -38.69333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.76611,
-    "lon": -38.63389,
     "data": "21/06/2002",
     "nova": false
   },
@@ -57711,53 +54138,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Caucaia",
-    "lat": -3.73028,
-    "lon": -38.69194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.69444,
-    "lon": -38.6225,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.68056,
-    "lon": -38.66056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
     "lat": -3.6725,
     "lon": -38.7325,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.65083,
-    "lon": -38.69333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.76611,
-    "lon": -38.63389,
     "data": "21/06/2002",
     "nova": false
   },
@@ -57774,33 +54156,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Caucaia",
-    "lat": -3.73028,
-    "lon": -38.69194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.69444,
-    "lon": -38.6225,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.68056,
-    "lon": -38.66056,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
     "lat": -3.6725,
     "lon": -38.7325,
     "data": "21/06/2002",
@@ -57808,60 +54163,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.65083,
-    "lon": -38.69333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Crato",
-    "lat": -7.23472,
-    "lon": -39.42861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Crato",
-    "lat": -7.23139,
-    "lon": -39.36694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Crato",
-    "lat": -7.23472,
-    "lon": -39.42861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Crato",
-    "lat": -7.23139,
-    "lon": -39.36694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Eusébio",
-    "lat": -3.92194,
-    "lon": -38.45333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Eusébio",
     "lat": -3.89333,
@@ -57871,64 +54172,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Eusébio",
-    "lat": -3.86528,
-    "lon": -38.45861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Eusébio",
-    "lat": -3.81611,
-    "lon": -38.43278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Eusébio",
-    "lat": -3.92194,
-    "lon": -38.45333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Eusébio",
     "lat": -3.89333,
     "lon": -38.5025,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Eusébio",
-    "lat": -3.86528,
-    "lon": -38.45861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Eusébio",
-    "lat": -3.81611,
-    "lon": -38.43278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.85194,
-    "lon": -38.55194,
     "data": "21/06/2002",
     "nova": false
   },
@@ -57981,42 +54228,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.80556,
-    "lon": -38.41444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.80222,
-    "lon": -38.59611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.80111,
-    "lon": -38.55222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.79528,
-    "lon": -38.48833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.79444,
     "lon": -38.50028,
     "data": "21/06/2002",
@@ -58026,71 +54237,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.79222,
-    "lon": -38.61722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.78444,
-    "lon": -38.56667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.78361,
-    "lon": -38.52278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.77472,
     "lon": -38.47972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76861,
-    "lon": -38.53694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76583,
-    "lon": -38.44083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76222,
-    "lon": -38.51833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76167,
-    "lon": -38.54778,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58116,24 +54264,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.75722,
-    "lon": -38.48806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.75333,
-    "lon": -38.59694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.75333,
     "lon": -38.51806,
     "data": "21/06/2002",
@@ -58152,24 +54282,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.75083,
-    "lon": -38.4775,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.75056,
-    "lon": -38.45306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.74889,
     "lon": -38.49889,
     "data": "21/06/2002",
@@ -58179,53 +54291,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.74806,
-    "lon": -38.51444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.74639,
     "lon": -38.52278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74611,
-    "lon": -38.48972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74583,
-    "lon": -38.50667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74444,
-    "lon": -38.53417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74278,
-    "lon": -38.49472,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58251,35 +54318,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.74028,
-    "lon": -38.58667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74,
-    "lon": -38.52583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.73944,
     "lon": -38.50278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73917,
-    "lon": -38.56167,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58305,44 +54345,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.73528,
-    "lon": -38.56639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73417,
-    "lon": -38.47417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.73333,
     "lon": -38.48861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73306,
-    "lon": -38.49861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73306,
-    "lon": -38.49778,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58359,80 +54363,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.51806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.48111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73139,
-    "lon": -38.51194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73028,
-    "lon": -38.50306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.72972,
     "lon": -38.49111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72722,
-    "lon": -38.53556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72694,
-    "lon": -38.50667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72444,
-    "lon": -38.55583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72444,
-    "lon": -38.5125,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58460,60 +54392,6 @@
     "municipio": "Fortaleza",
     "lat": -3.72083,
     "lon": -38.53111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.71917,
-    "lon": -38.46611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.71806,
-    "lon": -38.59389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.70944,
-    "lon": -38.5675,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.70861,
-    "lon": -38.59556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.70389,
-    "lon": -38.58111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.85194,
-    "lon": -38.55194,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58566,33 +54444,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.80222,
-    "lon": -38.59611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.80111,
-    "lon": -38.55222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.79528,
-    "lon": -38.48833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.79444,
     "lon": -38.50028,
     "data": "21/06/2002",
@@ -58602,71 +54453,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.79222,
-    "lon": -38.61722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.78444,
-    "lon": -38.56667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.78361,
-    "lon": -38.52278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.77472,
     "lon": -38.47972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76861,
-    "lon": -38.53694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76583,
-    "lon": -38.44083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76222,
-    "lon": -38.51833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76167,
-    "lon": -38.54778,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58692,24 +54480,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.75722,
-    "lon": -38.48806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.75333,
-    "lon": -38.59694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.75333,
     "lon": -38.51806,
     "data": "21/06/2002",
@@ -58728,35 +54498,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.75083,
-    "lon": -38.4775,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.75056,
-    "lon": -38.45306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.74889,
     "lon": -38.49889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74806,
-    "lon": -38.51444,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58773,42 +54516,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.74611,
-    "lon": -38.48972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74583,
-    "lon": -38.50667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74444,
-    "lon": -38.53417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74278,
-    "lon": -38.49472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.74194,
     "lon": -38.51194,
     "data": "21/06/2002",
@@ -58818,35 +54525,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.74028,
-    "lon": -38.58667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74,
-    "lon": -38.52583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.73944,
     "lon": -38.50278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73917,
-    "lon": -38.56167,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58872,35 +54552,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.73528,
-    "lon": -38.56639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73417,
-    "lon": -38.47417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.73333,
     "lon": -38.48861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73306,
-    "lon": -38.49861,
     "data": "21/06/2002",
     "nova": false
   },
@@ -58917,80 +54570,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.51806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.48111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73139,
-    "lon": -38.51194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73028,
-    "lon": -38.50306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.72972,
     "lon": -38.49111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72722,
-    "lon": -38.53556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72694,
-    "lon": -38.50667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72444,
-    "lon": -38.55583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72444,
-    "lon": -38.5125,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59018,60 +54599,6 @@
     "municipio": "Fortaleza",
     "lat": -3.72083,
     "lon": -38.53111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.71917,
-    "lon": -38.46611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.71806,
-    "lon": -38.59389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.70944,
-    "lon": -38.5675,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.70861,
-    "lon": -38.59556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.70389,
-    "lon": -38.58111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.85194,
-    "lon": -38.55194,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59124,42 +54651,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.80556,
-    "lon": -38.41444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.80222,
-    "lon": -38.59611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.80111,
-    "lon": -38.55222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.79528,
-    "lon": -38.48833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.79444,
     "lon": -38.50028,
     "data": "21/06/2002",
@@ -59169,80 +54660,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.79222,
-    "lon": -38.61722,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.78444,
-    "lon": -38.56667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.78361,
-    "lon": -38.52278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.77778,
-    "lon": -38.55639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.77472,
     "lon": -38.47972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76861,
-    "lon": -38.53694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76583,
-    "lon": -38.44083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76222,
-    "lon": -38.51833,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76167,
-    "lon": -38.54778,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59268,24 +54687,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.75722,
-    "lon": -38.48806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.75333,
-    "lon": -38.59694,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.75333,
     "lon": -38.51806,
     "data": "21/06/2002",
@@ -59304,35 +54705,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.75083,
-    "lon": -38.4775,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.75056,
-    "lon": -38.45306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.74889,
     "lon": -38.49889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74806,
-    "lon": -38.51444,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59349,42 +54723,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.74611,
-    "lon": -38.48972,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74583,
-    "lon": -38.50667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74444,
-    "lon": -38.53417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74278,
-    "lon": -38.49472,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.74194,
     "lon": -38.51194,
     "data": "21/06/2002",
@@ -59394,35 +54732,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.74028,
-    "lon": -38.58667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74,
-    "lon": -38.52583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.73944,
     "lon": -38.50278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73917,
-    "lon": -38.56167,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59448,44 +54759,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.73528,
-    "lon": -38.56639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73417,
-    "lon": -38.47417,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.73333,
     "lon": -38.48861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73306,
-    "lon": -38.49861,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73306,
-    "lon": -38.49778,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59502,80 +54777,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.51806,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73167,
-    "lon": -38.48111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73139,
-    "lon": -38.51194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73028,
-    "lon": -38.50306,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.72972,
     "lon": -38.49111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72722,
-    "lon": -38.53556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72694,
-    "lon": -38.50667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72444,
-    "lon": -38.55583,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72444,
-    "lon": -38.5125,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59603,51 +54806,6 @@
     "municipio": "Fortaleza",
     "lat": -3.72083,
     "lon": -38.53111,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.71917,
-    "lon": -38.46611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.71806,
-    "lon": -38.59389,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.70944,
-    "lon": -38.5675,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.70861,
-    "lon": -38.59556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.70389,
-    "lon": -38.58111,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59672,69 +54830,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Itaitinga",
-    "lat": -3.9275,
-    "lon": -38.50889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itaitinga",
-    "lat": -3.9275,
-    "lon": -38.50889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.24083,
-    "lon": -39.32444,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.23889,
-    "lon": -39.30278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.22333,
-    "lon": -39.295,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.21639,
-    "lon": -39.31556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.20194,
-    "lon": -39.27639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
     "municipio": "Juazeiro do Norte",
     "lat": -7.24083,
     "lon": -39.32444,
@@ -59745,215 +54840,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Juazeiro do Norte",
-    "lat": -7.23889,
-    "lon": -39.30278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.22333,
-    "lon": -39.295,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.21639,
-    "lon": -39.31556,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.20194,
-    "lon": -39.27639,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.23889,
-    "lon": -39.30278,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.87306,
-    "lon": -38.59333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.86083,
-    "lon": -38.63361,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.85472,
-    "lon": -38.65194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maracanaú",
-    "lat": -3.87472,
-    "lon": -38.61528,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maracanaú",
-    "lat": -3.87306,
-    "lon": -38.59333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maracanaú",
-    "lat": -3.86083,
-    "lon": -38.63361,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maracanaú",
-    "lat": -3.85472,
-    "lon": -38.65194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maracanaú",
-    "lat": -3.87306,
-    "lon": -38.59333,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maracanaú",
-    "lat": -3.85472,
-    "lon": -38.65194,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maranguape",
-    "lat": -3.91778,
-    "lon": -38.68889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maranguape",
-    "lat": -3.87306,
-    "lon": -38.67,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maranguape",
-    "lat": -3.91778,
-    "lon": -38.68889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maranguape",
-    "lat": -3.87306,
-    "lon": -38.67,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maranguape",
-    "lat": -3.91778,
-    "lon": -38.68889,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maranguape",
-    "lat": -3.87306,
-    "lon": -38.67,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pacajus",
-    "lat": -4.17277778,
-    "lon": -38.46472222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pacajus",
-    "lat": -4.17277778,
-    "lon": -38.46472222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pacajus",
-    "lat": -4.17277778,
-    "lon": -38.46472222,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pacajus",
-    "lat": -4.14388889,
-    "lon": -38.47972222,
+    "lat": -7.24083,
+    "lon": -39.32444,
     "data": "21/06/2002",
     "nova": false
   },
@@ -59969,33 +54857,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Pacatuba",
-    "lat": -3.89444,
-    "lon": -38.60667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pacatuba",
-    "lat": -3.89444,
-    "lon": -38.60667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Paracuru",
-    "lat": -3.41056,
-    "lon": -39.02667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Pindoretama",
     "lat": -4.05167,
     "lon": -38.30111,
@@ -60005,42 +54866,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Quixadá",
-    "lat": -4.97111,
-    "lon": -39.01611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Quixadá",
-    "lat": -4.97111,
-    "lon": -39.01611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Quixadá",
-    "lat": -4.97111,
-    "lon": -39.01611,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Sobral",
-    "lat": -3.7075,
-    "lon": -40.33667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Sobral",
     "lat": -3.67639,
     "lon": -40.36083,
@@ -60051,26 +54876,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Sobral",
-    "lat": -3.7075,
-    "lon": -40.33667,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Sobral",
     "lat": -3.67639,
     "lon": -40.36083,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Sobral",
-    "lat": -3.7075,
-    "lon": -40.33667,
     "data": "21/06/2002",
     "nova": false
   },
@@ -60089,15 +54896,6 @@
     "municipio": "São Gonçalo do Amarante",
     "lat": -3.60722,
     "lon": -38.96778,
-    "data": "21/06/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Gonçalo do Amarante",
-    "lat": -3.54944,
-    "lon": -38.82222,
     "data": "21/06/2002",
     "nova": false
   },
@@ -63280,28 +58078,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.25861,
-    "lon": -39.32472,
-    "data": "22/06/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Juazeiro do Norte",
     "lat": -7.1425,
     "lon": -39.3125,
-    "data": "22/06/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.25861,
-    "lon": -39.32472,
     "data": "22/06/2016",
     "nova": false
   },
@@ -63653,15 +58433,6 @@
     "municipio": "Paraipaba",
     "lat": -3.360061,
     "lon": -39.204419,
-    "data": "22/06/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Parambu",
-    "lat": -6.28889,
-    "lon": -40.58139,
     "data": "22/06/2016",
     "nova": false
   },
@@ -65387,15 +60158,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Abaiara",
-    "lat": -7.36194,
-    "lon": -39.05056,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Catarina",
     "lat": -6.13444,
     "lon": -39.87778,
@@ -65405,81 +60167,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Coreaú",
-    "lat": -3.55,
-    "lon": -40.65639,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Groaíras",
     "lat": -3.91444,
     "lon": -40.38222,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jati",
-    "lat": -7.6875,
-    "lon": -39.00611,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jucás",
-    "lat": -6.52861,
-    "lon": -39.52333,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Martinópole",
-    "lat": -3.22306,
-    "lon": -40.69611,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Penaforte",
-    "lat": -7.83,
-    "lon": -39.07278,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Piquet Carneiro",
-    "lat": -5.80556,
-    "lon": -39.41889,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Quixeré",
-    "lat": -5.07222,
-    "lon": -37.98806,
-    "data": "23/06/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Umari",
-    "lat": -6.645,
-    "lon": -38.70083,
     "data": "23/06/2009",
     "nova": false
   },
@@ -65908,33 +60598,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73611111,
-    "lon": -38.49666667,
-    "data": "23/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73611111,
-    "lon": -38.49666667,
-    "data": "23/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73611111,
-    "lon": -38.49666667,
-    "data": "23/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.828333,
@@ -66026,24 +60689,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Acarape",
-    "lat": -4.22028,
-    "lon": -38.70583,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Acarape",
-    "lat": -4.22028,
-    "lon": -38.70583,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Aquiraz",
     "lat": -3.94889,
     "lon": -38.34361,
@@ -66056,24 +60701,6 @@
     "municipio": "Canindé",
     "lat": -4.34556,
     "lon": -39.31056,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Eusébio",
-    "lat": -3.87722,
-    "lon": -38.46083,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Eusébio",
-    "lat": -3.87722,
-    "lon": -38.46083,
     "data": "23/10/2012",
     "nova": false
   },
@@ -66225,15 +60852,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maracanaú",
-    "lat": -3.87917,
-    "lon": -38.62444,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
     "lat": -3.86306,
     "lon": -38.58472,
     "data": "23/10/2012",
@@ -66270,35 +60888,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Maranguape",
-    "lat": -3.905,
-    "lon": -38.68389,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maranguape",
     "lat": -3.88083,
     "lon": -38.67639,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maranguape",
-    "lat": -3.905,
-    "lon": -38.68389,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maranguape",
-    "lat": -3.905,
-    "lon": -38.68389,
     "data": "23/10/2012",
     "nova": false
   },
@@ -66308,42 +60899,6 @@
     "municipio": "Pacatuba",
     "lat": -3.89333,
     "lon": -38.61806,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Penaforte",
-    "lat": -7.82694,
-    "lon": -39.08583,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "São Benedito",
-    "lat": -4.0425,
-    "lon": -40.865,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "São Benedito",
-    "lat": -4.0425,
-    "lon": -40.865,
-    "data": "23/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "São Benedito",
-    "lat": -4.0425,
-    "lon": -40.865,
     "data": "23/10/2012",
     "nova": false
   },
@@ -66938,15 +61493,6 @@
     "municipio": "Fortaleza",
     "lat": -3.76083,
     "lon": -38.48,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74944,
-    "lon": -38.49111,
     "data": "23/11/2015",
     "nova": false
   },
@@ -66992,15 +61538,6 @@
     "municipio": "Fortaleza",
     "lat": -3.76083,
     "lon": -38.48,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74944,
-    "lon": -38.49111,
     "data": "23/11/2015",
     "nova": false
   },
@@ -67055,15 +61592,6 @@
     "municipio": "Fortaleza",
     "lat": -3.76083,
     "lon": -38.48,
-    "data": "23/11/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74944,
-    "lon": -38.49111,
     "data": "23/11/2015",
     "nova": false
   },
@@ -75908,15 +70436,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Crateús",
-    "lat": -5.18361,
-    "lon": -40.67,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Guaramiranga",
     "lat": -4.25917,
     "lon": -38.93306,
@@ -75944,63 +70463,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Icó",
-    "lat": -6.40556,
-    "lon": -38.86222,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Itapipoca",
     "lat": -3.5125,
     "lon": -39.54722,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Jijoca de Jericoacoara",
-    "lat": -2.79444,
-    "lon": -40.51528,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Limoeiro do Norte",
-    "lat": -5.14639,
-    "lon": -38.09722,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Quixeramobim",
-    "lat": -5.19528,
-    "lon": -39.29028,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Russas",
-    "lat": -4.93583,
-    "lon": -37.97028,
-    "data": "26/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Tianguá",
-    "lat": -3.725,
-    "lon": -40.98972,
     "data": "26/12/2002",
     "nova": false
   },
@@ -77392,33 +71857,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72639,
-    "lon": -38.56667,
-    "data": "27/05/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72639,
-    "lon": -38.56667,
-    "data": "27/05/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72639,
-    "lon": -38.56667,
-    "data": "27/05/2020",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.776507,
@@ -78796,24 +73234,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.75444,
-    "lon": -38.46833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74306,
-    "lon": -38.55444,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
     "lat": -3.83167,
@@ -78827,24 +73247,6 @@
     "municipio": "Fortaleza",
     "lat": -3.76278,
     "lon": -38.59306,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.75444,
-    "lon": -38.46833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74306,
-    "lon": -38.55444,
     "data": "27/12/2012",
     "nova": false
   },
@@ -78895,64 +73297,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.75444,
-    "lon": -38.46833,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74306,
-    "lon": -38.55444,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Guaraciaba do Norte",
     "lat": -4.16306,
     "lon": -40.75083,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.83528,
-    "lon": -38.60361,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maracanaú",
-    "lat": -3.83528,
-    "lon": -38.60361,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pacatuba",
-    "lat": -3.915,
-    "lon": -38.60556,
-    "data": "27/12/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pacatuba",
-    "lat": -3.915,
-    "lon": -38.60556,
     "data": "27/12/2012",
     "nova": false
   },
@@ -82377,42 +76725,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Crato",
-    "lat": -7.25806,
-    "lon": -39.42944,
-    "data": "29/01/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Crato",
-    "lat": -7.2275,
-    "lon": -39.41833,
-    "data": "29/01/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Crato",
-    "lat": -7.25806,
-    "lon": -39.42944,
-    "data": "29/01/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Crato",
-    "lat": -7.2275,
-    "lon": -39.41833,
-    "data": "29/01/2008",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Icapuí",
@@ -82946,90 +77258,9 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Brejo Santo",
-    "lat": -7.49083,
-    "lon": -38.98417,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.86583,
-    "lon": -38.50583,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.84167,
-    "lon": -38.50083,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.825,
-    "lon": -38.57972,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.81333,
-    "lon": -38.55972,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.78389,
-    "lon": -38.58444,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.78278,
-    "lon": -38.48639,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Fortaleza",
     "lat": -3.775,
     "lon": -38.58194,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.77472,
-    "lon": -38.56917,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.76278,
-    "lon": -38.54056,
     "data": "29/06/2005",
     "nova": false
   },
@@ -83046,125 +77277,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.74639,
-    "lon": -38.56083,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.74333,
-    "lon": -38.59278,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73694,
-    "lon": -38.52833,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.73583,
-    "lon": -38.5125,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.73556,
     "lon": -38.57056,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.72028,
-    "lon": -38.60222,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.71167,
-    "lon": -38.58306,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.70611,
-    "lon": -38.56222,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.86583,
-    "lon": -38.50583,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.84167,
-    "lon": -38.50083,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.825,
-    "lon": -38.57972,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.81333,
-    "lon": -38.55972,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.78389,
-    "lon": -38.58444,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.78278,
-    "lon": -38.48639,
     "data": "29/06/2005",
     "nova": false
   },
@@ -83181,24 +77295,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.77472,
-    "lon": -38.56917,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.76278,
-    "lon": -38.54056,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.75361,
     "lon": -38.58222,
     "data": "29/06/2005",
@@ -83208,107 +77304,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.74639,
-    "lon": -38.56083,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.74333,
-    "lon": -38.59278,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.73583,
-    "lon": -38.5125,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.73556,
     "lon": -38.57056,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.72028,
-    "lon": -38.60222,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.71167,
-    "lon": -38.58306,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.70611,
-    "lon": -38.56222,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.86583,
-    "lon": -38.50583,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.84167,
-    "lon": -38.50083,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.825,
-    "lon": -38.57972,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.81333,
-    "lon": -38.55972,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.78278,
-    "lon": -38.48639,
     "data": "29/06/2005",
     "nova": false
   },
@@ -83325,24 +77322,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.77472,
-    "lon": -38.56917,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.76278,
-    "lon": -38.54056,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.75361,
     "lon": -38.58222,
     "data": "29/06/2005",
@@ -83352,71 +77331,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.74639,
-    "lon": -38.56083,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.74333,
-    "lon": -38.59278,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73694,
-    "lon": -38.52833,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.73583,
-    "lon": -38.5125,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.73556,
     "lon": -38.57056,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.72028,
-    "lon": -38.60222,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.71167,
-    "lon": -38.58306,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.70611,
-    "lon": -38.56222,
     "data": "29/06/2005",
     "nova": false
   },
@@ -83426,51 +77342,6 @@
     "municipio": "Juazeiro do Norte",
     "lat": -7.22111,
     "lon": -39.33417,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maracanaú",
-    "lat": -3.85889,
-    "lon": -38.57944,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Maranguape",
-    "lat": -3.98833,
-    "lon": -38.72444,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maranguape",
-    "lat": -3.98833,
-    "lon": -38.72444,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Maranguape",
-    "lat": -3.98833,
-    "lon": -38.72444,
-    "data": "29/06/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Missão Velha",
-    "lat": -7.24889,
-    "lon": -39.13333,
     "data": "29/06/2005",
     "nova": false
   },
@@ -89281,6 +83152,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santa Quitéria",
+    "lat": -4.34306,
+    "lon": -40.15083,
+    "data": "30/09/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Santa Quitéria",
     "lat": -4.34306,
@@ -89555,15 +83435,6 @@
     "municipio": "Varjota",
     "lat": -4.20972,
     "lon": -40.55,
-    "data": "30/09/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Viçosa do Ceará",
-    "lat": -3.66111,
-    "lon": -41.06611,
     "data": "30/09/2015",
     "nova": false
   },

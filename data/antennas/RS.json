@@ -5142,15 +5142,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Porto Alegre",
-    "lat": -30.04972,
-    "lon": -51.22917,
-    "data": "02/01/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Alegre",
     "lat": -30.02933,
     "lon": -51.2285,
     "data": "02/01/2006",
@@ -5160,26 +5151,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Porto Alegre",
-    "lat": -30.04972,
-    "lon": -51.22917,
-    "data": "02/01/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Alegre",
     "lat": -30.02933,
     "lon": -51.2285,
-    "data": "02/01/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Porto Alegre",
-    "lat": -30.04972,
-    "lon": -51.22917,
     "data": "02/01/2006",
     "nova": false
   },
@@ -6080,15 +6053,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.01167,
     "lon": -51.16917,
-    "data": "02/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Alegre",
-    "lat": -30.00778,
-    "lon": -51.16,
     "data": "02/04/2014",
     "nova": false
   },
@@ -12403,19 +12367,19 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
+    "tecnologia": "2G",
     "municipio": "Porto Alegre",
     "lat": -30.03889,
-    "lon": -51.21472,
+    "lon": -51.21389,
     "data": "04/01/2001",
     "nova": false
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
+    "tecnologia": "3G",
     "municipio": "Porto Alegre",
     "lat": -30.03889,
-    "lon": -51.21389,
+    "lon": -51.21472,
     "data": "04/01/2001",
     "nova": false
   },
@@ -17874,24 +17838,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Rio Grande",
-    "lat": -32.17667,
-    "lon": -52.15222,
-    "data": "05/06/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Rio Grande",
-    "lat": -32.17667,
-    "lon": -52.15222,
-    "data": "05/06/2018",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Carlos Barbosa",
@@ -21844,15 +21790,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Rio Grande",
-    "lat": -32.03217,
-    "lon": -52.10605,
-    "data": "05/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Rio Grande",
     "lat": -32.09639,
@@ -21875,15 +21812,6 @@
     "municipio": "Rio Grande",
     "lat": -32.05943,
     "lon": -52.14528,
-    "data": "05/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Rio Grande",
-    "lat": -32.03217,
-    "lon": -52.10605,
     "data": "05/10/1999",
     "nova": false
   },
@@ -21920,15 +21848,6 @@
     "municipio": "Rio Grande",
     "lat": -32.05943,
     "lon": -52.14528,
-    "data": "05/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Rio Grande",
-    "lat": -32.03217,
-    "lon": -52.10605,
     "data": "05/10/1999",
     "nova": false
   },
@@ -21965,15 +21884,6 @@
     "municipio": "Rio Grande",
     "lat": -32.05943,
     "lon": -52.14528,
-    "data": "05/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Rio Grande",
-    "lat": -32.03217,
-    "lon": -52.10605,
     "data": "05/10/1999",
     "nova": false
   },
@@ -28387,33 +28297,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caxias do Sul",
-    "lat": -29.19611,
-    "lon": -51.16639,
-    "data": "06/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Erechim",
-    "lat": -27.64861,
-    "lon": -52.28278,
-    "data": "06/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Erechim",
-    "lat": -27.64861,
-    "lon": -52.28278,
-    "data": "06/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Imbé",
     "lat": -29.94611,
@@ -30507,15 +30390,6 @@
     "lat": -29.695,
     "lon": -54.678881,
     "data": "06/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Cachoeirinha",
-    "lat": -29.91028,
-    "lon": -51.06944,
-    "data": "06/08/2015",
     "nova": false
   },
   {
@@ -32619,15 +32493,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Porto Alegre",
-    "lat": -30.03682,
-    "lon": -51.22772,
-    "data": "06/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Alegre",
     "lat": -29.96778,
     "lon": -51.13722,
     "data": "06/09/2000",
@@ -32639,15 +32504,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.09297,
     "lon": -51.12937,
-    "data": "06/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Alegre",
-    "lat": -30.03682,
-    "lon": -51.22772,
     "data": "06/09/2000",
     "nova": false
   },
@@ -32675,15 +32531,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.06611,
     "lon": -51.23806,
-    "data": "06/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Porto Alegre",
-    "lat": -30.03682,
-    "lon": -51.22772,
     "data": "06/09/2000",
     "nova": false
   },
@@ -32720,15 +32567,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.06611,
     "lon": -51.23806,
-    "data": "06/09/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Porto Alegre",
-    "lat": -30.03682,
-    "lon": -51.22772,
     "data": "06/09/2000",
     "nova": false
   },
@@ -41023,15 +40861,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santa Maria",
-    "lat": -29.6416,
-    "lon": -53.93134,
-    "data": "08/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Santa Maria",
     "lat": -29.70711,
@@ -43952,15 +43781,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.04222,
     "lon": -51.14611,
-    "data": "08/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Alegre",
-    "lat": -30.03889,
-    "lon": -51.21389,
     "data": "08/11/1999",
     "nova": false
   },
@@ -52974,33 +52794,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Alegre",
-    "lat": -30.0204,
-    "lon": -51.162419,
-    "data": "09/09/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Porto Alegre",
-    "lat": -30.0204,
-    "lon": -51.162419,
-    "data": "09/09/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Porto Alegre",
-    "lat": -30.0204,
-    "lon": -51.162419,
-    "data": "09/09/2024",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Sant'Ana do Livramento",
@@ -58384,15 +58177,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Estação",
-    "lat": -27.91361,
-    "lon": -52.2625,
-    "data": "10/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Fagundes Varela",
     "lat": -28.878881,
@@ -59712,15 +59496,6 @@
     "lat": -30.18233,
     "lon": -51.18964,
     "data": "10/10/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Arroio do Sal",
-    "lat": -29.52381,
-    "lon": -49.87504,
-    "data": "10/10/2024",
     "nova": false
   },
   {
@@ -61368,15 +61143,6 @@
     "lat": -29.17556,
     "lon": -51.23917,
     "data": "11/02/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Caxias do Sul",
-    "lat": -29.165,
-    "lon": -51.18,
-    "data": "11/03/2020",
     "nova": false
   },
   {
@@ -68166,15 +67932,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Torres",
-    "lat": -29.34806,
-    "lon": -49.73861,
-    "data": "13/01/2015",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Arroio do Sal",
@@ -69332,15 +69089,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.11579,
     "lon": -51.17877,
-    "data": "13/03/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Alegre",
-    "lat": -30.07278,
-    "lon": -51.24139,
     "data": "13/03/2014",
     "nova": false
   },
@@ -80174,15 +79922,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Canoas",
-    "lat": -29.930761,
-    "lon": -51.195811,
-    "data": "16/02/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Ubiretama",
     "lat": -28.044111,
     "lon": -54.68425,
@@ -88899,7 +88638,7 @@
     "lat": -30.0748,
     "lon": -51.1877,
     "data": "17/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -88908,7 +88647,7 @@
     "lat": -30.0748,
     "lon": -51.1877,
     "data": "17/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -98250,7 +97989,7 @@
     "lat": -30.1217,
     "lon": -51.10292,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -98259,7 +97998,7 @@
     "lat": -30.1217,
     "lon": -51.10292,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -98268,7 +98007,7 @@
     "lat": -27.86676,
     "lon": -54.46492,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -113959,15 +113698,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Alegre",
-    "lat": -30.04444,
-    "lon": -51.23333,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Porto Alegre",
     "lat": -30.11222,
@@ -113990,15 +113720,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.04917,
     "lon": -51.19917,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Alegre",
-    "lat": -30.04444,
-    "lon": -51.23333,
     "data": "22/05/2014",
     "nova": false
   },
@@ -114071,15 +113792,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.04917,
     "lon": -51.19917,
-    "data": "22/05/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Porto Alegre",
-    "lat": -30.04444,
-    "lon": -51.23333,
     "data": "22/05/2014",
     "nova": false
   },
@@ -118389,15 +118101,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Porto Alegre",
-    "lat": -30.03889,
-    "lon": -51.21417,
-    "data": "23/02/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Porto Alegre",
     "lat": -30.03056,
     "lon": -51.23139,
     "data": "23/02/2007",
@@ -118416,15 +118119,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Porto Alegre",
-    "lat": -30.03889,
-    "lon": -51.21417,
-    "data": "23/02/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Porto Alegre",
     "lat": -30.03056,
     "lon": -51.23139,
     "data": "23/02/2007",
@@ -118436,15 +118130,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.20398,
     "lon": -51.11465,
-    "data": "23/02/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Porto Alegre",
-    "lat": -30.03889,
-    "lon": -51.21417,
     "data": "23/02/2007",
     "nova": false
   },
@@ -122216,15 +121901,6 @@
     "municipio": "Porto Alegre",
     "lat": -30.0812,
     "lon": -51.2104,
-    "data": "23/04/2026",
-    "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Rio Pardo",
-    "lat": -29.871389,
-    "lon": -52.387464,
     "data": "23/04/2026",
     "nova": true
   },
@@ -133957,15 +133633,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Imbé",
-    "lat": -29.895761,
-    "lon": -50.088061,
-    "data": "26/07/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Bagé",
     "lat": -31.32583,
@@ -143118,15 +142785,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Novo Hamburgo",
-    "lat": -29.7385,
-    "lon": -51.13422,
-    "data": "28/09/2023",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Restinga Sêca",
@@ -151853,15 +151511,6 @@
     "municipio": "Rio Grande",
     "lat": -32.06444,
     "lon": -52.16972,
-    "data": "30/06/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Rio Grande",
-    "lat": -32.05944,
-    "lon": -52.145,
     "data": "30/06/2016",
     "nova": false
   },

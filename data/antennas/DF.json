@@ -208,37 +208,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.77639,
-    "lon": -47.91194,
-    "data": "01/04/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Brasília",
     "lat": -15.900119,
     "lon": -47.760611,
-    "data": "01/04/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.825167,
-    "lon": -47.873944,
-    "data": "01/04/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.776472,
-    "lon": -47.912139,
     "data": "01/04/2019",
     "nova": false
   },
@@ -262,46 +235,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.825167,
-    "lon": -47.873944,
-    "data": "01/04/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.776472,
-    "lon": -47.912139,
-    "data": "01/04/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.77639,
-    "lon": -47.91194,
-    "data": "01/04/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Brasília",
     "lat": -15.900119,
     "lon": -47.760611,
-    "data": "01/04/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.825167,
-    "lon": -47.873944,
     "data": "01/04/2019",
     "nova": false
   },
@@ -383,15 +320,6 @@
     "municipio": "Brasília",
     "lat": -15.796139,
     "lon": -47.911694,
-    "data": "01/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.85694,
-    "lon": -47.93361,
     "data": "01/07/2014",
     "nova": false
   },
@@ -455,15 +383,6 @@
     "municipio": "Brasília",
     "lat": -15.792583,
     "lon": -47.936306,
-    "data": "01/07/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.85694,
-    "lon": -47.93361,
     "data": "01/07/2014",
     "nova": false
   },
@@ -3252,6 +3171,78 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
+    "lat": -15.705687,
+    "lon": -47.917946,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Brasília",
+    "lat": -15.703955,
+    "lon": -47.918579,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Brasília",
+    "lat": -15.703911,
+    "lon": -47.916149,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Brasília",
+    "lat": -15.62231,
+    "lon": -47.64389,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Brasília",
+    "lat": -15.705687,
+    "lon": -47.917946,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Brasília",
+    "lat": -15.703955,
+    "lon": -47.918579,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Brasília",
+    "lat": -15.703911,
+    "lon": -47.916149,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Brasília",
+    "lat": -15.62231,
+    "lon": -47.64389,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Brasília",
     "lat": -15.798797,
     "lon": -48.135631,
     "data": "03/01/2024",
@@ -3740,15 +3731,6 @@
     "municipio": "Brasília",
     "lat": -15.79722,
     "lon": -47.88944,
-    "data": "03/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.79389,
-    "lon": -47.89167,
     "data": "03/07/2002",
     "nova": false
   },
@@ -11251,15 +11233,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.838483,
-    "lon": -48.018878,
-    "data": "06/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
     "lat": -15.92778,
@@ -11271,26 +11244,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.838483,
-    "lon": -48.018878,
-    "data": "06/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.79083,
     "lon": -47.8825,
-    "data": "06/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.838483,
-    "lon": -48.018878,
     "data": "06/08/2021",
     "nova": false
   },
@@ -15192,24 +15147,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.745058,
-    "lon": -47.909786,
-    "data": "09/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.745058,
-    "lon": -47.909786,
-    "data": "09/08/2016",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
@@ -16660,15 +16597,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.62083,
-    "lon": -47.64333,
-    "data": "10/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Brasília",
     "lat": -15.8165,
@@ -17247,26 +17175,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.842319,
-    "lon": -47.879442,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.841536,
     "lon": -47.947656,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.84111,
-    "lon": -48.04417,
     "data": "10/10/2003",
     "nova": false
   },
@@ -17303,15 +17213,6 @@
     "municipio": "Brasília",
     "lat": -15.833833,
     "lon": -48.059217,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.833667,
-    "lon": -47.955769,
     "data": "10/10/2003",
     "nova": false
   },
@@ -17679,15 +17580,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.7875,
-    "lon": -47.90917,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.78722,
     "lon": -47.82917,
     "data": "10/10/2003",
@@ -18030,26 +17922,8 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.842319,
-    "lon": -47.879442,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.841536,
     "lon": -47.947656,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.84111,
-    "lon": -48.04417,
     "data": "10/10/2003",
     "nova": false
   },
@@ -18086,15 +17960,6 @@
     "municipio": "Brasília",
     "lat": -15.833833,
     "lon": -48.059217,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.833667,
-    "lon": -47.955769,
     "data": "10/10/2003",
     "nova": false
   },
@@ -18455,15 +18320,6 @@
     "municipio": "Brasília",
     "lat": -15.790128,
     "lon": -47.875269,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.7875,
-    "lon": -47.90917,
     "data": "10/10/2003",
     "nova": false
   },
@@ -18894,24 +18750,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.842319,
-    "lon": -47.879442,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.84222,
-    "lon": -47.87917,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.841536,
     "lon": -47.947656,
     "data": "10/10/2003",
@@ -18923,15 +18761,6 @@
     "municipio": "Brasília",
     "lat": -15.84139,
     "lon": -47.9475,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.84111,
-    "lon": -48.04417,
     "data": "10/10/2003",
     "nova": false
   },
@@ -18986,15 +18815,6 @@
     "municipio": "Brasília",
     "lat": -15.833833,
     "lon": -48.059217,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.833667,
-    "lon": -47.955769,
     "data": "10/10/2003",
     "nova": false
   },
@@ -19551,15 +19371,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.7875,
-    "lon": -47.90917,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.787261,
     "lon": -47.829167,
     "data": "10/10/2003",
@@ -20012,15 +19823,6 @@
     "municipio": "Brasília",
     "lat": -15.842944,
     "lon": -47.973608,
-    "data": "10/10/2003",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.842319,
-    "lon": -47.879442,
     "data": "10/10/2003",
     "nova": false
   },
@@ -21657,15 +21459,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.78333,
-    "lon": -47.89917,
-    "data": "11/06/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.570778,
     "lon": -47.855361,
     "data": "11/06/2013",
@@ -22757,15 +22550,6 @@
     "municipio": "Brasília",
     "lat": -15.874891,
     "lon": -48.015119,
-    "data": "11/12/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.777761,
-    "lon": -47.861394,
     "data": "11/12/2025",
     "nova": false
   },
@@ -33175,15 +32959,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.8025,
-    "lon": -47.88361,
-    "data": "16/12/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
     "lat": -15.90333,
@@ -33233,15 +33008,6 @@
     "municipio": "Brasília",
     "lat": -15.82194,
     "lon": -48.05667,
-    "data": "16/12/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.8025,
-    "lon": -47.88361,
     "data": "16/12/2019",
     "nova": false
   },
@@ -33351,33 +33117,6 @@
     "lat": -15.984144,
     "lon": -48.214175,
     "data": "17/01/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.814481,
-    "lon": -47.891819,
-    "data": "17/02/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.814481,
-    "lon": -47.891819,
-    "data": "17/02/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.814481,
-    "lon": -47.891819,
-    "data": "17/02/2022",
     "nova": false
   },
   {
@@ -40482,42 +40221,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.785211,
-    "lon": -48.136014,
-    "data": "20/02/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.785211,
-    "lon": -48.136014,
-    "data": "20/02/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.785211,
-    "lon": -48.136014,
-    "data": "20/02/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.785,
-    "lon": -48.13583,
-    "data": "20/02/2004",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Brasília",
@@ -40543,33 +40246,6 @@
     "lon": -47.86822,
     "data": "20/02/2026",
     "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.82528,
-    "lon": -47.87222,
-    "data": "20/03/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.82528,
-    "lon": -47.87222,
-    "data": "20/03/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.82528,
-    "lon": -47.87222,
-    "data": "20/03/2019",
-    "nova": false
   },
   {
     "operadora": "Claro",
@@ -42087,15 +41763,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.83348,
-    "lon": -47.95527,
-    "data": "21/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.824615,
     "lon": -47.884876,
     "data": "21/02/2025",
@@ -42134,15 +41801,6 @@
     "municipio": "Brasília",
     "lat": -15.8413,
     "lon": -48.1306,
-    "data": "21/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.83348,
-    "lon": -47.95527,
     "data": "21/02/2025",
     "nova": false
   },
@@ -45491,15 +45149,6 @@
     "municipio": "Brasília",
     "lat": -16.009908,
     "lon": -48.061925,
-    "data": "22/08/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.882506,
-    "lon": -47.975417,
     "data": "22/08/2014",
     "nova": false
   },
@@ -49050,24 +48699,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.83694,
-    "lon": -48.08417,
-    "data": "24/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.83694,
-    "lon": -48.08417,
-    "data": "24/07/2015",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Brasília",
@@ -50925,15 +50556,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.89528,
-    "lon": -47.79944,
-    "data": "25/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.874142,
     "lon": -47.823692,
     "data": "25/09/2014",
@@ -50963,33 +50585,6 @@
     "municipio": "Brasília",
     "lat": -15.829711,
     "lon": -48.07825,
-    "data": "25/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.804158,
-    "lon": -48.001969,
-    "data": "25/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -16.023681,
-    "lon": -48.081494,
-    "data": "25/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.89528,
-    "lon": -47.79944,
     "data": "25/09/2014",
     "nova": false
   },
@@ -51058,15 +50653,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.804158,
-    "lon": -48.001969,
-    "data": "25/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Brasília",
     "lat": -15.874142,
@@ -51080,15 +50666,6 @@
     "municipio": "Brasília",
     "lat": -15.833272,
     "lon": -47.911786,
-    "data": "25/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.804158,
-    "lon": -48.001969,
     "data": "25/09/2014",
     "nova": false
   },
@@ -51894,15 +51471,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.62083,
-    "lon": -47.64333,
-    "data": "26/07/2019",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
@@ -52066,15 +51634,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.620833,
-    "lon": -47.643542,
-    "data": "26/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Brasília",
     "lat": -16.023742,
@@ -52232,15 +51791,6 @@
     "municipio": "Brasília",
     "lat": -15.642611,
     "lon": -47.655,
-    "data": "26/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.620833,
-    "lon": -47.643542,
     "data": "26/07/2019",
     "nova": false
   },
@@ -53123,15 +52673,6 @@
     "municipio": "Brasília",
     "lat": -15.81667,
     "lon": -47.87333,
-    "data": "26/11/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.81056,
-    "lon": -47.86861,
     "data": "26/11/2009",
     "nova": false
   },
@@ -55758,6 +55299,15 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
+    "lat": -15.83348,
+    "lon": -47.95527,
+    "data": "28/04/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Brasília",
     "lat": -15.8062,
     "lon": -48.13553,
     "data": "28/04/2025",
@@ -55778,6 +55328,15 @@
     "municipio": "Brasília",
     "lat": -15.76071,
     "lon": -47.88389,
+    "data": "28/04/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Brasília",
+    "lat": -15.83348,
+    "lon": -47.95527,
     "data": "28/04/2025",
     "nova": false
   },
@@ -57339,24 +56898,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.85,
-    "lon": -48.00667,
-    "data": "29/10/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.85,
-    "lon": -48.00667,
-    "data": "29/10/2012",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Brasília",
@@ -58332,15 +57873,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.932533,
-    "lon": -48.109823,
-    "data": "30/10/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.929192,
     "lon": -47.968489,
     "data": "30/10/2025",
@@ -58361,15 +57893,6 @@
     "municipio": "Brasília",
     "lat": -15.8689,
     "lon": -47.939703,
-    "data": "30/10/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.865195,
-    "lon": -47.879615,
     "data": "30/10/2025",
     "nova": false
   },
@@ -58584,15 +58107,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Brasília",
-    "lat": -15.932533,
-    "lon": -48.109823,
-    "data": "30/10/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
     "lat": -15.929192,
     "lon": -47.968489,
     "data": "30/10/2025",
@@ -58613,15 +58127,6 @@
     "municipio": "Brasília",
     "lat": -15.8689,
     "lon": -47.939703,
-    "data": "30/10/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.865195,
-    "lon": -47.879615,
     "data": "30/10/2025",
     "nova": false
   },

@@ -8398,6 +8398,33 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Barra",
+    "lat": -11.611327,
+    "lon": -43.378158,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Conceição do Coité",
+    "lat": -11.560697,
+    "lon": -39.285306,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Terra Nova",
+    "lat": -12.328411,
+    "lon": -38.606236,
+    "data": "03/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Buerarema",
     "lat": -14.95778,
@@ -17264,42 +17291,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Candeias",
-    "lat": -12.783194,
-    "lon": -38.49025,
-    "data": "05/12/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Candeias",
-    "lat": -12.783194,
-    "lon": -38.49025,
-    "data": "05/12/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Candeias",
-    "lat": -12.783194,
-    "lon": -38.49025,
-    "data": "05/12/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Candeias",
-    "lat": -12.783194,
-    "lon": -38.49025,
-    "data": "05/12/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Coaraci",
     "lat": -14.64167,
     "lon": -39.54667,
@@ -17969,15 +17960,6 @@
     "municipio": "Camaçari",
     "lat": -12.85955,
     "lon": -38.25673,
-    "data": "05/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Candeias",
-    "lat": -12.6901,
-    "lon": -38.46935,
     "data": "05/12/2024",
     "nova": false
   },
@@ -22068,15 +22050,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Ilhéus",
-    "lat": -14.64427,
-    "lon": -39.06927,
-    "data": "07/02/2022",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Inhambupe",
@@ -22091,15 +22064,6 @@
     "municipio": "Jacaraci",
     "lat": -14.793222,
     "lon": -42.267472,
-    "data": "07/02/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Lençóis",
-    "lat": -12.56823,
-    "lon": -41.38888,
     "data": "07/02/2022",
     "nova": false
   },
@@ -22235,15 +22199,6 @@
     "municipio": "Retirolândia",
     "lat": -11.4865388,
     "lon": -39.4238,
-    "data": "07/02/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
-    "lat": -12.9125,
-    "lon": -38.49472,
     "data": "07/02/2022",
     "nova": false
   },
@@ -27496,34 +27451,7 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Candeias",
-    "lat": -12.71459,
-    "lon": -38.45776,
-    "data": "08/06/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Candeias",
-    "lat": -12.71459,
-    "lon": -38.45776,
-    "data": "08/06/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Candeias",
-    "lat": -12.71459,
-    "lon": -38.45776,
-    "data": "08/06/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
     "municipio": "Candeias",
     "lat": -12.71459,
     "lon": -38.45776,
@@ -33269,33 +33197,6 @@
     "municipio": "Santa Bárbara",
     "lat": -11.96306,
     "lon": -38.97139,
-    "data": "10/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Valente",
-    "lat": -11.41222,
-    "lon": -39.46028,
-    "data": "10/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Valente",
-    "lat": -11.41222,
-    "lon": -39.46028,
-    "data": "10/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Valente",
-    "lat": -11.41222,
-    "lon": -39.46028,
     "data": "10/04/2006",
     "nova": false
   },
@@ -42941,24 +42842,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Porto Seguro",
-    "lat": -16.5366,
-    "lon": -39.084161,
-    "data": "13/01/2026",
-    "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Porto Seguro",
-    "lat": -16.5366,
-    "lon": -39.084161,
-    "data": "13/01/2026",
-    "nova": true
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Salvador",
     "lat": -13.0122,
     "lon": -38.473331,
@@ -44083,34 +43966,7 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Barro Alto",
-    "lat": -11.7458,
-    "lon": -41.82563,
-    "data": "13/06/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Barro Alto",
-    "lat": -11.90667,
-    "lon": -41.74639,
-    "data": "13/06/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barro Alto",
-    "lat": -11.7458,
-    "lon": -41.82563,
-    "data": "13/06/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Barro Alto",
     "lat": -11.90667,
     "lon": -41.74639,
@@ -44121,8 +43977,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Barro Alto",
-    "lat": -11.7458,
-    "lon": -41.82563,
+    "lat": -11.90667,
+    "lon": -41.74639,
     "data": "13/06/2012",
     "nova": false
   },
@@ -45065,24 +44921,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Maragogipe",
-    "lat": -12.85417,
-    "lon": -38.845,
-    "data": "13/07/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Maragogipe",
-    "lat": -12.85417,
-    "lon": -38.845,
-    "data": "13/07/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Salvador",
     "lat": -13.00972,
     "lon": -38.50028,
@@ -45136,34 +44974,7 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vitória da Conquista",
-    "lat": -14.83306,
-    "lon": -40.87556,
-    "data": "13/07/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
-    "municipio": "Vitória da Conquista",
-    "lat": -14.891233,
-    "lon": -40.846817,
-    "data": "13/07/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Vitória da Conquista",
-    "lat": -14.83306,
-    "lon": -40.87556,
-    "data": "13/07/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
     "municipio": "Vitória da Conquista",
     "lat": -14.891233,
     "lon": -40.846817,
@@ -45174,8 +44985,8 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Vitória da Conquista",
-    "lat": -14.83306,
-    "lon": -40.87556,
+    "lat": -14.891233,
+    "lon": -40.846817,
     "data": "13/07/2005",
     "nova": false
   },
@@ -45248,15 +45059,6 @@
     "municipio": "Simões Filho",
     "lat": -12.78056,
     "lon": -38.41138,
-    "data": "13/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Simões Filho",
-    "lat": -12.75472,
-    "lon": -38.40056,
     "data": "13/07/2022",
     "nova": false
   },
@@ -45426,15 +45228,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Salvador",
-    "lat": -12.98806,
-    "lon": -38.52028,
-    "data": "13/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Salvador",
     "lat": -12.98389,
     "lon": -38.46472,
     "data": "13/08/2002",
@@ -45516,15 +45309,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Salvador",
-    "lat": -12.98806,
-    "lon": -38.52028,
-    "data": "13/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salvador",
     "lat": -12.98389,
     "lon": -38.46472,
     "data": "13/08/2002",
@@ -45599,15 +45383,6 @@
     "municipio": "Salvador",
     "lat": -12.99889,
     "lon": -38.46,
-    "data": "13/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
-    "lat": -12.98806,
-    "lon": -38.52028,
     "data": "13/08/2002",
     "nova": false
   },
@@ -45698,15 +45473,6 @@
     "municipio": "Salvador",
     "lat": -12.99889,
     "lon": -38.46,
-    "data": "13/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -12.98806,
-    "lon": -38.52028,
     "data": "13/08/2002",
     "nova": false
   },
@@ -51789,15 +51555,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Salvador",
-    "lat": -13.00583,
-    "lon": -38.46806,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Salvador",
     "lat": -13.005,
     "lon": -38.45417,
     "data": "14/09/1999",
@@ -51818,15 +51575,6 @@
     "municipio": "Salvador",
     "lat": -12.99389,
     "lon": -38.48361,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Salvador",
-    "lat": -12.99083,
-    "lon": -38.45056,
     "data": "14/09/1999",
     "nova": false
   },
@@ -51906,15 +51654,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Salvador",
-    "lat": -13.00583,
-    "lon": -38.46806,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salvador",
     "lat": -13.005,
     "lon": -38.45417,
     "data": "14/09/1999",
@@ -51935,15 +51674,6 @@
     "municipio": "Salvador",
     "lat": -12.99389,
     "lon": -38.48361,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salvador",
-    "lat": -12.99083,
-    "lon": -38.45056,
     "data": "14/09/1999",
     "nova": false
   },
@@ -52023,15 +51753,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Salvador",
-    "lat": -13.00583,
-    "lon": -38.46806,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
     "lat": -13.005,
     "lon": -38.45417,
     "data": "14/09/1999",
@@ -52052,15 +51773,6 @@
     "municipio": "Salvador",
     "lat": -12.99389,
     "lon": -38.48361,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
-    "lat": -12.99083,
-    "lon": -38.45056,
     "data": "14/09/1999",
     "nova": false
   },
@@ -52140,15 +51852,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Salvador",
-    "lat": -13.00583,
-    "lon": -38.46806,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
     "lat": -13.005,
     "lon": -38.45417,
     "data": "14/09/1999",
@@ -52169,15 +51872,6 @@
     "municipio": "Salvador",
     "lat": -12.99389,
     "lon": -38.48361,
-    "data": "14/09/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -12.99083,
-    "lon": -38.45056,
     "data": "14/09/1999",
     "nova": false
   },
@@ -62595,24 +62289,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
-    "lat": -12.9511,
-    "lon": -38.378911,
-    "data": "16/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -12.9511,
-    "lon": -38.378911,
-    "data": "16/10/2024",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Bom Jesus da Lapa",
@@ -63201,15 +62877,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Salvador",
-    "lat": -12.949361,
-    "lon": -38.401083,
-    "data": "16/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
     "lat": -12.945889,
     "lon": -38.392278,
     "data": "16/12/2024",
@@ -63309,15 +62976,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Salvador",
-    "lat": -12.949361,
-    "lon": -38.401083,
-    "data": "16/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
     "lat": -12.945889,
     "lon": -38.392278,
     "data": "16/12/2024",
@@ -63411,7 +63069,7 @@
     "lat": -14.79251,
     "lon": -39.28813,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63420,7 +63078,7 @@
     "lat": -14.79251,
     "lon": -39.28813,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63429,7 +63087,7 @@
     "lat": -14.79251,
     "lon": -39.28813,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63438,7 +63096,7 @@
     "lat": -12.09838,
     "lon": -45.77453,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63447,7 +63105,7 @@
     "lat": -12.08598,
     "lon": -45.77804,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63456,7 +63114,7 @@
     "lat": -12.09838,
     "lon": -45.77453,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63465,7 +63123,7 @@
     "lat": -12.08598,
     "lon": -45.77804,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63474,7 +63132,7 @@
     "lat": -12.09838,
     "lon": -45.77453,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63483,7 +63141,7 @@
     "lat": -12.08598,
     "lon": -45.77804,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63492,7 +63150,7 @@
     "lat": -17.52848,
     "lon": -39.69785,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63501,7 +63159,7 @@
     "lat": -17.52848,
     "lon": -39.69785,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -63510,7 +63168,7 @@
     "lat": -17.52848,
     "lon": -39.69785,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -69849,6 +69507,15 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Teixeira de Freitas",
+    "lat": -17.53923,
+    "lon": -39.73989,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Camaçari",
@@ -73415,33 +73082,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Santo Estêvão",
-    "lat": -12.43083,
-    "lon": -39.24083,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Santo Estêvão",
-    "lat": -12.43083,
-    "lon": -39.24083,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Santo Estêvão",
-    "lat": -12.43083,
-    "lon": -39.24083,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Senhor do Bonfim",
     "lat": -10.44,
     "lon": -40.17528,
@@ -73499,42 +73139,6 @@
     "municipio": "São Francisco do Conde",
     "lat": -12.62806,
     "lon": -38.67639,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Vera Cruz",
-    "lat": -12.993694,
-    "lon": -38.631911,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Vera Cruz",
-    "lat": -12.993694,
-    "lon": -38.631911,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Vera Cruz",
-    "lat": -12.993694,
-    "lon": -38.631911,
-    "data": "19/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Vera Cruz",
-    "lat": -12.993694,
-    "lon": -38.631911,
     "data": "19/11/1999",
     "nova": false
   },
@@ -75313,34 +74917,7 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Ibipeba",
-    "lat": -11.48361,
-    "lon": -42.21417,
-    "data": "20/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Ibipeba",
-    "lat": -11.64222,
-    "lon": -42.00917,
-    "data": "20/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Ibipeba",
-    "lat": -11.48361,
-    "lon": -42.21417,
-    "data": "20/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Ibipeba",
     "lat": -11.64222,
     "lon": -42.00917,
@@ -75351,8 +74928,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Ibipeba",
-    "lat": -11.48361,
-    "lon": -42.21417,
+    "lat": -11.64222,
+    "lon": -42.00917,
     "data": "20/07/2021",
     "nova": false
   },
@@ -92909,24 +92486,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Barreiras",
-    "lat": -12.09056,
-    "lon": -44.99806,
-    "data": "23/10/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Barreiras",
-    "lat": -12.09056,
-    "lon": -44.99806,
-    "data": "23/10/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Jequié",
     "lat": -13.86323,
     "lon": -40.11233,
@@ -97481,42 +97040,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Salvador",
-    "lat": -12.9608,
-    "lon": -38.436828,
-    "data": "25/07/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salvador",
-    "lat": -12.9608,
-    "lon": -38.436828,
-    "data": "25/07/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
-    "lat": -12.9608,
-    "lon": -38.436828,
-    "data": "25/07/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -12.9608,
-    "lon": -38.436828,
-    "data": "25/07/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Santa Luzia",
     "lat": -15.434831,
     "lon": -39.335019,
@@ -99695,15 +99218,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Ilhéus",
-    "lat": -14.78139,
-    "lon": -39.10167,
-    "data": "26/08/2004",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Monte Santo",
     "lat": -10.440031,
     "lon": -39.327669,
@@ -100317,15 +99831,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Salvador",
-    "lat": -12.99222,
-    "lon": -38.52389,
-    "data": "26/08/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salvador",
     "lat": -12.99194,
     "lon": -38.49583,
     "data": "26/08/2019",
@@ -100443,15 +99948,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Salvador",
-    "lat": -12.99222,
-    "lon": -38.52389,
-    "data": "26/08/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
     "lat": -12.99194,
     "lon": -38.49583,
     "data": "26/08/2019",
@@ -100562,15 +100058,6 @@
     "municipio": "Salvador",
     "lat": -13.01,
     "lon": -38.50833,
-    "data": "26/08/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -12.99222,
-    "lon": -38.52389,
     "data": "26/08/2019",
     "nova": false
   },
@@ -103854,35 +103341,8 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Salvador",
-    "lat": -13.014208,
-    "lon": -38.488388,
-    "data": "27/05/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
     "lat": -13.014102,
     "lon": -38.4878,
-    "data": "27/05/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -13.014101,
-    "lon": -38.488725,
-    "data": "27/05/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -13.0138,
-    "lon": -38.48797,
     "data": "27/05/2025",
     "nova": false
   },
@@ -116748,15 +116208,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Feira de Santana",
-    "lat": -12.247808,
-    "lon": -38.964956,
-    "data": "29/11/2024",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Salvador",
@@ -123662,42 +123113,6 @@
   {
     "operadora": "Vivo",
     "tecnologia": "2G",
-    "municipio": "Feira de Santana",
-    "lat": -12.24778,
-    "lon": -38.96472,
-    "data": "30/03/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Feira de Santana",
-    "lat": -12.24778,
-    "lon": -38.96472,
-    "data": "30/03/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Feira de Santana",
-    "lat": -12.24778,
-    "lon": -38.96472,
-    "data": "30/03/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Feira de Santana",
-    "lat": -12.24778,
-    "lon": -38.96472,
-    "data": "30/03/2012",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
     "municipio": "Itabuna",
     "lat": -14.8122,
     "lon": -39.2741,
@@ -130575,15 +129990,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Salvador",
-    "lat": -13.016486,
-    "lon": -38.487114,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Salvador",
     "lat": -13.01222,
     "lon": -38.47083,
     "data": "31/07/2002",
@@ -130622,15 +130028,6 @@
     "municipio": "Salvador",
     "lat": -12.999589,
     "lon": -38.51015,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Salvador",
-    "lat": -12.99806,
-    "lon": -38.46639,
     "data": "31/07/2002",
     "nova": false
   },
@@ -130773,15 +130170,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Salvador",
-    "lat": -13.016486,
-    "lon": -38.487114,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salvador",
     "lat": -13.01222,
     "lon": -38.47083,
     "data": "31/07/2002",
@@ -130820,15 +130208,6 @@
     "municipio": "Salvador",
     "lat": -12.999589,
     "lon": -38.51015,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Salvador",
-    "lat": -12.99806,
-    "lon": -38.46639,
     "data": "31/07/2002",
     "nova": false
   },
@@ -130971,15 +130350,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Salvador",
-    "lat": -13.016486,
-    "lon": -38.487114,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
     "lat": -13.01222,
     "lon": -38.47083,
     "data": "31/07/2002",
@@ -131018,15 +130388,6 @@
     "municipio": "Salvador",
     "lat": -12.999589,
     "lon": -38.51015,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Salvador",
-    "lat": -12.99806,
-    "lon": -38.46639,
     "data": "31/07/2002",
     "nova": false
   },
@@ -131178,15 +130539,6 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Salvador",
-    "lat": -13.016486,
-    "lon": -38.487114,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
     "lat": -13.01222,
     "lon": -38.47083,
     "data": "31/07/2002",
@@ -131225,15 +130577,6 @@
     "municipio": "Salvador",
     "lat": -12.999589,
     "lon": -38.51015,
-    "data": "31/07/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Salvador",
-    "lat": -12.99806,
-    "lon": -38.46639,
     "data": "31/07/2002",
     "nova": false
   },

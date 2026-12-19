@@ -3303,15 +3303,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Joaçaba",
-    "lat": -27.159369,
-    "lon": -51.516189,
-    "data": "02/05/2024",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Blumenau",
@@ -3822,33 +3813,6 @@
     "lat": -28.4875,
     "lon": -48.9925,
     "data": "02/07/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Balneário Camboriú",
-    "lat": -27.05778,
-    "lon": -48.59444,
-    "data": "02/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Balneário Camboriú",
-    "lat": -27.05778,
-    "lon": -48.59444,
-    "data": "02/08/2002",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Balneário Camboriú",
-    "lat": -27.05778,
-    "lon": -48.59444,
-    "data": "02/08/2002",
     "nova": false
   },
   {
@@ -14221,34 +14185,7 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Araquari",
-    "lat": -26.443811,
-    "lon": -48.80125,
-    "data": "04/02/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
-    "municipio": "Araquari",
-    "lat": -26.51558,
-    "lon": -48.717691,
-    "data": "04/02/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Araquari",
-    "lat": -26.443811,
-    "lon": -48.80125,
-    "data": "04/02/2000",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
     "municipio": "Araquari",
     "lat": -26.51558,
     "lon": -48.717691,
@@ -14259,8 +14196,8 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Araquari",
-    "lat": -26.443811,
-    "lon": -48.80125,
+    "lat": -26.51558,
+    "lon": -48.717691,
     "data": "04/02/2000",
     "nova": false
   },
@@ -25110,15 +25047,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Joinville",
-    "lat": -26.308736,
-    "lon": -48.843697,
-    "data": "08/03/2024",
-    "nova": false
-  },
-  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Alto Bela Vista",
@@ -25935,24 +25863,6 @@
     "lat": -28.94611,
     "lon": -49.47223,
     "data": "08/05/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Florianópolis",
-    "lat": -27.595,
-    "lon": -48.55389,
-    "data": "08/05/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Florianópolis",
-    "lat": -27.595,
-    "lon": -48.55389,
-    "data": "08/05/2019",
     "nova": false
   },
   {
@@ -27563,6 +27473,15 @@
     "municipio": "Chapecó",
     "lat": -27.094911,
     "lon": -52.6463,
+    "data": "08/07/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Criciúma",
+    "lat": -28.71957,
+    "lon": -49.39904,
     "data": "08/07/2024",
     "nova": false
   },
@@ -31357,28 +31276,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Araquari",
-    "lat": -26.582931,
-    "lon": -48.722889,
-    "data": "09/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Araquari",
     "lat": -26.41917,
     "lon": -48.78028,
-    "data": "09/09/2021",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Araquari",
-    "lat": -26.582931,
-    "lon": -48.722889,
     "data": "09/09/2021",
     "nova": false
   },
@@ -37098,33 +36999,6 @@
     "nova": false
   },
   {
-    "operadora": "Claro",
-    "tecnologia": "2G",
-    "municipio": "São Joaquim",
-    "lat": -28.29172,
-    "lon": -49.93369,
-    "data": "10/01/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "São Joaquim",
-    "lat": -28.29172,
-    "lon": -49.93369,
-    "data": "10/01/2023",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "São Joaquim",
-    "lat": -28.29172,
-    "lon": -49.93369,
-    "data": "10/01/2023",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Florianópolis",
@@ -38449,15 +38323,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Florianópolis",
-    "lat": -27.59072,
-    "lon": -48.56122,
-    "data": "10/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Florianópolis",
     "lat": -27.59944,
@@ -38471,15 +38336,6 @@
     "municipio": "Florianópolis",
     "lat": -27.59704,
     "lon": -48.54687,
-    "data": "10/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Florianópolis",
-    "lat": -27.59072,
-    "lon": -48.56122,
     "data": "10/10/2024",
     "nova": false
   },
@@ -39578,15 +39434,6 @@
     "municipio": "Joinville",
     "lat": -26.371087,
     "lon": -48.826436,
-    "data": "11/03/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Joinville",
-    "lat": -26.302271,
-    "lon": -48.84081,
     "data": "11/03/2025",
     "nova": false
   },
@@ -40920,24 +40767,6 @@
     "lat": -26.24333,
     "lon": -48.88778,
     "data": "11/11/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "São José",
-    "lat": -27.546661,
-    "lon": -48.628911,
-    "data": "11/11/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "São José",
-    "lat": -27.546661,
-    "lon": -48.628911,
-    "data": "11/11/2013",
     "nova": false
   },
   {
@@ -47036,6 +46865,24 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
+    "municipio": "São José",
+    "lat": -27.546661,
+    "lon": -48.628911,
+    "data": "14/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São José",
+    "lat": -27.546661,
+    "lon": -48.628911,
+    "data": "14/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
     "municipio": "São Pedro de Alcântara",
     "lat": -27.559972,
     "lon": -48.767833,
@@ -48056,15 +47903,6 @@
     "municipio": "Ilhota",
     "lat": -26.838942,
     "lon": -48.775892,
-    "data": "14/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Indaial",
-    "lat": -26.948469,
-    "lon": -49.288169,
     "data": "14/04/2022",
     "nova": false
   },
@@ -58497,7 +58335,7 @@
     "lat": -26.66607,
     "lon": -48.69137,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -58506,7 +58344,7 @@
     "lat": -26.66607,
     "lon": -48.69137,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -58515,7 +58353,7 @@
     "lat": -27.20747,
     "lon": -49.03104,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -58524,7 +58362,7 @@
     "lat": -27.20747,
     "lon": -49.03104,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -58533,7 +58371,7 @@
     "lat": -27.61626,
     "lon": -48.68929,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -58542,7 +58380,7 @@
     "lat": -27.61626,
     "lon": -48.68929,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -58551,7 +58389,7 @@
     "lat": -27.61626,
     "lon": -48.68929,
     "data": "16/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -58578,33 +58416,6 @@
     "lat": -28.135472,
     "lon": -48.649361,
     "data": "17/01/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Imbituba",
-    "lat": -28.13556,
-    "lon": -48.64889,
-    "data": "17/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Imbituba",
-    "lat": -28.13556,
-    "lon": -48.64889,
-    "data": "17/02/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Imbituba",
-    "lat": -28.13556,
-    "lon": -48.64889,
-    "data": "17/02/2009",
     "nova": false
   },
   {
@@ -65265,7 +65076,7 @@
     "lat": -27.21986,
     "lon": -52.04833,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -65274,7 +65085,7 @@
     "lat": -27.21986,
     "lon": -52.04833,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -65283,7 +65094,7 @@
     "lat": -27.21986,
     "lon": -52.04833,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -65292,7 +65103,7 @@
     "lat": -28.31826,
     "lon": -49.23644,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -65301,7 +65112,7 @@
     "lat": -28.31826,
     "lon": -49.23644,
     "data": "18/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -71370,15 +71181,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Criciúma",
-    "lat": -28.71957,
-    "lon": -49.39904,
-    "data": "21/03/2024",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Guaramirim",
@@ -73553,33 +73355,6 @@
     "municipio": "Iomerê",
     "lat": -26.99389,
     "lon": -51.22611,
-    "data": "22/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Pinheiro Preto",
-    "lat": -27.04833,
-    "lon": -51.22417,
-    "data": "22/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Pinheiro Preto",
-    "lat": -27.04833,
-    "lon": -51.22417,
-    "data": "22/05/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Pinheiro Preto",
-    "lat": -27.04833,
-    "lon": -51.22417,
     "data": "22/05/2009",
     "nova": false
   },
@@ -77532,15 +77307,6 @@
     "lat": -26.902492,
     "lon": -48.997688,
     "data": "23/10/2006",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Criciúma",
-    "lat": -28.73306,
-    "lon": -49.36972,
-    "data": "23/10/2009",
     "nova": false
   },
   {
@@ -83460,42 +83226,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Florianópolis",
-    "lat": -27.60333,
-    "lon": -48.54528,
-    "data": "25/10/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Florianópolis",
-    "lat": -27.59806,
-    "lon": -48.53972,
-    "data": "25/10/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Florianópolis",
-    "lat": -27.59167,
-    "lon": -48.55972,
-    "data": "25/10/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Florianópolis",
-    "lat": -27.59111,
-    "lon": -48.56028,
-    "data": "25/10/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Florianópolis",
     "lat": -27.59056,
     "lon": -48.56167,
     "data": "25/10/2007",
@@ -85055,24 +84785,6 @@
     "municipio": "Blumenau",
     "lat": -26.92361,
     "lon": -49.10111,
-    "data": "26/08/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Bombinhas",
-    "lat": -27.14778,
-    "lon": -48.50833,
-    "data": "26/08/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Bombinhas",
-    "lat": -27.14778,
-    "lon": -48.50833,
     "data": "26/08/2019",
     "nova": false
   },
@@ -93605,24 +93317,6 @@
     "municipio": "Chapecó",
     "lat": -27.0944,
     "lon": -52.60774,
-    "data": "28/05/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Itajaí",
-    "lat": -26.95778,
-    "lon": -48.62917,
-    "data": "28/05/2018",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Itajaí",
-    "lat": -26.95778,
-    "lon": -48.62917,
     "data": "28/05/2018",
     "nova": false
   },

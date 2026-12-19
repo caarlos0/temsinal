@@ -1287,6 +1287,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Araguaçu",
+    "lat": -12.984661,
+    "lon": -49.590579,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Palmas",
@@ -13293,15 +13302,6 @@
     "nova": false
   },
   {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Palmas",
-    "lat": -10.397862,
-    "lon": -48.368004,
-    "data": "22/05/2025",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Talismã",
@@ -15404,15 +15404,6 @@
     "municipio": "Wanderlândia",
     "lat": -6.85417,
     "lon": -47.96389,
-    "data": "26/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Xambioá",
-    "lat": -6.43083,
-    "lon": -48.53222,
     "data": "26/04/2007",
     "nova": false
   },
@@ -18861,24 +18852,6 @@
     "lat": -6.41118,
     "lon": -48.53133,
     "data": "30/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Palmas",
-    "lat": -10.186797,
-    "lon": -48.329964,
-    "data": "30/12/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Palmas",
-    "lat": -10.186797,
-    "lon": -48.329964,
-    "data": "30/12/2019",
     "nova": false
   },
   {

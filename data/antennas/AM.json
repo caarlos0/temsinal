@@ -2116,15 +2116,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Manaus",
-    "lat": -3.11556,
-    "lon": -59.90806,
-    "data": "02/08/2011",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Itacoatiara",
     "lat": -2.9103,
@@ -3269,6 +3260,78 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -3.01978,
+    "lon": -60.04721,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -3.011222,
+    "lon": -59.918055,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -2.92569,
+    "lon": -60.07966,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -2.84049,
+    "lon": -59.95872,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -3.01978,
+    "lon": -60.04721,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -3.011222,
+    "lon": -59.918055,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -2.92569,
+    "lon": -60.07966,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -2.84049,
+    "lon": -59.95872,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
     "municipio": "Iranduba",
     "lat": -3.084983,
     "lon": -60.235022,
@@ -3722,15 +3785,6 @@
     "municipio": "Manaus",
     "lat": -3.11944,
     "lon": -59.98917,
-    "data": "03/06/2008",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Manaus",
-    "lat": -3.10056,
-    "lon": -60.06611,
     "data": "03/06/2008",
     "nova": false
   },
@@ -4204,10 +4258,10 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Manaus",
-    "lat": -3.11028,
-    "lon": -59.98333,
+    "tecnologia": "5G",
+    "municipio": "Itacoatiara",
+    "lat": -3.12083,
+    "lon": -58.43056,
     "data": "03/07/2013",
     "nova": false
   },
@@ -4215,8 +4269,8 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Manaus",
-    "lat": -3.07889,
-    "lon": -60.07028,
+    "lat": -3.11028,
+    "lon": -59.98333,
     "data": "03/07/2013",
     "nova": false
   },
@@ -4260,15 +4314,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Manaus",
-    "lat": -3.07889,
-    "lon": -60.07028,
-    "data": "03/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
     "lat": -3.07194,
     "lon": -59.9175,
     "data": "03/07/2013",
@@ -4298,15 +4343,6 @@
     "municipio": "Manaus",
     "lat": -3.11028,
     "lon": -59.98333,
-    "data": "03/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
-    "lat": -3.07889,
-    "lon": -60.07028,
     "data": "03/07/2013",
     "nova": false
   },
@@ -4343,15 +4379,6 @@
     "municipio": "Manaus",
     "lat": -3.11028,
     "lon": -59.98333,
-    "data": "03/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Manaus",
-    "lat": -3.07889,
-    "lon": -60.07028,
     "data": "03/07/2013",
     "nova": false
   },
@@ -5505,15 +5532,6 @@
     "lat": -3.311017,
     "lon": -61.11485,
     "data": "05/05/2025",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Manaus",
-    "lat": -3.06389,
-    "lon": -60.10694,
-    "data": "05/06/2007",
     "nova": false
   },
   {
@@ -12565,10 +12583,19 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Parintins",
-    "lat": -2.669744,
-    "lon": -56.769375,
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -3.024444,
+    "lon": -59.948611,
+    "data": "11/07/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -2.96714,
+    "lon": -60.07735,
     "data": "11/07/2025",
     "nova": false
   },
@@ -13530,15 +13557,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Manaus",
-    "lat": -3.11222,
-    "lon": -59.96611,
-    "data": "12/01/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
     "lat": -3.0525,
     "lon": -60.09583,
     "data": "12/01/2015",
@@ -13577,15 +13595,6 @@
     "municipio": "Manaus",
     "lat": -2.966056,
     "lon": -60.025,
-    "data": "12/01/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
-    "lat": -3.11222,
-    "lon": -59.96611,
     "data": "12/01/2015",
     "nova": false
   },
@@ -16023,15 +16032,6 @@
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Manaus",
-    "lat": -3.10611,
-    "lon": -60.0175,
-    "data": "13/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Manaus",
     "lat": -3.10139,
     "lon": -60.06583,
     "data": "13/07/2009",
@@ -16106,15 +16106,6 @@
     "municipio": "Manaus",
     "lat": -3.12111,
     "lon": -60.01889,
-    "data": "13/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
-    "lat": -3.10611,
-    "lon": -60.0175,
     "data": "13/07/2009",
     "nova": false
   },
@@ -16212,15 +16203,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.10611,
-    "lon": -60.0175,
-    "data": "13/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
     "lat": -3.10139,
     "lon": -60.06583,
     "data": "13/07/2009",
@@ -16304,15 +16286,6 @@
     "municipio": "Manaus",
     "lat": -3.12111,
     "lon": -60.01889,
-    "data": "13/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "5G",
-    "municipio": "Manaus",
-    "lat": -3.10611,
-    "lon": -60.0175,
     "data": "13/07/2009",
     "nova": false
   },
@@ -22620,8 +22593,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.08683,
-    "lon": -60.05044,
+    "lat": -3.08679,
+    "lon": -59.97538,
     "data": "18/09/2024",
     "nova": false
   },
@@ -22629,8 +22602,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.08679,
-    "lon": -59.97538,
+    "lat": -3.0845,
+    "lon": -60.0536,
     "data": "18/09/2024",
     "nova": false
   },
@@ -22764,8 +22737,8 @@
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Manaus",
-    "lat": -3.08683,
-    "lon": -60.05044,
+    "lat": -3.08679,
+    "lon": -59.97538,
     "data": "18/09/2024",
     "nova": false
   },
@@ -22773,8 +22746,8 @@
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Manaus",
-    "lat": -3.08679,
-    "lon": -59.97538,
+    "lat": -3.0845,
+    "lon": -60.0536,
     "data": "18/09/2024",
     "nova": false
   },
@@ -26587,15 +26560,6 @@
   },
   {
     "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Manaus",
-    "lat": -3.06111,
-    "lon": -60.1025,
-    "data": "21/07/2005",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Manaus",
     "lat": -3.13861,
@@ -26750,6 +26714,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Barreirinha",
+    "lat": -2.80472,
+    "lon": -57.06389,
+    "data": "21/12/2001",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Barreirinha",
     "lat": -2.80472,
     "lon": -57.06389,
@@ -27113,15 +27086,6 @@
     "municipio": "Boa Vista do Ramos",
     "lat": -2.9725,
     "lon": -57.58222,
-    "data": "22/08/2001",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "2G",
-    "municipio": "Iranduba",
-    "lat": -3.09278,
-    "lon": -60.44167,
     "data": "22/08/2001",
     "nova": false
   },
@@ -30927,15 +30891,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Manaus",
-    "lat": -3.10667,
-    "lon": -60.02972,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
     "lat": -3.10639,
     "lon": -60.00722,
     "data": "25/04/2014",
@@ -30992,15 +30947,6 @@
     "municipio": "Manaus",
     "lat": -3.09194,
     "lon": -59.93833,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
-    "lat": -3.08806,
-    "lon": -60.04583,
     "data": "25/04/2014",
     "nova": false
   },
@@ -31242,15 +31188,6 @@
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Manaus",
-    "lat": -3.04667,
-    "lon": -60.02472,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
     "lat": -3.04417,
     "lon": -59.96667,
     "data": "25/04/2014",
@@ -31476,15 +31413,6 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.10667,
-    "lon": -60.02972,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
     "lat": -3.10639,
     "lon": -60.00722,
     "data": "25/04/2014",
@@ -31541,15 +31469,6 @@
     "municipio": "Manaus",
     "lat": -3.09194,
     "lon": -59.93833,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
-    "lat": -3.08806,
-    "lon": -60.04583,
     "data": "25/04/2014",
     "nova": false
   },
@@ -31766,15 +31685,6 @@
     "municipio": "Manaus",
     "lat": -3.05167,
     "lon": -60.00222,
-    "data": "25/04/2014",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
-    "lat": -3.04667,
-    "lon": -60.02472,
     "data": "25/04/2014",
     "nova": false
   },
@@ -37004,15 +36914,6 @@
     "municipio": "Manaus",
     "lat": -3.099232,
     "lon": -60.055441,
-    "data": "28/02/2019",
-    "nova": false
-  },
-  {
-    "operadora": "Vivo",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
-    "lat": -3.06111,
-    "lon": -59.94722,
     "data": "28/02/2019",
     "nova": false
   },
