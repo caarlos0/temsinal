@@ -810,6 +810,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Rio Branco",
+    "lat": -9.968497,
+    "lon": -67.808553,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Brasiléia",
@@ -2122,6 +2131,33 @@
     "lon": -67.86002,
     "data": "08/12/2023",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Cruzeiro do Sul",
+    "lat": -7.59136,
+    "lon": -72.69093,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Cruzeiro do Sul",
+    "lat": -7.59136,
+    "lon": -72.69093,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Cruzeiro do Sul",
+    "lat": -7.59136,
+    "lon": -72.69093,
+    "data": "08/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",

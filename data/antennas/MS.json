@@ -3330,6 +3330,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Sidrolândia",
+    "lat": -20.893161,
+    "lon": -54.897861,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Amambai",
@@ -24027,7 +24036,7 @@
     "lat": -20.1019,
     "lon": -54.4377,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -24036,7 +24045,7 @@
     "lat": -20.1019,
     "lon": -54.4377,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -24936,7 +24945,7 @@
     "lat": -18.53256,
     "lon": -54.74765,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -24945,7 +24954,7 @@
     "lat": -18.53256,
     "lon": -54.74765,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -24954,7 +24963,7 @@
     "lat": -18.53256,
     "lon": -54.74765,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",

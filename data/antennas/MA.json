@@ -4879,6 +4879,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Paço do Lumiar",
+    "lat": -2.528972,
+    "lon": -44.184361,
+    "data": "04/10/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Paço do Lumiar",
     "lat": -2.528972,
@@ -16219,6 +16228,33 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "São Luís",
+    "lat": -2.641467,
+    "lon": -44.301333,
+    "data": "12/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "São Luís",
+    "lat": -2.589872,
+    "lon": -44.301069,
+    "data": "12/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "São Luís",
+    "lat": -2.574266,
+    "lon": -44.212334,
+    "data": "12/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.695008,
@@ -16248,8 +16284,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.634928,
-    "lon": -44.312354,
+    "lat": -2.641467,
+    "lon": -44.301333,
     "data": "12/12/2024",
     "nova": false
   },
@@ -16365,8 +16401,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
-    "lat": -2.634928,
-    "lon": -44.312354,
+    "lat": -2.641467,
+    "lon": -44.301333,
     "data": "12/12/2024",
     "nova": false
   },
@@ -22024,6 +22060,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "São Luís",
+    "lat": -2.494375,
+    "lon": -44.22934444,
+    "data": "17/06/2025",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
     "lat": -2.589472,
@@ -22080,8 +22125,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Luís",
-    "lat": -2.494389,
-    "lon": -44.229056,
+    "lat": -2.494375,
+    "lon": -44.22934444,
     "data": "17/06/2025",
     "nova": false
   },
@@ -22143,8 +22188,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
-    "lat": -2.494389,
-    "lon": -44.229056,
+    "lat": -2.494375,
+    "lon": -44.22934444,
     "data": "17/06/2025",
     "nova": false
   },
@@ -25495,6 +25540,33 @@
     "lon": -47.43422,
     "data": "18/12/2024",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Açailândia",
+    "lat": -5.010809,
+    "lon": -47.546053,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Caxias",
+    "lat": -4.869175,
+    "lon": -43.413147,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Pinheiro",
+    "lat": -2.528669,
+    "lon": -45.10475,
+    "data": "18/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -34444,6 +34516,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "São Luís",
+    "lat": -2.482805,
+    "lon": -44.218333,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.709556,
@@ -34591,6 +34672,15 @@
     "tecnologia": "3G",
     "municipio": "São Luís",
     "lat": -2.482806,
+    "lon": -44.218333,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "São Luís",
+    "lat": -2.482805,
     "lon": -44.218333,
     "data": "23/10/2002",
     "nova": false
@@ -34750,6 +34840,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São Luís",
+    "lat": -2.482805,
+    "lon": -44.218333,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Luís",
     "lat": -2.709556,
@@ -34897,6 +34996,15 @@
     "tecnologia": "5G",
     "municipio": "São Luís",
     "lat": -2.482806,
+    "lon": -44.218333,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "São Luís",
+    "lat": -2.482805,
     "lon": -44.218333,
     "data": "23/10/2002",
     "nova": false
@@ -35096,6 +35204,15 @@
     "municipio": "São Luís",
     "lat": -2.564972,
     "lon": -44.24475,
+    "data": "23/10/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "São Luís",
+    "lat": -2.501417,
+    "lon": -44.276028,
     "data": "23/10/2015",
     "nova": false
   },
@@ -35367,7 +35484,7 @@
     "lat": -2.40486,
     "lon": -44.41731,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -35993,6 +36110,15 @@
   {
     "operadora": "Claro",
     "tecnologia": "4G",
+    "municipio": "Esperantinópolis",
+    "lat": -4.87887,
+    "lon": -44.87973,
+    "data": "24/06/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
     "municipio": "Esperantinópolis",
     "lat": -4.87887,
     "lon": -44.87973,
@@ -44888,6 +45014,15 @@
     "municipio": "Grajaú",
     "lat": -5.808225,
     "lon": -46.114661,
+    "data": "29/11/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "São Luís",
+    "lat": -2.659639,
+    "lon": -44.299083,
     "data": "29/11/2024",
     "nova": false
   },

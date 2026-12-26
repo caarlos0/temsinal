@@ -9252,6 +9252,150 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Esmeraldas",
+    "lat": -19.79232,
+    "lon": -44.13858,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Esmeraldas",
+    "lat": -19.79232,
+    "lon": -44.13858,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Esmeraldas",
+    "lat": -19.79232,
+    "lon": -44.13858,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Itabirito",
+    "lat": -20.23956,
+    "lon": -43.80542,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Itabirito",
+    "lat": -20.23956,
+    "lon": -43.80542,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Itabirito",
+    "lat": -20.23956,
+    "lon": -43.80542,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Novo Cruzeiro",
+    "lat": -17.47968,
+    "lon": -41.87034,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Novo Cruzeiro",
+    "lat": -17.4645,
+    "lon": -41.90231,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Novo Cruzeiro",
+    "lat": -17.47968,
+    "lon": -41.87034,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Novo Cruzeiro",
+    "lat": -17.4645,
+    "lon": -41.90231,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Novo Cruzeiro",
+    "lat": -17.47968,
+    "lon": -41.87034,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Novo Cruzeiro",
+    "lat": -17.4645,
+    "lon": -41.90231,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Patrocínio",
+    "lat": -18.93145,
+    "lon": -46.99887,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Patrocínio",
+    "lat": -18.93145,
+    "lon": -46.99887,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Ribeirão das Neves",
+    "lat": -19.75993,
+    "lon": -44.08664,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Ribeirão das Neves",
+    "lat": -19.75993,
+    "lon": -44.08664,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Nova Lima",
@@ -59797,6 +59941,24 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Três Marias",
+    "lat": -18.21271,
+    "lon": -45.23434,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Três Marias",
+    "lat": -18.21271,
+    "lon": -45.23434,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Brasilândia de Minas",
     "lat": -16.98666,
@@ -71899,6 +72061,69 @@
     "lon": -44.311530555556,
     "data": "10/12/2021",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Capitólio",
+    "lat": -20.639788,
+    "lon": -46.13355,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Capitólio",
+    "lat": -20.639788,
+    "lon": -46.13355,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Divinópolis",
+    "lat": -20.139161,
+    "lon": -44.90795,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Divinópolis",
+    "lat": -20.139161,
+    "lon": -44.90795,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Lagoa Grande",
+    "lat": -17.644444,
+    "lon": -46.429722,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Pedra Bonita",
+    "lat": -20.544511,
+    "lon": -42.391603,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São João da Ponte",
+    "lat": -15.938056,
+    "lon": -43.910556,
+    "data": "10/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -117111,8 +117336,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brumadinho",
-    "lat": -20.136167,
-    "lon": -44.306111,
+    "lat": -20.13705556,
+    "lon": -44.30833333,
     "data": "14/11/2000",
     "nova": false
   },
@@ -117120,8 +117345,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brumadinho",
-    "lat": -20.136167,
-    "lon": -44.306111,
+    "lat": -20.13705556,
+    "lon": -44.30833333,
     "data": "14/11/2000",
     "nova": false
   },
@@ -117129,8 +117354,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brumadinho",
-    "lat": -20.136167,
-    "lon": -44.306111,
+    "lat": -20.13705556,
+    "lon": -44.30833333,
     "data": "14/11/2000",
     "nova": false
   },
@@ -118038,8 +118263,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Novorizonte",
-    "lat": -15.95603333,
-    "lon": -42.43109445,
+    "lat": -15.956033,
+    "lon": -42.417206,
     "data": "14/11/2025",
     "nova": false
   },
@@ -158238,6 +158463,42 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Fervedouro",
+    "lat": -20.66252778,
+    "lon": -42.31097778,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Passos",
+    "lat": -20.69375,
+    "lon": -46.514961,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Passos",
+    "lat": -20.601028,
+    "lon": -46.727847,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Unaí",
+    "lat": -16.76099722,
+    "lon": -46.73779444,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Contagem",
@@ -163398,8 +163659,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ibiraci",
-    "lat": -20.288481,
-    "lon": -47.0679,
+    "lat": -20.28474167,
+    "lon": -47.07125833,
     "data": "19/11/2026",
     "nova": true
   },
@@ -164532,6 +164793,15 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Conceição das Alagoas",
+    "lat": -19.77717778,
+    "lon": -48.458825,
+    "data": "20/02/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Conceição das Alagoas",
     "lat": -19.75530833,
     "lon": -48.330075,
     "data": "20/02/2026",
@@ -164705,15 +164975,6 @@
     "municipio": "Uberaba",
     "lat": -19.75167222,
     "lon": -48.237875,
-    "data": "20/02/2026",
-    "nova": true
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Veríssimo",
-    "lat": -19.77722778,
-    "lon": -48.45327222,
     "data": "20/02/2026",
     "nova": true
   },
@@ -201678,7 +201939,7 @@
     "lat": -15.689622,
     "lon": -44.56805,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -209886,7 +210147,7 @@
     "lat": -19.821166,
     "lon": -43.947444,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -209895,7 +210156,7 @@
     "lat": -19.821166,
     "lon": -43.947444,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -209904,7 +210165,7 @@
     "lat": -22.22252778,
     "lon": -45.69783333,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -209913,7 +210174,7 @@
     "lat": -22.22252778,
     "lon": -45.69783333,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -209922,7 +210183,7 @@
     "lat": -19.757083,
     "lon": -47.99375,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -209931,7 +210192,7 @@
     "lat": -19.757083,
     "lon": -47.99375,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -213933,8 +214194,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Galiléia",
-    "lat": -19.00105,
-    "lon": -41.53843,
+    "lat": -19.001056,
+    "lon": -41.538417,
     "data": "26/01/2024",
     "nova": false
   },
@@ -213942,8 +214203,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Galiléia",
-    "lat": -19.00105,
-    "lon": -41.53843,
+    "lat": -19.001056,
+    "lon": -41.538417,
     "data": "26/01/2024",
     "nova": false
   },
@@ -213951,8 +214212,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Galiléia",
-    "lat": -19.00105,
-    "lon": -41.53843,
+    "lat": -19.001056,
+    "lon": -41.538417,
     "data": "26/01/2024",
     "nova": false
   },
@@ -270237,8 +270498,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Carandaí",
-    "lat": -21.01306,
-    "lon": -43.78667,
+    "lat": -21.012667,
+    "lon": -43.787278,
     "data": "31/08/2022",
     "nova": false
   },
@@ -270246,8 +270507,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Carandaí",
-    "lat": -21.01306,
-    "lon": -43.78667,
+    "lat": -21.012667,
+    "lon": -43.787278,
     "data": "31/08/2022",
     "nova": false
   },

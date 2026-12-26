@@ -4420,6 +4420,51 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.756525,
+    "lon": -50.821736,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.804277,
+    "lon": -50.754879,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.845847,
+    "lon": -50.659493,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.877278,
+    "lon": -50.050317,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.969325,
+    "lon": -49.9947,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Macapá",
     "lat": 0.04833,

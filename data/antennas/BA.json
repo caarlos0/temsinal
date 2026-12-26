@@ -723,8 +723,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cairu",
-    "lat": -13.38055,
-    "lon": -38.91107,
+    "lat": -13.380889,
+    "lon": -38.911111,
     "data": "01/04/2024",
     "nova": false
   },
@@ -732,8 +732,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cairu",
-    "lat": -13.37736,
-    "lon": -38.91687,
+    "lat": -13.38055,
+    "lon": -38.91107,
     "data": "01/04/2024",
     "nova": false
   },
@@ -6482,6 +6482,33 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
+    "municipio": "Barreiras",
+    "lat": -12.15099,
+    "lon": -44.9822,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Barreiras",
+    "lat": -12.15099,
+    "lon": -44.9822,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Barreiras",
+    "lat": -12.15099,
+    "lon": -44.9822,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
     "municipio": "São Desidério",
     "lat": -12.9466,
     "lon": -44.65837,
@@ -10605,8 +10632,17 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Firmino Alves",
-    "lat": -14.987689,
-    "lon": -39.921757,
+    "lat": -14.9877,
+    "lon": -39.9217,
+    "data": "04/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Firmino Alves",
+    "lat": -14.9877,
+    "lon": -39.9217,
     "data": "04/05/2023",
     "nova": false
   },
@@ -13309,6 +13345,24 @@
     "lon": -38.03822,
     "data": "04/12/2025",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Una",
+    "lat": -15.26006,
+    "lon": -39.14912,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Una",
+    "lat": -15.26006,
+    "lon": -39.14912,
+    "data": "04/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -20106,6 +20160,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Vera Cruz",
+    "lat": -13.129333,
+    "lon": -38.787528,
+    "data": "06/09/2000",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Jequié",
@@ -26220,8 +26283,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Vera Cruz",
-    "lat": -13.098361,
-    "lon": -38.786667,
+    "lat": -13.048641,
+    "lon": -38.786652,
     "data": "08/03/2007",
     "nova": false
   },
@@ -26229,8 +26292,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Vera Cruz",
-    "lat": -13.098361,
-    "lon": -38.786667,
+    "lat": -13.048641,
+    "lon": -38.786652,
     "data": "08/03/2007",
     "nova": false
   },
@@ -26238,8 +26301,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Vera Cruz",
-    "lat": -13.098361,
-    "lon": -38.786667,
+    "lat": -13.048641,
+    "lon": -38.786652,
     "data": "08/03/2007",
     "nova": false
   },
@@ -36187,6 +36250,60 @@
     "lon": -38.45736,
     "data": "10/12/2020",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Camaçari",
+    "lat": -12.672763,
+    "lon": -38.279612,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Camaçari",
+    "lat": -12.672763,
+    "lon": -38.279612,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Conceição do Coité",
+    "lat": -11.547072,
+    "lon": -39.394897,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Conceição do Coité",
+    "lat": -11.547072,
+    "lon": -39.394897,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Itabela",
+    "lat": -16.839463,
+    "lon": -39.490455,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Itabela",
+    "lat": -16.839463,
+    "lon": -39.490455,
+    "data": "10/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -47972,6 +48089,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Vera Cruz",
+    "lat": -13.103944,
+    "lon": -38.756639,
+    "data": "14/01/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Vera Cruz",
     "lat": -13.103944,
     "lon": -38.756639,
@@ -66417,6 +66543,33 @@
     "lat": -11.933756,
     "lon": -38.865242,
     "data": "17/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Paulo Afonso",
+    "lat": -9.387622,
+    "lon": -38.318704,
+    "data": "17/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Retirolândia",
+    "lat": -11.5613,
+    "lon": -39.42138,
+    "data": "17/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Rio Real",
+    "lat": -11.473577,
+    "lon": -38.026389,
+    "data": "17/12/2026",
     "nova": true
   },
   {
@@ -85186,6 +85339,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Vera Cruz",
+    "lat": -12.935042,
+    "lon": -38.621339,
+    "data": "22/11/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Porto Seguro",
     "lat": -16.492972,
@@ -86484,8 +86646,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Esplanada",
-    "lat": -11.838056,
-    "lon": -38.011111,
+    "lat": -11.838194,
+    "lon": -38.011278,
     "data": "23/03/2023",
     "nova": false
   },
@@ -86493,8 +86655,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Esplanada",
-    "lat": -11.838056,
-    "lon": -38.011111,
+    "lat": -11.838194,
+    "lon": -38.011278,
     "data": "23/03/2023",
     "nova": false
   },
@@ -92035,6 +92197,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Salvador",
+    "lat": -12.9139,
+    "lon": -38.3353,
+    "data": "23/08/2004",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Santa Maria da Vitória",
     "lat": -13.39358,
@@ -93669,7 +93840,7 @@
     "lat": -14.896446,
     "lon": -40.65138,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93678,7 +93849,7 @@
     "lat": -11.60815,
     "lon": -39.143531,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93687,7 +93858,7 @@
     "lat": -14.037972,
     "lon": -39.138833,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93696,7 +93867,7 @@
     "lat": -11.766633,
     "lon": -41.685181,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93705,7 +93876,7 @@
     "lat": -12.333286,
     "lon": -39.950044,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93714,7 +93885,7 @@
     "lat": -11.29752,
     "lon": -38.05137,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93723,7 +93894,7 @@
     "lat": -10.60146,
     "lon": -39.4979,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93732,7 +93903,7 @@
     "lat": -18.0094,
     "lon": -40.053117,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93741,7 +93912,7 @@
     "lat": -13.355447,
     "lon": -44.514417,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93750,7 +93921,7 @@
     "lat": -11.6725,
     "lon": -38.895,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93759,7 +93930,7 @@
     "lat": -11.625444,
     "lon": -38.912658,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93768,7 +93939,7 @@
     "lat": -17.510332,
     "lon": -39.846918,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93777,7 +93948,7 @@
     "lat": -17.510332,
     "lon": -39.846918,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -93786,7 +93957,7 @@
     "lat": -12.07151,
     "lon": -40.98429,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95595,7 +95766,7 @@
     "lat": -12.15455,
     "lon": -38.45325,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95604,7 +95775,7 @@
     "lat": -12.113333,
     "lon": -38.438361,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95613,7 +95784,7 @@
     "lat": -12.15455,
     "lon": -38.45325,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95622,7 +95793,7 @@
     "lat": -12.113333,
     "lon": -38.438361,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95631,7 +95802,7 @@
     "lat": -12.1378,
     "lon": -44.9316,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95640,7 +95811,7 @@
     "lat": -12.1378,
     "lon": -44.9316,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95649,7 +95820,7 @@
     "lat": -13.86499,
     "lon": -40.1387,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95658,7 +95829,7 @@
     "lat": -13.86499,
     "lon": -40.1387,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95667,7 +95838,7 @@
     "lat": -9.46219444,
     "lon": -40.538975,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95676,7 +95847,7 @@
     "lat": -9.46219444,
     "lon": -40.538975,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95685,7 +95856,7 @@
     "lat": -12.8419,
     "lon": -38.3393,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95694,7 +95865,7 @@
     "lat": -12.8419,
     "lon": -38.3393,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95703,7 +95874,7 @@
     "lat": -9.40396,
     "lon": -38.2162,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95712,7 +95883,7 @@
     "lat": -9.40396,
     "lon": -38.2162,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95721,7 +95892,7 @@
     "lat": -12.8572,
     "lon": -38.3602,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -95730,7 +95901,7 @@
     "lat": -12.8572,
     "lon": -38.3602,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -100397,6 +100568,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Salvador",
+    "lat": -12.914325,
+    "lon": -38.329458,
+    "data": "26/08/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Salvador",
     "lat": -12.914325,
     "lon": -38.329458,
@@ -107811,6 +107991,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Itaparica",
+    "lat": -12.908528,
+    "lon": -38.636278,
+    "data": "27/11/2018",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Salvador",
@@ -110955,8 +111144,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Entre Rios",
-    "lat": -12.303891,
-    "lon": -37.859073,
+    "lat": -12.301947,
+    "lon": -37.860842,
     "data": "28/11/2022",
     "nova": false
   },
@@ -110964,8 +111153,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Entre Rios",
-    "lat": -12.237272,
-    "lon": -37.773525,
+    "lat": -12.238086,
+    "lon": -37.776222,
     "data": "28/11/2022",
     "nova": false
   },
@@ -115328,6 +115517,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Vera Cruz",
+    "lat": -13.054111,
+    "lon": -38.700778,
+    "data": "29/08/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Vera Cruz",
     "lat": -13.054111,
     "lon": -38.700778,

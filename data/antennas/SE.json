@@ -4314,8 +4314,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Estância",
-    "lat": -11.32417,
-    "lon": -37.28778,
+    "lat": -11.324389,
+    "lon": -37.287917,
     "data": "07/05/2003",
     "nova": false
   },
@@ -4323,8 +4323,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Estância",
-    "lat": -11.32417,
-    "lon": -37.28778,
+    "lat": -11.324389,
+    "lon": -37.287917,
     "data": "07/05/2003",
     "nova": false
   },
@@ -4332,8 +4332,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Estância",
-    "lat": -11.32417,
-    "lon": -37.28778,
+    "lat": -11.324389,
+    "lon": -37.287917,
     "data": "07/05/2003",
     "nova": false
   },
@@ -11082,15 +11082,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Barra dos Coqueiros",
-    "lat": -10.924333,
-    "lon": -37.019833,
-    "data": "18/09/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Barra dos Coqueiros",
     "lat": -10.920556,
     "lon": -37.027389,
     "data": "18/09/2024",
@@ -13575,8 +13566,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Barra dos Coqueiros",
-    "lat": -10.94389,
-    "lon": -37.03361,
+    "lat": -10.944138,
+    "lon": -37.033638,
     "data": "23/03/2004",
     "nova": false
   },
@@ -13584,8 +13575,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Barra dos Coqueiros",
-    "lat": -10.94389,
-    "lon": -37.03361,
+    "lat": -10.944138,
+    "lon": -37.033638,
     "data": "23/03/2004",
     "nova": false
   },
@@ -13593,8 +13584,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Barra dos Coqueiros",
-    "lat": -10.94389,
-    "lon": -37.03361,
+    "lat": -10.944138,
+    "lon": -37.033638,
     "data": "23/03/2004",
     "nova": false
   },
@@ -15297,7 +15288,7 @@
     "lat": -10.88044,
     "lon": -37.50574,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -15306,7 +15297,7 @@
     "lat": -10.921583,
     "lon": -37.293111,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -15927,7 +15918,7 @@
     "lat": -10.8855,
     "lon": -37.0027,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -15936,7 +15927,7 @@
     "lat": -10.8855,
     "lon": -37.0027,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",

@@ -2415,8 +2415,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Cajueiro da Praia",
-    "lat": -2.91194,
-    "lon": -41.41056,
+    "lat": -2.912111,
+    "lon": -41.410639,
     "data": "03/06/2020",
     "nova": false
   },
@@ -2424,8 +2424,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cajueiro da Praia",
-    "lat": -2.91194,
-    "lon": -41.41056,
+    "lat": -2.912111,
+    "lon": -41.410639,
+    "data": "03/06/2020",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cajueiro da Praia",
+    "lat": -2.912111,
+    "lon": -41.410639,
     "data": "03/06/2020",
     "nova": false
   },
@@ -10942,6 +10951,15 @@
     "lon": -42.416613,
     "data": "11/11/2025",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Morro Cabeça no Tempo",
+    "lat": -9.738669,
+    "lon": -43.979267,
+    "data": "11/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -19947,8 +19965,26 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Guadalupe",
+    "lat": -6.7856,
+    "lon": -43.5668,
+    "data": "20/08/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Guadalupe",
     "lat": -6.785556,
     "lon": -43.568917,
+    "data": "20/08/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Guadalupe",
+    "lat": -6.7856,
+    "lon": -43.5668,
     "data": "20/08/1999",
     "nova": false
   },
@@ -24702,7 +24738,7 @@
     "lat": -3.217389,
     "lon": -41.975703,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -24711,7 +24747,7 @@
     "lat": -3.284849,
     "lon": -41.912831,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",

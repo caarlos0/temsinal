@@ -20685,8 +20685,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Lucena",
-    "lat": -6.941358,
-    "lon": -34.869414,
+    "lat": -6.941138,
+    "lon": -34.869194,
     "data": "20/01/2006",
     "nova": false
   },
@@ -20694,8 +20694,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Lucena",
-    "lat": -6.941358,
-    "lon": -34.869414,
+    "lat": -6.941138,
+    "lon": -34.869194,
     "data": "20/01/2006",
     "nova": false
   },
@@ -20703,8 +20703,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Lucena",
-    "lat": -6.941358,
-    "lon": -34.869414,
+    "lat": -6.941138,
+    "lon": -34.869194,
+    "data": "20/01/2006",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Lucena",
+    "lat": -6.941138,
+    "lon": -34.869194,
     "data": "20/01/2006",
     "nova": false
   },
@@ -25447,7 +25456,7 @@
     "tecnologia": "2G",
     "municipio": "Carrapateira",
     "lat": -7.03725,
-    "lon": -38.34633,
+    "lon": -38.346139,
     "data": "23/04/2010",
     "nova": false
   },
@@ -25456,7 +25465,7 @@
     "tecnologia": "3G",
     "municipio": "Carrapateira",
     "lat": -7.03725,
-    "lon": -38.34633,
+    "lon": -38.346139,
     "data": "23/04/2010",
     "nova": false
   },
@@ -25465,7 +25474,7 @@
     "tecnologia": "4G",
     "municipio": "Carrapateira",
     "lat": -7.03725,
-    "lon": -38.34633,
+    "lon": -38.346139,
     "data": "23/04/2010",
     "nova": false
   },
@@ -30728,6 +30737,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Pitimbu",
+    "lat": -7.53725,
+    "lon": -34.830556,
+    "data": "27/04/2006",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Pitimbu",
     "lat": -7.53725,
     "lon": -34.830556,

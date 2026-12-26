@@ -43,9 +43,9 @@
     "nome": "Cruzeiro do Sul",
     "uf": "AC",
     "populacao": 99404,
-    "lat": -7.6195,
-    "lon": -72.6881,
-    "antenas": 82
+    "lat": -7.6185,
+    "lon": -72.6882,
+    "antenas": 85
   },
   "1200252": {
     "nome": "Epitaciolândia",
@@ -116,8 +116,8 @@
     "uf": "AC",
     "populacao": 390058,
     "lat": -9.9711,
-    "lon": -67.8241,
-    "antenas": 577
+    "lon": -67.824,
+    "antenas": 578
   },
   "1200427": {
     "nome": "Rodrigues Alves",
@@ -219,9 +219,9 @@
     "nome": "Barra de São Miguel",
     "uf": "AL",
     "populacao": 8124,
-    "lat": -9.8322,
-    "lon": -35.8907,
-    "antenas": 39
+    "lat": -9.832,
+    "lon": -35.8904,
+    "antenas": 40
   },
   "2700706": {
     "nome": "Batalha",
@@ -547,9 +547,9 @@
     "nome": "Maceió",
     "uf": "AL",
     "populacao": 995134,
-    "lat": -9.6193,
+    "lat": -9.6192,
     "lon": -35.7279,
-    "antenas": 1466
+    "antenas": 1469
   },
   "2704401": {
     "nome": "Major Isidoro",
@@ -731,9 +731,9 @@
     "nome": "Paripueira",
     "uf": "AL",
     "populacao": 14208,
-    "lat": -9.4598,
-    "lon": -35.547,
-    "antenas": 17
+    "lat": -9.4601,
+    "lon": -35.5472,
+    "antenas": 18
   },
   "2706505": {
     "nome": "Passo de Camaragibe",
@@ -747,9 +747,9 @@
     "nome": "Paulo Jacinto",
     "uf": "AL",
     "populacao": 6689,
-    "lat": -9.3707,
-    "lon": -36.3727,
-    "antenas": 5
+    "lat": -9.3708,
+    "lon": -36.3726,
+    "antenas": 6
   },
   "2706703": {
     "nome": "Penedo",
@@ -835,9 +835,9 @@
     "nome": "Rio Largo",
     "uf": "AL",
     "populacao": 97742,
-    "lat": -9.502,
-    "lon": -35.8269,
-    "antenas": 76
+    "lat": -9.5018,
+    "lon": -35.827,
+    "antenas": 77
   },
   "2707800": {
     "nome": "Roteiro",
@@ -1291,9 +1291,9 @@
     "nome": "Manaus",
     "uf": "AM",
     "populacao": 2327101,
-    "lat": -3.0702,
+    "lat": -3.0701,
     "lon": -59.9991,
-    "antenas": 3549
+    "antenas": 3552
   },
   "1302702": {
     "nome": "Manicoré",
@@ -1555,9 +1555,9 @@
     "nome": "Macapá",
     "uf": "AP",
     "populacao": 491987,
-    "lat": 0.0372,
-    "lon": -51.0745,
-    "antenas": 767
+    "lat": 0.0425,
+    "lon": -51.0705,
+    "antenas": 772
   },
   "1600402": {
     "nome": "Mazagão",
@@ -1923,9 +1923,9 @@
     "nome": "Barreiras",
     "uf": "BA",
     "populacao": 172521,
-    "lat": -12.1205,
-    "lon": -45.0441,
-    "antenas": 192
+    "lat": -12.121,
+    "lon": -45.0431,
+    "antenas": 195
   },
   "2903235": {
     "nome": "Barro Alto",
@@ -2156,7 +2156,7 @@
     "uf": "BA",
     "populacao": 18662,
     "lat": -13.4473,
-    "lon": -38.9393,
+    "lon": -38.9392,
     "antenas": 40
   },
   "2905503": {
@@ -2179,9 +2179,9 @@
     "nome": "Camaçari",
     "uf": "BA",
     "populacao": 323676,
-    "lat": -12.7216,
-    "lon": -38.2452,
-    "antenas": 571
+    "lat": -12.7215,
+    "lon": -38.2454,
+    "antenas": 573
   },
   "2905800": {
     "nome": "Camamu",
@@ -2435,9 +2435,9 @@
     "nome": "Conceição do Coité",
     "uf": "BA",
     "populacao": 71860,
-    "lat": -11.5657,
-    "lon": -39.2648,
-    "antenas": 31
+    "lat": -11.5646,
+    "lon": -39.2727,
+    "antenas": 33
   },
   "2908507": {
     "nome": "Conceição do Jacuípe",
@@ -2612,7 +2612,7 @@
     "uf": "BA",
     "populacao": 39880,
     "lat": -12.1322,
-    "lon": -37.9543,
+    "lon": -37.9544,
     "antenas": 42
   },
   "2910602": {
@@ -2675,9 +2675,9 @@
     "nome": "Firmino Alves",
     "uf": "BA",
     "populacao": 4981,
-    "lat": -14.9598,
-    "lon": -39.9228,
-    "antenas": 8
+    "lat": -14.9629,
+    "lon": -39.9227,
+    "antenas": 9
   },
   "2911006": {
     "nome": "Floresta Azul",
@@ -3011,9 +3011,9 @@
     "nome": "Itabela",
     "uf": "BA",
     "populacao": 29589,
-    "lat": -16.6303,
-    "lon": -39.5254,
-    "antenas": 29
+    "lat": -16.6438,
+    "lon": -39.5231,
+    "antenas": 31
   },
   "2914703": {
     "nome": "Itaberaba",
@@ -3139,9 +3139,9 @@
     "nome": "Itaparica",
     "uf": "BA",
     "populacao": 20339,
-    "lat": -12.9056,
-    "lon": -38.6539,
-    "antenas": 43
+    "lat": -12.9057,
+    "lon": -38.6535,
+    "antenas": 44
   },
   "2916203": {
     "nome": "Itapé",
@@ -3963,9 +3963,9 @@
     "nome": "Paulo Afonso",
     "uf": "BA",
     "populacao": 119686,
-    "lat": -9.4136,
-    "lon": -38.2239,
-    "antenas": 101
+    "lat": -9.4133,
+    "lon": -38.2248,
+    "antenas": 102
   },
   "2924058": {
     "nome": "Pé de Serra",
@@ -4187,9 +4187,9 @@
     "nome": "Retirolândia",
     "uf": "BA",
     "populacao": 14199,
-    "lat": -11.4929,
-    "lon": -39.4268,
-    "antenas": 7
+    "lat": -11.5014,
+    "lon": -39.4261,
+    "antenas": 8
   },
   "2926202": {
     "nome": "Riachão das Neves",
@@ -4267,9 +4267,9 @@
     "nome": "Rio Real",
     "uf": "BA",
     "populacao": 36938,
-    "lat": -11.4898,
-    "lon": -37.9289,
-    "antenas": 27
+    "lat": -11.4893,
+    "lon": -37.9324,
+    "antenas": 28
   },
   "2927101": {
     "nome": "Rodelas",
@@ -4301,7 +4301,7 @@
     "populacao": 2559945,
     "lat": -12.9519,
     "lon": -38.4561,
-    "antenas": 4078
+    "antenas": 4080
   },
   "2927507": {
     "nome": "Santa Bárbara",
@@ -4819,9 +4819,9 @@
     "nome": "Una",
     "uf": "BA",
     "populacao": 18117,
-    "lat": -15.2886,
-    "lon": -39.0284,
-    "antenas": 20
+    "lat": -15.286,
+    "lon": -39.0394,
+    "antenas": 22
   },
   "2932606": {
     "nome": "Urandi",
@@ -4899,9 +4899,9 @@
     "nome": "Vera Cruz",
     "uf": "BA",
     "populacao": 45386,
-    "lat": -13.0391,
-    "lon": -38.6939,
-    "antenas": 107
+    "lat": -13.0384,
+    "lon": -38.6947,
+    "antenas": 111
   },
   "2933257": {
     "nome": "Vereda",
@@ -4964,7 +4964,7 @@
     "uf": "CE",
     "populacao": 14374,
     "lat": -4.2204,
-    "lon": -38.7024,
+    "lon": -38.7043,
     "antenas": 8
   },
   "2300200": {
@@ -5051,9 +5051,9 @@
     "nome": "Aracati",
     "uf": "CE",
     "populacao": 79636,
-    "lat": -4.582,
-    "lon": -37.7469,
-    "antenas": 87
+    "lat": -4.5817,
+    "lon": -37.7486,
+    "antenas": 90
   },
   "2301208": {
     "nome": "Aracoiaba",
@@ -5123,9 +5123,9 @@
     "nome": "Banabuiú",
     "uf": "CE",
     "populacao": 17679,
-    "lat": -5.2781,
-    "lon": -38.9124,
-    "antenas": 15
+    "lat": -5.2636,
+    "lon": -38.9087,
+    "antenas": 17
   },
   "2301901": {
     "nome": "Barbalha",
@@ -5164,8 +5164,8 @@
     "uf": "CE",
     "populacao": 37308,
     "lat": -4.3264,
-    "lon": -38.8706,
-    "antenas": 25
+    "lon": -38.8702,
+    "antenas": 27
   },
   "2302206": {
     "nome": "Beberibe",
@@ -5203,9 +5203,9 @@
     "nome": "Camocim",
     "uf": "CE",
     "populacao": 65459,
-    "lat": -2.9037,
-    "lon": -40.8576,
-    "antenas": 35
+    "lat": -2.9057,
+    "lon": -40.8598,
+    "antenas": 36
   },
   "2302701": {
     "nome": "Campos Sales",
@@ -5251,9 +5251,9 @@
     "nome": "Caririaçu",
     "uf": "CE",
     "populacao": 27579,
-    "lat": -7.031,
-    "lon": -39.2653,
-    "antenas": 21
+    "lat": -7.0373,
+    "lon": -39.256,
+    "antenas": 23
   },
   "2303303": {
     "nome": "Cariús",
@@ -5299,9 +5299,9 @@
     "nome": "Caucaia",
     "uf": "CE",
     "populacao": 380944,
-    "lat": -3.7186,
-    "lon": -38.6887,
-    "antenas": 414
+    "lat": -3.7189,
+    "lon": -38.6903,
+    "antenas": 422
   },
   "2303808": {
     "nome": "Cedro",
@@ -5347,9 +5347,9 @@
     "nome": "Crateús",
     "uf": "CE",
     "populacao": 80435,
-    "lat": -5.2158,
-    "lon": -40.7045,
-    "antenas": 52
+    "lat": -5.2152,
+    "lon": -40.7069,
+    "antenas": 53
   },
   "2304202": {
     "nome": "Crato",
@@ -5771,9 +5771,9 @@
     "nome": "Madalena",
     "uf": "CE",
     "populacao": 17207,
-    "lat": -4.8173,
-    "lon": -39.5169,
-    "antenas": 24
+    "lat": -4.8153,
+    "lon": -39.5061,
+    "antenas": 27
   },
   "2307650": {
     "nome": "Maracanaú",
@@ -5851,9 +5851,9 @@
     "nome": "Miraíma",
     "uf": "CE",
     "populacao": 14912,
-    "lat": -3.5779,
-    "lon": -39.9023,
-    "antenas": 12
+    "lat": -3.5783,
+    "lon": -39.9135,
+    "antenas": 13
   },
   "2308401": {
     "nome": "Missão Velha",
@@ -6027,9 +6027,9 @@
     "nome": "Parambu",
     "uf": "CE",
     "populacao": 32916,
-    "lat": -6.1746,
-    "lon": -40.6715,
-    "antenas": 18
+    "lat": -6.1757,
+    "lon": -40.6769,
+    "antenas": 19
   },
   "2310407": {
     "nome": "Paramoti",
@@ -6187,9 +6187,9 @@
     "nome": "Russas",
     "uf": "CE",
     "populacao": 75073,
-    "lat": -4.896,
-    "lon": -38.0325,
-    "antenas": 59
+    "lat": -4.8928,
+    "lon": -38.0357,
+    "antenas": 60
   },
   "2311900": {
     "nome": "Saboeiro",
@@ -6227,9 +6227,9 @@
     "nome": "Santa Quitéria",
     "uf": "CE",
     "populacao": 41496,
-    "lat": -4.2822,
-    "lon": -40.1783,
-    "antenas": 32
+    "lat": -4.2791,
+    "lon": -40.1802,
+    "antenas": 33
   },
   "2312304": {
     "nome": "São Benedito",
@@ -6428,8 +6428,8 @@
     "uf": "DF",
     "populacao": 3009996,
     "lat": -15.8143,
-    "lon": -47.9363,
-    "antenas": 6739
+    "lon": -47.9362,
+    "antenas": 6758
   },
   "3200102": {
     "nome": "Afonso Cláudio",
@@ -6579,9 +6579,9 @@
     "nome": "Colatina",
     "uf": "ES",
     "populacao": 130043,
-    "lat": -19.5203,
-    "lon": -40.6464,
-    "antenas": 233
+    "lat": -19.5205,
+    "lon": -40.6452,
+    "antenas": 235
   },
   "3201605": {
     "nome": "Conceição da Barra",
@@ -6635,9 +6635,9 @@
     "nome": "Fundão",
     "uf": "ES",
     "populacao": 18941,
-    "lat": -19.9945,
-    "lon": -40.3207,
-    "antenas": 51
+    "lat": -19.9952,
+    "lon": -40.3176,
+    "antenas": 52
   },
   "3202256": {
     "nome": "Governador Lindenberg",
@@ -6659,9 +6659,9 @@
     "nome": "Guarapari",
     "uf": "ES",
     "populacao": 137659,
-    "lat": -20.6508,
-    "lon": -40.5018,
-    "antenas": 391
+    "lat": -20.6507,
+    "lon": -40.5015,
+    "antenas": 395
   },
   "3202454": {
     "nome": "Ibatiba",
@@ -6731,9 +6731,9 @@
     "nome": "Iúna",
     "uf": "ES",
     "populacao": 30626,
-    "lat": -20.3562,
-    "lon": -41.6001,
-    "antenas": 36
+    "lat": -20.356,
+    "lon": -41.5981,
+    "antenas": 37
   },
   "3203056": {
     "nome": "Jaguaré",
@@ -6755,9 +6755,9 @@
     "nome": "João Neiva",
     "uf": "ES",
     "populacao": 14203,
-    "lat": -19.7205,
-    "lon": -40.4157,
-    "antenas": 47
+    "lat": -19.7212,
+    "lon": -40.415,
+    "antenas": 48
   },
   "3203163": {
     "nome": "Laranja da Terra",
@@ -6787,9 +6787,9 @@
     "nome": "Marataízes",
     "uf": "ES",
     "populacao": 46461,
-    "lat": -21.0558,
-    "lon": -40.8344,
-    "antenas": 75
+    "lat": -21.0556,
+    "lon": -40.8346,
+    "antenas": 76
   },
   "3203346": {
     "nome": "Marechal Floriano",
@@ -6987,9 +6987,9 @@
     "nome": "Serra",
     "uf": "ES",
     "populacao": 586901,
-    "lat": -20.1786,
-    "lon": -40.2491,
-    "antenas": 817
+    "lat": -20.1784,
+    "lon": -40.249,
+    "antenas": 821
   },
   "3205010": {
     "nome": "Sooretama",
@@ -7053,7 +7053,7 @@
     "populacao": 343935,
     "lat": -20.2936,
     "lon": -40.3016,
-    "antenas": 975
+    "antenas": 979
   },
   "5200050": {
     "nome": "Abadia de Goiás",
@@ -7107,9 +7107,9 @@
     "nome": "Águas Lindas de Goiás",
     "uf": "GO",
     "populacao": 249978,
-    "lat": -15.7461,
-    "lon": -48.2815,
-    "antenas": 202
+    "lat": -15.7464,
+    "lon": -48.2816,
+    "antenas": 204
   },
   "5200308": {
     "nome": "Alexânia",
@@ -7181,7 +7181,7 @@
     "populacao": 424647,
     "lat": -16.3324,
     "lon": -48.9459,
-    "antenas": 555
+    "antenas": 556
   },
   "5201207": {
     "nome": "Anhanguera",
@@ -7524,8 +7524,8 @@
     "uf": "GO",
     "populacao": 124683,
     "lat": -18.1636,
-    "lon": -47.9291,
-    "antenas": 133
+    "lon": -47.9292,
+    "antenas": 134
   },
   "5205208": {
     "nome": "Caturaí",
@@ -7651,9 +7651,9 @@
     "nome": "Cumari",
     "uf": "GO",
     "populacao": 2947,
-    "lat": -18.2665,
+    "lat": -18.2666,
     "lon": -48.1483,
-    "antenas": 4
+    "antenas": 5
   },
   "5206701": {
     "nome": "Damianópolis",
@@ -7708,7 +7708,7 @@
     "uf": "GO",
     "populacao": 12010,
     "lat": -17.4249,
-    "lon": -49.969,
+    "lon": -49.9691,
     "antenas": 17
   },
   "5207501": {
@@ -7811,9 +7811,9 @@
     "nome": "Goiânia",
     "uf": "GO",
     "populacao": 1511709,
-    "lat": -16.679,
-    "lon": -49.2788,
-    "antenas": 2580
+    "lat": -16.6789,
+    "lon": -49.2787,
+    "antenas": 2586
   },
   "5208806": {
     "nome": "Goianira",
@@ -7835,9 +7835,9 @@
     "nome": "Goiatuba",
     "uf": "GO",
     "populacao": 37187,
-    "lat": -18.024,
+    "lat": -18.0238,
     "lon": -49.3614,
-    "antenas": 46
+    "antenas": 47
   },
   "5209150": {
     "nome": "Gouvelândia",
@@ -8683,9 +8683,9 @@
     "nome": "Santa Helena de Goiás",
     "uf": "GO",
     "populacao": 39719,
-    "lat": -17.8182,
+    "lat": -17.818,
     "lon": -50.5972,
-    "antenas": 42
+    "antenas": 43
   },
   "5219357": {
     "nome": "Santa Isabel",
@@ -8707,9 +8707,9 @@
     "nome": "Santa Rita do Novo Destino",
     "uf": "GO",
     "populacao": 2575,
-    "lat": -15.0114,
-    "lon": -49.0848,
-    "antenas": 5
+    "lat": -14.9874,
+    "lon": -49.0729,
+    "antenas": 6
   },
   "5219506": {
     "nome": "Santa Rosa de Goiás",
@@ -8771,9 +8771,9 @@
     "nome": "São Francisco de Goiás",
     "uf": "GO",
     "populacao": 6522,
-    "lat": -15.9155,
-    "lon": -49.2638,
-    "antenas": 6
+    "lat": -15.9203,
+    "lon": -49.253,
+    "antenas": 7
   },
   "5220009": {
     "nome": "São João d'Aliança",
@@ -9016,17 +9016,17 @@
     "nome": "Vila Propício",
     "uf": "GO",
     "populacao": 6073,
-    "lat": -15.3004,
-    "lon": -48.7811,
-    "antenas": 16
+    "lat": -15.2956,
+    "lon": -48.7731,
+    "antenas": 17
   },
   "2100055": {
     "nome": "Açailândia",
     "uf": "MA",
     "populacao": 110703,
-    "lat": -4.9195,
-    "lon": -47.4658,
-    "antenas": 118
+    "lat": -4.9202,
+    "lon": -47.4665,
+    "antenas": 119
   },
   "2100105": {
     "nome": "Afonso Cunha",
@@ -9433,8 +9433,8 @@
     "uf": "MA",
     "populacao": 163650,
     "lat": -4.8702,
-    "lon": -43.3472,
-    "antenas": 110
+    "lon": -43.3478,
+    "antenas": 111
   },
   "2103109": {
     "nome": "Cedral",
@@ -9560,9 +9560,9 @@
     "nome": "Esperantinópolis",
     "uf": "MA",
     "populacao": 18743,
-    "lat": -4.8774,
-    "lon": -44.8804,
-    "antenas": 5
+    "lat": -4.8777,
+    "lon": -44.8803,
+    "antenas": 6
   },
   "2104057": {
     "nome": "Estreito",
@@ -9637,12 +9637,9 @@
     "antenas": 8
   },
   "2104552": {
-    "nome": "Governador Edison Lobão",
+    "nome": "Ribeirãozinho do Maranhão",
     "uf": "MA",
-    "populacao": 19010,
-    "lat": -5.7182,
-    "lon": -47.3743,
-    "antenas": 10
+    "populacao": 19010
   },
   "2104602": {
     "nome": "Governador Eugênio Barros",
@@ -10057,8 +10054,8 @@
     "uf": "MA",
     "populacao": 153903,
     "lat": -2.5289,
-    "lon": -44.156,
-    "antenas": 138
+    "lon": -44.1562,
+    "antenas": 139
   },
   "2107605": {
     "nome": "Palmeirândia",
@@ -10168,9 +10165,9 @@
     "nome": "Pinheiro",
     "uf": "MA",
     "populacao": 88241,
-    "lat": -2.5314,
+    "lat": -2.5313,
     "lon": -45.103,
-    "antenas": 42
+    "antenas": 43
   },
   "2108702": {
     "nome": "Pio XII",
@@ -10504,9 +10501,9 @@
     "nome": "São Luís",
     "uf": "MA",
     "populacao": 1090229,
-    "lat": -2.5535,
-    "lon": -44.264,
-    "antenas": 1611
+    "lat": -2.5534,
+    "lon": -44.2639,
+    "antenas": 1621
   },
   "2111409": {
     "nome": "São Luís Gonzaga do Maranhão",
@@ -11528,8 +11525,8 @@
     "nome": "Brumadinho",
     "uf": "MG",
     "populacao": 41382,
-    "lat": -20.1538,
-    "lon": -44.1284,
+    "lat": -20.1539,
+    "lon": -44.1285,
     "antenas": 125
   },
   "3109105": {
@@ -11872,9 +11869,9 @@
     "nome": "Capitólio",
     "uf": "MG",
     "populacao": 11111,
-    "lat": -20.6326,
-    "lon": -46.0475,
-    "antenas": 41
+    "lat": -20.633,
+    "lon": -46.0515,
+    "antenas": 43
   },
   "3112901": {
     "nome": "Caputira",
@@ -12272,9 +12269,9 @@
     "nome": "Conceição das Alagoas",
     "uf": "MG",
     "populacao": 30589,
-    "lat": -19.9401,
-    "lon": -48.318,
-    "antenas": 30
+    "lat": -19.9348,
+    "lon": -48.3225,
+    "antenas": 31
   },
   "3117405": {
     "nome": "Conceição de Ipanema",
@@ -12729,8 +12726,8 @@
     "uf": "MG",
     "populacao": 244769,
     "lat": -20.1438,
-    "lon": -44.8932,
-    "antenas": 395
+    "lon": -44.8933,
+    "antenas": 397
   },
   "3122355": {
     "nome": "Divisa Alegre",
@@ -12912,9 +12909,9 @@
     "nome": "Esmeraldas",
     "uf": "MG",
     "populacao": 94543,
-    "lat": -19.7574,
-    "lon": -44.2324,
-    "antenas": 124
+    "lat": -19.7583,
+    "lon": -44.2302,
+    "antenas": 127
   },
   "3124203": {
     "nome": "Espera Feliz",
@@ -13064,9 +13061,9 @@
     "nome": "Fervedouro",
     "uf": "MG",
     "populacao": 10716,
-    "lat": -20.7116,
-    "lon": -42.3196,
-    "antenas": 16
+    "lat": -20.7087,
+    "lon": -42.3191,
+    "antenas": 17
   },
   "3126000": {
     "nome": "Florestal",
@@ -13448,8 +13445,8 @@
     "nome": "Ibiraci",
     "uf": "MG",
     "populacao": 10753,
-    "lat": -20.4284,
-    "lon": -47.1119,
+    "lat": -20.4281,
+    "lon": -47.1121,
     "antenas": 13
   },
   "3129806": {
@@ -13656,9 +13653,9 @@
     "nome": "Itabirito",
     "uf": "MG",
     "populacao": 56818,
-    "lat": -20.2668,
-    "lon": -43.8207,
-    "antenas": 110
+    "lat": -20.266,
+    "lon": -43.8202,
+    "antenas": 113
   },
   "3132008": {
     "nome": "Itacambira",
@@ -14192,9 +14189,9 @@
     "nome": "Lagoa Grande",
     "uf": "MG",
     "populacao": 9257,
-    "lat": -17.795,
-    "lon": -46.5237,
-    "antenas": 14
+    "lat": -17.7849,
+    "lon": -46.5174,
+    "antenas": 15
   },
   "3137601": {
     "nome": "Lagoa Santa",
@@ -14960,9 +14957,9 @@
     "nome": "Novo Cruzeiro",
     "uf": "MG",
     "populacao": 27094,
-    "lat": -17.4387,
-    "lon": -41.9232,
-    "antenas": 25
+    "lat": -17.4452,
+    "lon": -41.9161,
+    "antenas": 31
   },
   "3145356": {
     "nome": "Novo Oriente de Minas",
@@ -14977,7 +14974,7 @@
     "uf": "MG",
     "populacao": 4594,
     "lat": -15.9965,
-    "lon": -42.4166,
+    "lon": -42.4146,
     "antenas": 7
   },
   "3145406": {
@@ -15224,9 +15221,9 @@
     "nome": "Passos",
     "uf": "MG",
     "populacao": 117349,
-    "lat": -20.7208,
-    "lon": -46.6027,
-    "antenas": 134
+    "lat": -20.7197,
+    "lon": -46.603,
+    "antenas": 136
   },
   "3147956": {
     "nome": "Patis",
@@ -15248,9 +15245,9 @@
     "nome": "Patrocínio",
     "uf": "MG",
     "populacao": 94834,
-    "lat": -18.9438,
-    "lon": -47.0219,
-    "antenas": 132
+    "lat": -18.9436,
+    "lon": -47.0216,
+    "antenas": 134
   },
   "3148202": {
     "nome": "Patrocínio do Muriaé",
@@ -15304,9 +15301,9 @@
     "nome": "Pedra Bonita",
     "uf": "MG",
     "populacao": 7638,
-    "lat": -20.5139,
-    "lon": -42.3385,
-    "antenas": 11
+    "lat": -20.5164,
+    "lon": -42.3429,
+    "antenas": 12
   },
   "3148806": {
     "nome": "Pedra do Anta",
@@ -15848,9 +15845,9 @@
     "nome": "Ribeirão das Neves",
     "uf": "MG",
     "populacao": 348996,
-    "lat": -19.784,
-    "lon": -44.0657,
-    "antenas": 314
+    "lat": -19.7839,
+    "lon": -44.0658,
+    "antenas": 316
   },
   "3154705": {
     "nome": "Ribeirão Vermelho",
@@ -16576,9 +16573,9 @@
     "nome": "São João da Ponte",
     "uf": "MG",
     "populacao": 24128,
-    "lat": -15.9233,
-    "lon": -43.9949,
-    "antenas": 28
+    "lat": -15.9238,
+    "lon": -43.992,
+    "antenas": 29
   },
   "3162450": {
     "nome": "São João das Missões",
@@ -17264,9 +17261,9 @@
     "nome": "Três Marias",
     "uf": "MG",
     "populacao": 30040,
-    "lat": -18.2333,
-    "lon": -45.2054,
-    "antenas": 37
+    "lat": -18.2322,
+    "lon": -45.2069,
+    "antenas": 39
   },
   "3169406": {
     "nome": "Três Pontas",
@@ -17360,9 +17357,9 @@
     "nome": "Unaí",
     "uf": "MG",
     "populacao": 91884,
-    "lat": -16.3401,
-    "lon": -46.8502,
-    "antenas": 97
+    "lat": -16.3444,
+    "lon": -46.849,
+    "antenas": 98
   },
   "3170438": {
     "nome": "União de Minas",
@@ -17480,9 +17477,9 @@
     "nome": "Veríssimo",
     "uf": "MG",
     "populacao": 3476,
-    "lat": -19.687,
-    "lon": -48.3294,
-    "antenas": 11
+    "lat": -19.678,
+    "lon": -48.3171,
+    "antenas": 10
   },
   "3171154": {
     "nome": "Vermelho Novo",
@@ -18160,9 +18157,9 @@
     "nome": "Sidrolândia",
     "uf": "MS",
     "populacao": 50079,
-    "lat": -20.9816,
-    "lon": -54.973,
-    "antenas": 58
+    "lat": -20.9801,
+    "lon": -54.9717,
+    "antenas": 59
   },
   "5007935": {
     "nome": "Sonora",
@@ -18234,7 +18231,7 @@
     "populacao": 63017,
     "lat": -9.8786,
     "lon": -56.0769,
-    "antenas": 50
+    "antenas": 51
   },
   "5100300": {
     "nome": "Alto Araguaia",
@@ -18717,9 +18714,9 @@
     "nome": "Lucas do Rio Verde",
     "uf": "MT",
     "populacao": 99291,
-    "lat": -13.0591,
-    "lon": -55.9568,
-    "antenas": 110
+    "lat": -13.0624,
+    "lon": -55.9579,
+    "antenas": 111
   },
   "5105309": {
     "nome": "Luciara",
@@ -19221,9 +19218,9 @@
     "nome": "Sorriso",
     "uf": "MT",
     "populacao": 128727,
-    "lat": -12.6459,
-    "lon": -55.6911,
-    "antenas": 157
+    "lat": -12.6453,
+    "lon": -55.6915,
+    "antenas": 158
   },
   "5107941": {
     "nome": "Tabaporã",
@@ -19421,9 +19418,9 @@
     "nome": "Ananindeua",
     "uf": "PA",
     "populacao": 510563,
-    "lat": -1.3613,
-    "lon": -48.3974,
-    "antenas": 709
+    "lat": -1.3614,
+    "lon": -48.3975,
+    "antenas": 712
   },
   "1500859": {
     "nome": "Anapu",
@@ -19493,9 +19490,9 @@
     "nome": "Belém",
     "uf": "PA",
     "populacao": 1396157,
-    "lat": -1.3927,
+    "lat": -1.3925,
     "lon": -48.4656,
-    "antenas": 2535
+    "antenas": 2538
   },
   "1501451": {
     "nome": "Belterra",
@@ -19533,9 +19530,9 @@
     "nome": "Bragança",
     "uf": "PA",
     "populacao": 133268,
-    "lat": -1.0379,
-    "lon": -46.75,
-    "antenas": 110
+    "lat": -1.0381,
+    "lon": -46.7503,
+    "antenas": 111
   },
   "1501725": {
     "nome": "Brasil Novo",
@@ -19869,9 +19866,9 @@
     "nome": "Marabá",
     "uf": "PA",
     "populacao": 293344,
-    "lat": -5.3773,
-    "lon": -49.162,
-    "antenas": 434
+    "lat": -5.3771,
+    "lon": -49.1618,
+    "antenas": 436
   },
   "1504307": {
     "nome": "Maracanã",
@@ -19885,9 +19882,9 @@
     "nome": "Marapanim",
     "uf": "PA",
     "populacao": 28210,
-    "lat": -0.7331,
-    "lon": -47.6771,
-    "antenas": 38
+    "lat": -0.7384,
+    "lon": -47.6795,
+    "antenas": 39
   },
   "1504422": {
     "nome": "Marituba",
@@ -20061,9 +20058,9 @@
     "nome": "Parauapebas",
     "uf": "PA",
     "populacao": 312427,
-    "lat": -6.0709,
-    "lon": -49.9288,
-    "antenas": 340
+    "lat": -6.071,
+    "lon": -49.9286,
+    "antenas": 343
   },
   "1505551": {
     "nome": "Pau D'Arco",
@@ -20085,9 +20082,9 @@
     "nome": "Piçarra",
     "uf": "PA",
     "populacao": 13390,
-    "lat": -6.5166,
-    "lon": -48.896,
-    "antenas": 10
+    "lat": -6.507,
+    "lon": -48.9195,
+    "antenas": 11
   },
   "1505650": {
     "nome": "Placas",
@@ -20934,7 +20931,7 @@
     "uf": "PB",
     "populacao": 2363,
     "lat": -7.0373,
-    "lon": -38.3463,
+    "lon": -38.3462,
     "antenas": 4
   },
   "2504157": {
@@ -21357,9 +21354,9 @@
     "nome": "Lucena",
     "uf": "PB",
     "populacao": 13153,
-    "lat": -6.9195,
-    "lon": -34.8704,
-    "antenas": 19
+    "lat": -6.9205,
+    "lon": -34.8703,
+    "antenas": 20
   },
   "2508703": {
     "nome": "Mãe d'Água",
@@ -21669,9 +21666,9 @@
     "nome": "Pitimbu",
     "uf": "PB",
     "populacao": 17168,
-    "lat": -7.4942,
-    "lon": -34.8172,
-    "antenas": 21
+    "lat": -7.4962,
+    "lon": -34.8178,
+    "antenas": 22
   },
   "2512002": {
     "nome": "Pocinhos",
@@ -22522,9 +22519,9 @@
     "nome": "Cabo de Santo Agostinho",
     "uf": "PE",
     "populacao": 219044,
-    "lat": -8.2903,
-    "lon": -35.0004,
-    "antenas": 323
+    "lat": -8.29,
+    "lon": -35.0002,
+    "antenas": 326
   },
   "2603009": {
     "nome": "Cabrobó",
@@ -22827,8 +22824,8 @@
     "uf": "PE",
     "populacao": 85806,
     "lat": -7.6058,
-    "lon": -34.927,
-    "antenas": 117
+    "lon": -34.9267,
+    "antenas": 118
   },
   "2606309": {
     "nome": "Granito",
@@ -22906,9 +22903,9 @@
     "nome": "Ipojuca",
     "uf": "PE",
     "populacao": 107370,
-    "lat": -8.4452,
-    "lon": -35.016,
-    "antenas": 299
+    "lat": -8.4451,
+    "lon": -35.0158,
+    "antenas": 300
   },
   "2607307": {
     "nome": "Ipubi",
@@ -22938,9 +22935,9 @@
     "nome": "Ilha de Itamaracá",
     "uf": "PE",
     "populacao": 25778,
-    "lat": -7.7574,
-    "lon": -34.835,
-    "antenas": 48
+    "lat": -7.7582,
+    "lon": -34.8352,
+    "antenas": 49
   },
   "2607653": {
     "nome": "Itambé",
@@ -23146,9 +23143,9 @@
     "nome": "Moreno",
     "uf": "PE",
     "populacao": 57661,
-    "lat": -8.1139,
-    "lon": -35.1041,
-    "antenas": 68
+    "lat": -8.1149,
+    "lon": -35.1039,
+    "antenas": 69
   },
   "2609501": {
     "nome": "Nazaré da Mata",
@@ -23162,9 +23159,9 @@
     "nome": "Olinda",
     "uf": "PE",
     "populacao": 364087,
-    "lat": -7.9961,
-    "lon": -34.8589,
-    "antenas": 415
+    "lat": -7.9963,
+    "lon": -34.859,
+    "antenas": 417
   },
   "2609709": {
     "nome": "Orobó",
@@ -23332,7 +23329,7 @@
     "populacao": 1588983,
     "lat": -8.0671,
     "lon": -34.9098,
-    "antenas": 2529
+    "antenas": 2530
   },
   "2611705": {
     "nome": "Riacho das Almas",
@@ -23498,9 +23495,9 @@
     "nome": "São José da Coroa Grande",
     "uf": "PE",
     "populacao": 19549,
-    "lat": -8.8929,
-    "lon": -35.15,
-    "antenas": 27
+    "lat": -8.8932,
+    "lon": -35.1499,
+    "antenas": 28
   },
   "2613503": {
     "nome": "São José do Belmonte",
@@ -24082,9 +24079,9 @@
     "nome": "Cajueiro da Praia",
     "uf": "PI",
     "populacao": 8284,
-    "lat": -2.9221,
-    "lon": -41.3667,
-    "antenas": 14
+    "lat": -2.9214,
+    "lon": -41.3697,
+    "antenas": 15
   },
   "2202091": {
     "nome": "Caldeirão Grande do Piauí",
@@ -24482,9 +24479,9 @@
     "nome": "Guadalupe",
     "uf": "PI",
     "populacao": 10482,
-    "lat": -6.7905,
-    "lon": -43.5691,
-    "antenas": 11
+    "lat": -6.7898,
+    "lon": -43.5688,
+    "antenas": 13
   },
   "2204550": {
     "nome": "Guaribas",
@@ -24818,9 +24815,9 @@
     "nome": "Morro Cabeça no Tempo",
     "uf": "PI",
     "populacao": 4453,
-    "lat": -9.7364,
-    "lon": -43.9235,
-    "antenas": 5
+    "lat": -9.7367,
+    "lon": -43.9328,
+    "antenas": 6
   },
   "2206670": {
     "nome": "Morro do Chapéu do Piauí",
@@ -25634,9 +25631,9 @@
     "nome": "Ampére",
     "uf": "PR",
     "populacao": 20479,
-    "lat": -25.9195,
-    "lon": -53.4711,
-    "antenas": 15
+    "lat": -25.9232,
+    "lon": -53.4661,
+    "antenas": 16
   },
   "4101051": {
     "nome": "Anahy",
@@ -26074,9 +26071,9 @@
     "nome": "Capitão Leônidas Marques",
     "uf": "PR",
     "populacao": 14754,
-    "lat": -25.4861,
-    "lon": -53.5692,
-    "antenas": 12
+    "lat": -25.4888,
+    "lon": -53.5711,
+    "antenas": 13
   },
   "4104659": {
     "nome": "Carambeí",
@@ -26114,9 +26111,9 @@
     "nome": "Catanduvas",
     "uf": "PR",
     "populacao": 10636,
-    "lat": -25.2356,
-    "lon": -53.179,
-    "antenas": 8
+    "lat": -25.2203,
+    "lon": -53.1731,
+    "antenas": 9
   },
   "4105102": {
     "nome": "Centenário do Sul",
@@ -26300,7 +26297,7 @@
     "populacao": 1832183,
     "lat": -25.4531,
     "lon": -49.2767,
-    "antenas": 3734
+    "antenas": 3735
   },
   "4107009": {
     "nome": "Curiúva",
@@ -26514,9 +26511,9 @@
     "nome": "Francisco Beltrão",
     "uf": "PR",
     "populacao": 103424,
-    "lat": -26.0651,
-    "lon": -53.0619,
-    "antenas": 93
+    "lat": -26.0646,
+    "lon": -53.0656,
+    "antenas": 95
   },
   "4108452": {
     "nome": "Foz do Jordão",
@@ -26618,17 +26615,17 @@
     "nome": "Guaraniaçu",
     "uf": "PR",
     "populacao": 13718,
-    "lat": -25.1157,
-    "lon": -52.8294,
-    "antenas": 11
+    "lat": -25.1165,
+    "lon": -52.8223,
+    "antenas": 12
   },
   "4109401": {
     "nome": "Guarapuava",
     "uf": "PR",
     "populacao": 190542,
-    "lat": -25.3912,
-    "lon": -51.4715,
-    "antenas": 249
+    "lat": -25.3909,
+    "lon": -51.4696,
+    "antenas": 251
   },
   "4109500": {
     "nome": "Guaraqueçaba",
@@ -26666,9 +26663,9 @@
     "nome": "Ibema",
     "uf": "PR",
     "populacao": 6352,
-    "lat": -25.1317,
-    "lon": -53.0201,
-    "antenas": 10
+    "lat": -25.1293,
+    "lon": -53.0212,
+    "antenas": 11
   },
   "4109807": {
     "nome": "Ibiporã",
@@ -27026,9 +27023,9 @@
     "nome": "Laranjeiras do Sul",
     "uf": "PR",
     "populacao": 33267,
-    "lat": -25.395,
-    "lon": -52.4065,
-    "antenas": 26
+    "lat": -25.3925,
+    "lon": -52.4086,
+    "antenas": 29
   },
   "4113403": {
     "nome": "Leópolis",
@@ -27050,9 +27047,9 @@
     "nome": "Lindoeste",
     "uf": "PR",
     "populacao": 5208,
-    "lat": -25.2631,
-    "lon": -53.5766,
-    "antenas": 14
+    "lat": -25.2577,
+    "lon": -53.5784,
+    "antenas": 15
   },
   "4113502": {
     "nome": "Loanda",
@@ -27075,8 +27072,8 @@
     "uf": "PR",
     "populacao": 584465,
     "lat": -23.3201,
-    "lon": -51.1632,
-    "antenas": 926
+    "lon": -51.1633,
+    "antenas": 925
   },
   "4113734": {
     "nome": "Luiziana",
@@ -27186,8 +27183,8 @@
     "nome": "Marialva",
     "uf": "PR",
     "populacao": 45360,
-    "lat": -23.4898,
-    "lon": -51.8115,
+    "lat": -23.4897,
+    "lon": -51.8114,
     "antenas": 45
   },
   "4114906": {
@@ -27242,9 +27239,9 @@
     "nome": "Marmeleiro",
     "uf": "PR",
     "populacao": 16728,
-    "lat": -26.176,
-    "lon": -53.0484,
-    "antenas": 13
+    "lat": -26.1725,
+    "lon": -53.0478,
+    "antenas": 14
   },
   "4115457": {
     "nome": "Marquinho",
@@ -27754,9 +27751,9 @@
     "nome": "Pontal do Paraná",
     "uf": "PR",
     "populacao": 33730,
-    "lat": -25.6375,
-    "lon": -48.4306,
-    "antenas": 89
+    "lat": -25.638,
+    "lon": -48.431,
+    "antenas": 90
   },
   "4120002": {
     "nome": "Porecatu",
@@ -28058,9 +28055,9 @@
     "nome": "Rosário do Ivaí",
     "uf": "PR",
     "populacao": 5475,
-    "lat": -24.2719,
-    "lon": -51.2465,
-    "antenas": 12
+    "lat": -24.2735,
+    "lon": -51.2423,
+    "antenas": 13
   },
   "4122701": {
     "nome": "Sabáudia",
@@ -28098,9 +28095,9 @@
     "nome": "Santa Amélia",
     "uf": "PR",
     "populacao": 3333,
-    "lat": -23.2692,
-    "lon": -50.4179,
-    "antenas": 11
+    "lat": -23.269,
+    "lon": -50.4188,
+    "antenas": 12
   },
   "4123204": {
     "nome": "Santa Cecília do Pavão",
@@ -28202,8 +28199,8 @@
     "nome": "Santa Tereza do Oeste",
     "uf": "PR",
     "populacao": 14113,
-    "lat": -25.0814,
-    "lon": -53.6092,
+    "lat": -25.0812,
+    "lon": -53.609,
     "antenas": 13
   },
   "4124053": {
@@ -28562,9 +28559,9 @@
     "nome": "Tibagi",
     "uf": "PR",
     "populacao": 20408,
-    "lat": -24.6814,
-    "lon": -50.4951,
-    "antenas": 41
+    "lat": -24.6849,
+    "lon": -50.4949,
+    "antenas": 43
   },
   "4127601": {
     "nome": "Tijucas do Sul",
@@ -28762,9 +28759,9 @@
     "nome": "Araruama",
     "uf": "RJ",
     "populacao": 137922,
-    "lat": -22.853,
-    "lon": -42.321,
-    "antenas": 215
+    "lat": -22.8533,
+    "lon": -42.3211,
+    "antenas": 217
   },
   "3300225": {
     "nome": "Areal",
@@ -28802,17 +28799,17 @@
     "nome": "Barra Mansa",
     "uf": "RJ",
     "populacao": 181675,
-    "lat": -22.5333,
+    "lat": -22.5334,
     "lon": -44.1737,
-    "antenas": 200
+    "antenas": 202
   },
   "3300456": {
     "nome": "Belford Roxo",
     "uf": "RJ",
     "populacao": 518442,
-    "lat": -22.7385,
-    "lon": -43.3811,
-    "antenas": 578
+    "lat": -22.7386,
+    "lon": -43.381,
+    "antenas": 580
   },
   "3300506": {
     "nome": "Bom Jardim",
@@ -28876,7 +28873,7 @@
     "populacao": 519378,
     "lat": -21.7705,
     "lon": -41.3154,
-    "antenas": 891
+    "antenas": 892
   },
   "3301108": {
     "nome": "Cantagalo",
@@ -28915,8 +28912,8 @@
     "uf": "RJ",
     "populacao": 21771,
     "lat": -22.0835,
-    "lon": -41.8442,
-    "antenas": 18
+    "lon": -41.8385,
+    "antenas": 19
   },
   "3301504": {
     "nome": "Cordeiro",
@@ -28962,9 +28959,9 @@
     "nome": "Iguaba Grande",
     "uf": "RJ",
     "populacao": 29681,
-    "lat": -22.8356,
-    "lon": -42.2244,
-    "antenas": 40
+    "lat": -22.8352,
+    "lon": -42.2242,
+    "antenas": 41
   },
   "3301900": {
     "nome": "Itaboraí",
@@ -28978,9 +28975,9 @@
     "nome": "Itaguaí",
     "uf": "RJ",
     "populacao": 124040,
-    "lat": -22.875,
-    "lon": -43.799,
-    "antenas": 195
+    "lat": -22.8752,
+    "lon": -43.7991,
+    "antenas": 196
   },
   "3302056": {
     "nome": "Italva",
@@ -28994,9 +28991,9 @@
     "nome": "Itaocara",
     "uf": "RJ",
     "populacao": 23646,
-    "lat": -21.7031,
-    "lon": -42.0828,
-    "antenas": 18
+    "lat": -21.7036,
+    "lon": -42.0855,
+    "antenas": 19
   },
   "3302205": {
     "nome": "Itaperuna",
@@ -29010,9 +29007,9 @@
     "nome": "Itatiaia",
     "uf": "RJ",
     "populacao": 32721,
-    "lat": -22.4526,
-    "lon": -44.5501,
-    "antenas": 70
+    "lat": -22.4532,
+    "lon": -44.5507,
+    "antenas": 71
   },
   "3302270": {
     "nome": "Japeri",
@@ -29067,8 +29064,8 @@
     "uf": "RJ",
     "populacao": 212703,
     "lat": -22.9347,
-    "lon": -42.8592,
-    "antenas": 261
+    "lon": -42.8584,
+    "antenas": 262
   },
   "3302809": {
     "nome": "Mendes",
@@ -29082,9 +29079,9 @@
     "nome": "Mesquita",
     "uf": "RJ",
     "populacao": 178780,
-    "lat": -22.7847,
+    "lat": -22.7848,
     "lon": -43.4241,
-    "antenas": 139
+    "antenas": 143
   },
   "3302908": {
     "nome": "Miguel Pereira",
@@ -29114,9 +29111,9 @@
     "nome": "Nilópolis",
     "uf": "RJ",
     "populacao": 155478,
-    "lat": -22.8091,
-    "lon": -43.4155,
-    "antenas": 115
+    "lat": -22.809,
+    "lon": -43.4156,
+    "antenas": 116
   },
   "3303302": {
     "nome": "Niterói",
@@ -29210,9 +29207,9 @@
     "nome": "Porto Real",
     "uf": "RJ",
     "populacao": 21101,
-    "lat": -22.4309,
+    "lat": -22.431,
     "lon": -44.3228,
-    "antenas": 34
+    "antenas": 36
   },
   "3304128": {
     "nome": "Quatis",
@@ -29226,9 +29223,9 @@
     "nome": "Queimados",
     "uf": "RJ",
     "populacao": 149155,
-    "lat": -22.7186,
+    "lat": -22.7185,
     "lon": -43.5727,
-    "antenas": 150
+    "antenas": 151
   },
   "3304151": {
     "nome": "Quissamã",
@@ -29242,9 +29239,9 @@
     "nome": "Resende",
     "uf": "RJ",
     "populacao": 137739,
-    "lat": -22.4652,
-    "lon": -44.4645,
-    "antenas": 169
+    "lat": -22.4651,
+    "lon": -44.4643,
+    "antenas": 170
   },
   "3304300": {
     "nome": "Rio Bonito",
@@ -29274,17 +29271,17 @@
     "nome": "Rio das Ostras",
     "uf": "RJ",
     "populacao": 168626,
-    "lat": -22.5057,
-    "lon": -41.9412,
-    "antenas": 214
+    "lat": -22.5059,
+    "lon": -41.9414,
+    "antenas": 215
   },
   "3304557": {
     "nome": "Rio de Janeiro",
     "uf": "RJ",
     "populacao": 6731133,
-    "lat": -22.9245,
+    "lat": -22.9246,
     "lon": -43.3221,
-    "antenas": 12865
+    "antenas": 12904
   },
   "3304607": {
     "nome": "Santa Maria Madalena",
@@ -29386,17 +29383,17 @@
     "nome": "Saquarema",
     "uf": "RJ",
     "populacao": 95355,
-    "lat": -22.9055,
-    "lon": -42.4965,
-    "antenas": 153
+    "lat": -22.9051,
+    "lon": -42.4956,
+    "antenas": 155
   },
   "3305554": {
     "nome": "Seropédica",
     "uf": "RJ",
     "populacao": 84821,
-    "lat": -22.7589,
-    "lon": -43.6844,
-    "antenas": 94
+    "lat": -22.7594,
+    "lon": -43.684,
+    "antenas": 95
   },
   "3305604": {
     "nome": "Silva Jardim",
@@ -29426,9 +29423,9 @@
     "nome": "Teresópolis",
     "uf": "RJ",
     "populacao": 176772,
-    "lat": -22.3881,
-    "lon": -42.9393,
-    "antenas": 341
+    "lat": -22.3878,
+    "lon": -42.9389,
+    "antenas": 342
   },
   "3305901": {
     "nome": "Trajano de Moraes",
@@ -29758,7 +29755,7 @@
     "populacao": 273952,
     "lat": -5.9167,
     "lon": -35.2323,
-    "antenas": 304
+    "antenas": 305
   },
   "2403301": {
     "nome": "Encanto",
@@ -29868,9 +29865,9 @@
     "nome": "Guamaré",
     "uf": "RN",
     "populacao": 16197,
-    "lat": -5.1383,
-    "lon": -36.3386,
-    "antenas": 21
+    "lat": -5.138,
+    "lon": -36.3432,
+    "antenas": 24
   },
   "2404606": {
     "nome": "Ielmo Marinho",
@@ -30132,9 +30129,9 @@
     "nome": "Maxaranguape",
     "uf": "RN",
     "populacao": 10535,
-    "lat": -5.4768,
-    "lon": -35.2816,
-    "antenas": 21
+    "lat": -5.474,
+    "lon": -35.2831,
+    "antenas": 22
   },
   "2407609": {
     "nome": "Messias Targino",
@@ -30182,7 +30179,7 @@
     "populacao": 783196,
     "lat": -5.8093,
     "lon": -35.2207,
-    "antenas": 1315
+    "antenas": 1316
   },
   "2408201": {
     "nome": "Nísia Floresta",
@@ -30252,9 +30249,9 @@
     "nome": "Rio do Fogo",
     "uf": "RN",
     "populacao": 10711,
-    "lat": -5.289,
-    "lon": -35.3879,
-    "antenas": 11
+    "lat": -5.2929,
+    "lon": -35.3861,
+    "antenas": 12
   },
   "2409100": {
     "nome": "Passa e Fica",
@@ -30364,9 +30361,9 @@
     "nome": "Porto do Mangue",
     "uf": "RN",
     "populacao": 5345,
-    "lat": -5.0659,
-    "lon": -36.7793,
-    "antenas": 5
+    "lat": -5.0654,
+    "lon": -36.7789,
+    "antenas": 6
   },
   "2410306": {
     "nome": "Serra Caiada",
@@ -30940,9 +30937,9 @@
     "nome": "Porto Velho",
     "uf": "RO",
     "populacao": 520379,
-    "lat": -8.7864,
+    "lat": -8.7865,
     "lon": -63.9059,
-    "antenas": 810
+    "antenas": 811
   },
   "1100254": {
     "nome": "Presidente Médici",
@@ -31100,9 +31097,9 @@
     "nome": "Itapuã do Oeste",
     "uf": "RO",
     "populacao": 9247,
-    "lat": -9.1738,
-    "lon": -63.2058,
-    "antenas": 13
+    "lat": -9.1992,
+    "lon": -63.1951,
+    "antenas": 16
   },
   "1101203": {
     "nome": "Ministro Andreazza",
@@ -31417,9 +31414,9 @@
     "nome": "Alto Alegre",
     "uf": "RS",
     "populacao": 1837,
-    "lat": -28.7901,
-    "lon": -52.9961,
-    "antenas": 12
+    "lat": -28.7943,
+    "lon": -52.9949,
+    "antenas": 13
   },
   "4300570": {
     "nome": "Alto Feliz",
@@ -32209,9 +32206,9 @@
     "nome": "Cidreira",
     "uf": "RS",
     "populacao": 17584,
-    "lat": -30.1783,
-    "lon": -50.2144,
-    "antenas": 54
+    "lat": -30.179,
+    "lon": -50.2146,
+    "antenas": 55
   },
   "4305504": {
     "nome": "Ciríaco",
@@ -32433,9 +32430,9 @@
     "nome": "Dom Pedrito",
     "uf": "RS",
     "populacao": 38080,
-    "lat": -30.9933,
-    "lon": -54.6096,
-    "antenas": 39
+    "lat": -30.9919,
+    "lon": -54.6137,
+    "antenas": 42
   },
   "4306700": {
     "nome": "Dona Francisca",
@@ -32601,9 +32598,9 @@
     "nome": "Esteio",
     "uf": "RS",
     "populacao": 78143,
-    "lat": -29.8508,
-    "lon": -51.1643,
-    "antenas": 93
+    "lat": -29.8507,
+    "lon": -51.1645,
+    "antenas": 94
   },
   "4307807": {
     "nome": "Estrela",
@@ -33057,8 +33054,8 @@
     "nome": "Itati",
     "uf": "RS",
     "populacao": 2696,
-    "lat": -29.5071,
-    "lon": -50.1082,
+    "lat": -29.5065,
+    "lon": -50.108,
     "antenas": 6
   },
   "4310702": {
@@ -34246,8 +34243,8 @@
     "nome": "Santa Cruz do Sul",
     "uf": "RS",
     "populacao": 138273,
-    "lat": -29.7098,
-    "lon": -52.4212,
+    "lat": -29.71,
+    "lon": -52.4213,
     "antenas": 199
   },
   "4316907": {
@@ -35534,9 +35531,9 @@
     "nome": "Balneário Barra do Sul",
     "uf": "SC",
     "populacao": 17533,
-    "lat": -26.4535,
-    "lon": -48.6232,
-    "antenas": 25
+    "lat": -26.4538,
+    "lon": -48.6226,
+    "antenas": 26
   },
   "4202073": {
     "nome": "Balneário Gaivota",
@@ -35567,7 +35564,7 @@
     "uf": "SC",
     "populacao": 54854,
     "lat": -26.6522,
-    "lon": -48.6935,
+    "lon": -48.6938,
     "antenas": 67
   },
   "4202131": {
@@ -35607,8 +35604,8 @@
     "uf": "SC",
     "populacao": 390371,
     "lat": -26.8948,
-    "lon": -49.0908,
-    "antenas": 767
+    "lon": -49.0909,
+    "antenas": 768
   },
   "4202438": {
     "nome": "Bocaina do Sul",
@@ -35847,8 +35844,8 @@
     "uf": "SC",
     "populacao": 289170,
     "lat": -27.0987,
-    "lon": -52.6271,
-    "antenas": 345
+    "lon": -52.6273,
+    "antenas": 347
   },
   "4204251": {
     "nome": "Cocal do Sul",
@@ -35958,9 +35955,9 @@
     "nome": "Dona Emma",
     "uf": "SC",
     "populacao": 4482,
-    "lat": -26.9839,
-    "lon": -49.7787,
-    "antenas": 10
+    "lat": -26.984,
+    "lon": -49.7741,
+    "antenas": 11
   },
   "4205159": {
     "nome": "Doutor Pedrinho",
@@ -36014,9 +36011,9 @@
     "nome": "Florianópolis",
     "uf": "SC",
     "populacao": 598370,
-    "lat": -27.5673,
-    "lon": -48.5093,
-    "antenas": 1393
+    "lat": -27.5675,
+    "lon": -48.5095,
+    "antenas": 1392
   },
   "4205431": {
     "nome": "Formosa do Sul",
@@ -36087,7 +36084,7 @@
     "uf": "SC",
     "populacao": 18632,
     "lat": -27.3511,
-    "lon": -48.5757,
+    "lon": -48.5758,
     "antenas": 44
   },
   "4206108": {
@@ -36206,9 +36203,9 @@
     "nome": "Imbituba",
     "uf": "SC",
     "populacao": 58381,
-    "lat": -28.1928,
-    "lon": -48.6772,
-    "antenas": 98
+    "lat": -28.1925,
+    "lon": -48.677,
+    "antenas": 97
   },
   "4207403": {
     "nome": "Imbuia",
@@ -36326,8 +36323,8 @@
     "nome": "Itapema",
     "uf": "SC",
     "populacao": 88842,
-    "lat": -27.1171,
-    "lon": -48.6068,
+    "lat": -27.117,
+    "lon": -48.6069,
     "antenas": 157
   },
   "4208401": {
@@ -36342,8 +36339,8 @@
     "nome": "Itapoá",
     "uf": "SC",
     "populacao": 37488,
-    "lat": -26.087,
-    "lon": -48.6071,
+    "lat": -26.0872,
+    "lon": -48.6072,
     "antenas": 69
   },
   "4208500": {
@@ -36686,9 +36683,9 @@
     "nome": "Nova Trento",
     "uf": "SC",
     "populacao": 14536,
-    "lat": -27.2709,
-    "lon": -48.9268,
-    "antenas": 16
+    "lat": -27.2675,
+    "lon": -48.925,
+    "antenas": 17
   },
   "4211603": {
     "nome": "Nova Veneza",
@@ -37055,8 +37052,8 @@
     "uf": "SC",
     "populacao": 78666,
     "lat": -27.2152,
-    "lon": -49.6365,
-    "antenas": 106
+    "lon": -49.6366,
+    "antenas": 107
   },
   "4214904": {
     "nome": "Rio Fortuna",
@@ -37126,9 +37123,9 @@
     "nome": "Salto Veloso",
     "uf": "SC",
     "populacao": 4508,
-    "lat": -26.9007,
-    "lon": -51.4164,
-    "antenas": 10
+    "lat": -26.901,
+    "lon": -51.4149,
+    "antenas": 11
   },
   "4215455": {
     "nome": "Sangão",
@@ -37166,9 +37163,9 @@
     "nome": "Santa Rosa do Sul",
     "uf": "SC",
     "populacao": 10595,
-    "lat": -29.1283,
-    "lon": -49.7029,
-    "antenas": 14
+    "lat": -29.1262,
+    "lon": -49.7105,
+    "antenas": 15
   },
   "4215679": {
     "nome": "Santa Terezinha",
@@ -37342,9 +37339,9 @@
     "nome": "São Martinho",
     "uf": "SC",
     "populacao": 3539,
-    "lat": -28.1396,
-    "lon": -48.9789,
-    "antenas": 9
+    "lat": -28.136,
+    "lon": -48.9729,
+    "antenas": 10
   },
   "4217154": {
     "nome": "São Miguel da Boa Vista",
@@ -37542,8 +37539,8 @@
     "nome": "Turvo",
     "uf": "SC",
     "populacao": 13713,
-    "lat": -28.9164,
-    "lon": -49.6866,
+    "lat": -28.9165,
+    "lon": -49.6867,
     "antenas": 15
   },
   "4218855": {
@@ -37582,8 +37579,8 @@
     "nome": "Vargeão",
     "uf": "SC",
     "populacao": 3729,
-    "lat": -26.8249,
-    "lon": -52.1345,
+    "lat": -26.8247,
+    "lon": -52.1343,
     "antenas": 9
   },
   "4219150": {
@@ -37606,7 +37603,7 @@
     "nome": "Vidal Ramos",
     "uf": "SC",
     "populacao": 6263,
-    "lat": -27.3833,
+    "lat": -27.383,
     "lon": -49.3557,
     "antenas": 6
   },
@@ -37670,9 +37667,9 @@
     "nome": "Balneário Rincão",
     "uf": "SC",
     "populacao": 18155,
-    "lat": -28.8299,
-    "lon": -49.24,
-    "antenas": 16
+    "lat": -28.83,
+    "lon": -49.2396,
+    "antenas": 17
   },
   "2800100": {
     "nome": "Amparo do São Francisco",
@@ -37718,9 +37715,9 @@
     "nome": "Barra dos Coqueiros",
     "uf": "SE",
     "populacao": 45916,
-    "lat": -10.9022,
-    "lon": -37.0129,
-    "antenas": 73
+    "lat": -10.9019,
+    "lon": -37.0128,
+    "antenas": 72
   },
   "2800670": {
     "nome": "Boquim",
@@ -38847,7 +38844,7 @@
     "uf": "SP",
     "populacao": 67941,
     "lat": -23.7981,
-    "lon": -46.0241,
+    "lon": -46.0243,
     "antenas": 368
   },
   "3506409": {
@@ -39006,9 +39003,9 @@
     "nome": "Buri",
     "uf": "SP",
     "populacao": 20783,
-    "lat": -23.7784,
-    "lon": -48.5746,
-    "antenas": 17
+    "lat": -23.7782,
+    "lon": -48.573,
+    "antenas": 18
   },
   "3508108": {
     "nome": "Buritama",
@@ -39142,9 +39139,9 @@
     "nome": "Campinas",
     "uf": "SP",
     "populacao": 1189761,
-    "lat": -22.9048,
-    "lon": -47.0757,
-    "antenas": 1982
+    "lat": -22.9047,
+    "lon": -47.0759,
+    "antenas": 1988
   },
   "3509601": {
     "nome": "Campo Limpo Paulista",
@@ -39471,8 +39468,8 @@
     "uf": "SP",
     "populacao": 114681,
     "lat": -23.8906,
-    "lon": -46.418,
-    "antenas": 218
+    "lon": -46.4182,
+    "antenas": 219
   },
   "3513603": {
     "nome": "Cunha",
@@ -39798,9 +39795,9 @@
     "nome": "Garça",
     "uf": "SP",
     "populacao": 43051,
-    "lat": -22.2123,
-    "lon": -49.6704,
-    "antenas": 35
+    "lat": -22.2128,
+    "lon": -49.6696,
+    "antenas": 36
   },
   "3516804": {
     "nome": "Gastão Vidigal",
@@ -40014,9 +40011,9 @@
     "nome": "Hortolândia",
     "uf": "SP",
     "populacao": 250195,
-    "lat": -22.8808,
-    "lon": -47.2062,
-    "antenas": 233
+    "lat": -22.8809,
+    "lon": -47.2064,
+    "antenas": 234
   },
   "3519105": {
     "nome": "Iacanga",
@@ -40318,9 +40315,9 @@
     "nome": "Itapetininga",
     "uf": "SP",
     "populacao": 164687,
-    "lat": -23.5987,
-    "lon": -48.0597,
-    "antenas": 243
+    "lat": -23.5988,
+    "lon": -48.0598,
+    "antenas": 244
   },
   "3522406": {
     "nome": "Itapeva",
@@ -40415,8 +40412,8 @@
     "uf": "SP",
     "populacao": 127729,
     "lat": -23.0063,
-    "lon": -46.8188,
-    "antenas": 290
+    "lon": -46.8189,
+    "antenas": 291
   },
   "3523503": {
     "nome": "Itatinga",
@@ -40542,9 +40539,9 @@
     "nome": "Jandira",
     "uf": "SP",
     "populacao": 121848,
-    "lat": -23.5379,
-    "lon": -46.9041,
-    "antenas": 104
+    "lat": -23.5377,
+    "lon": -46.9043,
+    "antenas": 105
   },
   "3525102": {
     "nome": "Jardinópolis",
@@ -40998,9 +40995,9 @@
     "nome": "Mirassol",
     "uf": "SP",
     "populacao": 66102,
-    "lat": -20.8269,
-    "lon": -49.4995,
-    "antenas": 76
+    "lat": -20.8268,
+    "lon": -49.4997,
+    "antenas": 77
   },
   "3530409": {
     "nome": "Mirassolândia",
@@ -41014,17 +41011,17 @@
     "nome": "Mococa",
     "uf": "SP",
     "populacao": 69415,
-    "lat": -21.4737,
-    "lon": -47.0118,
-    "antenas": 76
+    "lat": -21.4735,
+    "lon": -47.0117,
+    "antenas": 77
   },
   "3530607": {
     "nome": "Mogi das Cruzes",
     "uf": "SP",
     "populacao": 472255,
-    "lat": -23.5341,
+    "lat": -23.5342,
     "lon": -46.1953,
-    "antenas": 635
+    "antenas": 638
   },
   "3530706": {
     "nome": "Mogi Guaçu",
@@ -41118,9 +41115,9 @@
     "nome": "Monte Mor",
     "uf": "SP",
     "populacao": 68311,
-    "lat": -22.9395,
-    "lon": -47.2826,
-    "antenas": 76
+    "lat": -22.9392,
+    "lon": -47.2829,
+    "antenas": 77
   },
   "3531902": {
     "nome": "Morro Agudo",
@@ -41478,9 +41475,9 @@
     "nome": "Paraibuna",
     "uf": "SP",
     "populacao": 17968,
-    "lat": -23.4671,
-    "lon": -45.5955,
-    "antenas": 83
+    "lat": -23.4661,
+    "lon": -45.5963,
+    "antenas": 84
   },
   "3535705": {
     "nome": "Paraíso",
@@ -41494,9 +41491,9 @@
     "nome": "Paranapanema",
     "uf": "SP",
     "populacao": 19901,
-    "lat": -23.4113,
-    "lon": -48.8183,
-    "antenas": 51
+    "lat": -23.4125,
+    "lon": -48.8167,
+    "antenas": 52
   },
   "3535903": {
     "nome": "Paranapuã",
@@ -41606,9 +41603,9 @@
     "nome": "Pedregulho",
     "uf": "SP",
     "populacao": 15732,
-    "lat": -20.2141,
-    "lon": -47.4549,
-    "antenas": 28
+    "lat": -20.2121,
+    "lon": -47.4489,
+    "antenas": 29
   },
   "3537107": {
     "nome": "Pedreira",
@@ -41694,9 +41691,9 @@
     "nome": "Pindamonhangaba",
     "uf": "SP",
     "populacao": 173267,
-    "lat": -22.9337,
-    "lon": -45.441,
-    "antenas": 282
+    "lat": -22.9334,
+    "lon": -45.4406,
+    "antenas": 284
   },
   "3538105": {
     "nome": "Pindorama",
@@ -41734,17 +41731,17 @@
     "nome": "Piracaia",
     "uf": "SP",
     "populacao": 26823,
-    "lat": -23.0571,
-    "lon": -46.3743,
-    "antenas": 53
+    "lat": -23.057,
+    "lon": -46.3738,
+    "antenas": 54
   },
   "3538709": {
     "nome": "Piracicaba",
     "uf": "SP",
     "populacao": 442635,
-    "lat": -22.7198,
-    "lon": -47.6447,
-    "antenas": 618
+    "lat": -22.7195,
+    "lon": -47.6443,
+    "antenas": 624
   },
   "3538808": {
     "nome": "Piraju",
@@ -41951,8 +41948,8 @@
     "uf": "SP",
     "populacao": 371190,
     "lat": -24.0265,
-    "lon": -46.4749,
-    "antenas": 475
+    "lon": -46.4747,
+    "antenas": 477
   },
   "3541059": {
     "nome": "Pratânia",
@@ -42174,9 +42171,9 @@
     "nome": "Ribeirão Preto",
     "uf": "SP",
     "populacao": 734538,
-    "lat": -21.1806,
-    "lon": -47.802,
-    "antenas": 1039
+    "lat": -21.1807,
+    "lon": -47.8018,
+    "antenas": 1043
   },
   "3543501": {
     "nome": "Riversul",
@@ -42342,9 +42339,9 @@
     "nome": "Salto de Pirapora",
     "uf": "SP",
     "populacao": 45373,
-    "lat": -23.6346,
-    "lon": -47.5811,
-    "antenas": 56
+    "lat": -23.6341,
+    "lon": -47.5803,
+    "antenas": 57
   },
   "3545407": {
     "nome": "Salto Grande",
@@ -42550,9 +42547,9 @@
     "nome": "Santo André",
     "uf": "SP",
     "populacao": 784290,
-    "lat": -23.6629,
+    "lat": -23.6627,
     "lon": -46.5197,
-    "antenas": 970
+    "antenas": 973
   },
   "3547908": {
     "nome": "Santo Antônio da Alegria",
@@ -42614,9 +42611,9 @@
     "nome": "Santos",
     "uf": "SP",
     "populacao": 429528,
-    "lat": -23.9537,
+    "lat": -23.9535,
     "lon": -46.3263,
-    "antenas": 814
+    "antenas": 818
   },
   "3548609": {
     "nome": "São Bento do Sapucaí",
@@ -42630,9 +42627,9 @@
     "nome": "São Bernardo do Campo",
     "uf": "SP",
     "populacao": 842558,
-    "lat": -23.7177,
+    "lat": -23.7178,
     "lon": -46.5621,
-    "antenas": 1185
+    "antenas": 1184
   },
   "3548807": {
     "nome": "São Caetano do Sul",
@@ -42726,16 +42723,16 @@
     "nome": "São José do Rio Preto",
     "uf": "SP",
     "populacao": 506466,
-    "lat": -20.8083,
-    "lon": -49.3802,
-    "antenas": 727
+    "lat": -20.8085,
+    "lon": -49.3804,
+    "antenas": 729
   },
   "3549904": {
     "nome": "São José dos Campos",
     "uf": "SP",
     "populacao": 729153,
-    "lat": -23.2039,
-    "lon": -45.871,
+    "lat": -23.2042,
+    "lon": -45.8713,
     "antenas": 1119
   },
   "3549953": {
@@ -42776,7 +42773,7 @@
     "populacao": 11911337,
     "lat": -23.5755,
     "lon": -46.6388,
-    "antenas": 18363
+    "antenas": 18368
   },
   "3550407": {
     "nome": "São Pedro",
@@ -42887,8 +42884,8 @@
     "uf": "SP",
     "populacao": 132692,
     "lat": -21.1347,
-    "lon": -47.99,
-    "antenas": 153
+    "lon": -47.9899,
+    "antenas": 154
   },
   "3551801": {
     "nome": "Sete Barras",
@@ -42918,17 +42915,17 @@
     "nome": "Socorro",
     "uf": "SP",
     "populacao": 41633,
-    "lat": -22.602,
-    "lon": -46.533,
+    "lat": -22.6019,
+    "lon": -46.5331,
     "antenas": 61
   },
   "3552205": {
     "nome": "Sorocaba",
     "uf": "SP",
     "populacao": 766390,
-    "lat": -23.4807,
-    "lon": -47.4571,
-    "antenas": 1074
+    "lat": -23.4808,
+    "lon": -47.457,
+    "antenas": 1078
   },
   "3552304": {
     "nome": "Sud Mennucci",
@@ -42942,9 +42939,9 @@
     "nome": "Sumaré",
     "uf": "SP",
     "populacao": 292307,
-    "lat": -22.8255,
-    "lon": -47.2251,
-    "antenas": 257
+    "lat": -22.8254,
+    "lon": -47.2249,
+    "antenas": 259
   },
   "3552502": {
     "nome": "Suzano",
@@ -43038,9 +43035,9 @@
     "nome": "Tapiraí",
     "uf": "SP",
     "populacao": 8121,
-    "lat": -23.9639,
-    "lon": -47.5238,
-    "antenas": 26
+    "lat": -23.9679,
+    "lon": -47.5252,
+    "antenas": 28
   },
   "3553609": {
     "nome": "Tapiratiba",
@@ -43103,16 +43100,16 @@
     "uf": "SP",
     "populacao": 129640,
     "lat": -23.3495,
-    "lon": -47.8476,
-    "antenas": 198
+    "lon": -47.8477,
+    "antenas": 200
   },
   "3554102": {
     "nome": "Taubaté",
     "uf": "SP",
     "populacao": 323380,
-    "lat": -23.035,
-    "lon": -45.5663,
-    "antenas": 474
+    "lat": -23.0349,
+    "lon": -45.5664,
+    "antenas": 477
   },
   "3554201": {
     "nome": "Tejupá",
@@ -43246,9 +43243,9 @@
     "nome": "Ubatuba",
     "uf": "SP",
     "populacao": 97541,
-    "lat": -23.4513,
-    "lon": -45.0787,
-    "antenas": 334
+    "lat": -23.4517,
+    "lon": -45.0793,
+    "antenas": 339
   },
   "3555505": {
     "nome": "Ubirajara",
@@ -43398,9 +43395,9 @@
     "nome": "Votorantim",
     "uf": "SP",
     "populacao": 134103,
-    "lat": -23.5537,
-    "lon": -47.4559,
-    "antenas": 138
+    "lat": -23.5534,
+    "lon": -47.456,
+    "antenas": 140
   },
   "3557105": {
     "nome": "Votuporanga",
@@ -43502,9 +43499,9 @@
     "nome": "Aragominas",
     "uf": "TO",
     "populacao": 5302,
-    "lat": -7.1653,
-    "lon": -48.5298,
-    "antenas": 7
+    "lat": -7.0924,
+    "lon": -48.5823,
+    "antenas": 9
   },
   "1701903": {
     "nome": "Araguacema",
@@ -43614,9 +43611,9 @@
     "nome": "Barrolândia",
     "uf": "TO",
     "populacao": 4866,
-    "lat": -9.8352,
+    "lat": -9.836,
     "lon": -48.7245,
-    "antenas": 13
+    "antenas": 14
   },
   "1703206": {
     "nome": "Bernardo Sayão",
@@ -44494,9 +44491,9 @@
     "nome": "Palmas",
     "uf": "TO",
     "populacao": 333154,
-    "lat": -10.2362,
-    "lon": -48.3174,
-    "antenas": 545
+    "lat": -10.2363,
+    "lon": -48.3175,
+    "antenas": 546
   },
   "1721109": {
     "nome": "Tocantínia",
@@ -44545,6 +44542,13 @@
     "lat": -6.4481,
     "lon": -48.5089,
     "antenas": 13
+  },
+  "unknown-Governador Edison Lobão-MA": {
+    "nome": "Governador Edison Lobão",
+    "uf": "MA",
+    "lat": -5.7182,
+    "lon": -47.3743,
+    "antenas": 10
   },
   "unknown-Açu-RN": {
     "nome": "Açu",

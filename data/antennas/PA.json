@@ -25417,6 +25417,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Belém",
+    "lat": -1.34389,
+    "lon": -48.44976,
+    "data": "11/09/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Belém",
     "lat": -1.405472,
@@ -25426,6 +25435,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Belém",
+    "lat": -1.34389,
+    "lon": -48.44976,
+    "data": "11/09/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Belém",
     "lat": -1.405472,
@@ -25437,17 +25455,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Belém",
-    "lat": -1.40546,
-    "lon": -48.446982,
-    "data": "11/09/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Belém",
-    "lat": -1.344328,
-    "lon": -48.445,
+    "lat": -1.34389,
+    "lon": -48.44976,
     "data": "11/09/2023",
     "nova": false
   },
@@ -25455,8 +25464,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Parauapebas",
-    "lat": -6.033417,
-    "lon": -49.883444,
+    "lat": -6.036611,
+    "lon": -49.889027,
     "data": "11/09/2023",
     "nova": false
   },
@@ -25464,8 +25473,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Parauapebas",
-    "lat": -6.033417,
-    "lon": -49.883444,
+    "lat": -6.036611,
+    "lon": -49.889027,
     "data": "11/09/2023",
     "nova": false
   },
@@ -25473,8 +25482,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parauapebas",
-    "lat": -6.033417,
-    "lon": -49.883444,
+    "lat": -6.036611,
+    "lon": -49.889027,
     "data": "11/09/2023",
     "nova": false
   },
@@ -25500,8 +25509,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Parauapebas",
-    "lat": -6.033417,
-    "lon": -49.883444,
+    "lat": -6.036611,
+    "lon": -49.889027,
     "data": "11/09/2023",
     "nova": false
   },
@@ -28981,6 +28990,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Ananindeua",
+    "lat": -1.387972,
+    "lon": -48.415083,
+    "data": "13/02/2020",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ananindeua",
     "lat": -1.387972,
@@ -31287,8 +31305,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Parauapebas",
-    "lat": -6.073097,
-    "lon": -49.904014,
+    "lat": -6.066731,
+    "lon": -49.900042,
     "data": "13/12/2010",
     "nova": false
   },
@@ -31323,8 +31341,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Parauapebas",
-    "lat": -6.073097,
-    "lon": -49.904014,
+    "lat": -6.066731,
+    "lon": -49.900042,
     "data": "13/12/2010",
     "nova": false
   },
@@ -31357,6 +31375,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Parauapebas",
+    "lat": -6.066731,
+    "lon": -49.900042,
+    "data": "13/12/2010",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Parauapebas",
     "lat": -6.083392,
@@ -31379,6 +31406,15 @@
     "municipio": "Parauapebas",
     "lat": -6.075278,
     "lon": -49.896944,
+    "data": "13/12/2010",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parauapebas",
+    "lat": -6.066731,
+    "lon": -49.900042,
     "data": "13/12/2010",
     "nova": false
   },
@@ -36892,6 +36928,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Marapanim",
+    "lat": -0.940125,
+    "lon": -47.769347,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Piçarra",
+    "lat": -6.411336,
+    "lon": -49.154686,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Belém",
     "lat": -1.41917,
@@ -39696,6 +39750,15 @@
     "lat": -1.42579,
     "lon": -48.45039,
     "data": "17/01/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Belém",
+    "lat": -1.264056,
+    "lon": -48.555944,
+    "data": "17/01/2024",
     "nova": false
   },
   {
@@ -44238,8 +44301,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Belém",
-    "lat": -1.362639,
-    "lon": -48.446831,
+    "lat": -1.36275,
+    "lon": -48.446833,
     "data": "18/09/2002",
     "nova": false
   },
@@ -44643,8 +44706,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Belém",
-    "lat": -1.362639,
-    "lon": -48.446831,
+    "lat": -1.36275,
+    "lon": -48.446833,
     "data": "18/09/2002",
     "nova": false
   },
@@ -45057,8 +45120,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Belém",
-    "lat": -1.362639,
-    "lon": -48.446831,
+    "lat": -1.36275,
+    "lon": -48.446833,
     "data": "18/09/2002",
     "nova": false
   },
@@ -45444,8 +45507,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Belém",
-    "lat": -1.362639,
-    "lon": -48.446831,
+    "lat": -1.36275,
+    "lon": -48.446833,
     "data": "18/09/2002",
     "nova": false
   },
@@ -47131,6 +47194,42 @@
     "lon": -54.72751,
     "data": "18/12/2024",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Bragança",
+    "lat": -1.051458,
+    "lon": -46.788922,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Marabá",
+    "lat": -5.37469,
+    "lon": -49.16022,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Marabá",
+    "lat": -5.294776,
+    "lon": -49.074276,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Parauapebas",
+    "lat": -6.112047,
+    "lon": -49.902267,
+    "data": "18/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -57466,6 +57565,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Ananindeua",
+    "lat": -1.351183,
+    "lon": -48.408786,
+    "data": "23/10/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Ananindeua",
     "lat": -1.351183,
@@ -59910,7 +60018,7 @@
     "lat": -1.2936,
     "lon": -47.90748,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -59919,7 +60027,7 @@
     "lat": -1.2936,
     "lon": -47.90748,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -62659,6 +62767,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Belém",
+    "lat": -1.222111,
+    "lon": -48.5535,
+    "data": "26/03/2020",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Belém",
     "lat": -1.452944,
@@ -62724,8 +62841,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Belém",
-    "lat": -1.30389,
-    "lon": -48.47861,
+    "lat": -1.303861,
+    "lon": -48.478639,
     "data": "26/03/2020",
     "nova": false
   },
@@ -62778,8 +62895,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Belém",
-    "lat": -1.30389,
-    "lon": -48.47861,
+    "lat": -1.303861,
+    "lon": -48.478639,
     "data": "26/03/2020",
     "nova": false
   },
@@ -78112,10 +78229,19 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Ananindeua",
+    "lat": -1.384638,
+    "lon": -48.396333,
+    "data": "31/05/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ananindeua",
-    "lat": -1.38444,
-    "lon": -48.39611,
+    "lat": -1.384638,
+    "lon": -48.396333,
     "data": "31/05/2019",
     "nova": false
   },
@@ -78123,8 +78249,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Ananindeua",
-    "lat": -1.38444,
-    "lon": -48.39611,
+    "lat": -1.384638,
+    "lon": -48.396333,
     "data": "31/05/2019",
     "nova": false
   },
@@ -78321,8 +78447,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parauapebas",
-    "lat": -6.057778,
-    "lon": -49.885278,
+    "lat": -6.057777,
+    "lon": -49.885277,
     "data": "31/08/2022",
     "nova": false
   },
@@ -78339,8 +78465,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Parauapebas",
-    "lat": -6.057778,
-    "lon": -49.885278,
+    "lat": -6.057777,
+    "lon": -49.885277,
     "data": "31/08/2022",
     "nova": false
   }

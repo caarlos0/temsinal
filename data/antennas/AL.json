@@ -1056,8 +1056,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "São Miguel dos Milagres",
-    "lat": -9.24583,
-    "lon": -35.36306,
+    "lat": -9.245972,
+    "lon": -35.363278,
     "data": "01/09/2000",
     "nova": false
   },
@@ -1065,8 +1065,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "São Miguel dos Milagres",
-    "lat": -9.24583,
-    "lon": -35.36306,
+    "lat": -9.245972,
+    "lon": -35.363278,
     "data": "01/09/2000",
     "nova": false
   },
@@ -1074,8 +1074,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Miguel dos Milagres",
-    "lat": -9.24583,
-    "lon": -35.36306,
+    "lat": -9.245972,
+    "lon": -35.363278,
     "data": "01/09/2000",
     "nova": false
   },
@@ -1083,8 +1083,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Miguel dos Milagres",
-    "lat": -9.24583,
-    "lon": -35.36306,
+    "lat": -9.245972,
+    "lon": -35.363278,
     "data": "01/09/2000",
     "nova": false
   },
@@ -9649,6 +9649,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Paulo Jacinto",
+    "lat": -9.37125,
+    "lon": -36.37229,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Arapiraca",
     "lat": -9.780569,
@@ -14799,8 +14808,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Rio Largo",
-    "lat": -9.480889,
-    "lon": -35.833111,
+    "lat": -9.480972,
+    "lon": -35.832972,
     "data": "15/12/2017",
     "nova": false
   },
@@ -14810,6 +14819,15 @@
     "municipio": "Rio Largo",
     "lat": -9.510194,
     "lon": -35.809611,
+    "data": "15/12/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Rio Largo",
+    "lat": -9.480972,
+    "lon": -35.832972,
     "data": "15/12/2017",
     "nova": false
   },
@@ -15581,6 +15599,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Barra de São Miguel",
+    "lat": -9.8235,
+    "lon": -35.880528,
+    "data": "17/07/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Barra de São Miguel",
     "lat": -9.8235,
     "lon": -35.880528,
@@ -17004,7 +17031,7 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "São Miguel dos Milagres",
-    "lat": -9.2672194,
+    "lat": -9.267381,
     "lon": -35.3776,
     "data": "19/05/2023",
     "nova": false
@@ -17013,7 +17040,7 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "São Miguel dos Milagres",
-    "lat": -9.2672194,
+    "lat": -9.267381,
     "lon": -35.3776,
     "data": "19/05/2023",
     "nova": false
@@ -22002,7 +22029,7 @@
     "lat": -9.332231,
     "lon": -38.126511,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -25014,6 +25041,15 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Maceió",
+    "lat": -9.565194,
+    "lon": -35.749138,
+    "data": "28/07/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Maceió",
     "lat": -9.549722,
     "lon": -35.725278,
     "data": "28/07/1999",
@@ -25050,6 +25086,15 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Maceió",
+    "lat": -9.565194,
+    "lon": -35.749138,
+    "data": "28/07/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Maceió",
     "lat": -9.549722,
     "lon": -35.725278,
     "data": "28/07/1999",
@@ -25079,6 +25124,15 @@
     "municipio": "Maceió",
     "lat": -9.640306,
     "lon": -35.707222,
+    "data": "28/07/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.565194,
+    "lon": -35.749138,
     "data": "28/07/1999",
     "nova": false
   },
@@ -28064,6 +28118,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Paripueira",
+    "lat": -9.465861,
+    "lon": -35.550861,
+    "data": "29/10/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Paripueira",
     "lat": -9.465861,
     "lon": -35.550861,

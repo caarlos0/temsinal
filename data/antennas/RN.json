@@ -4663,6 +4663,33 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Guamaré",
+    "lat": -5.135981,
+    "lon": -36.375656,
+    "data": "06/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Guamaré",
+    "lat": -5.135981,
+    "lon": -36.375656,
+    "data": "06/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Guamaré",
+    "lat": -5.135981,
+    "lon": -36.375656,
+    "data": "06/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Mossoró",
     "lat": -5.171593,
@@ -6582,7 +6609,7 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Porto do Mangue",
-    "lat": -5.06303,
+    "lat": -5.063028,
     "lon": -36.777,
     "data": "09/02/2021",
     "nova": false
@@ -6591,7 +6618,16 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Porto do Mangue",
-    "lat": -5.06303,
+    "lat": -5.063028,
+    "lon": -36.777,
+    "data": "09/02/2021",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Porto do Mangue",
+    "lat": -5.063028,
     "lon": -36.777,
     "data": "09/02/2021",
     "nova": false
@@ -6753,8 +6789,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Maxaranguape",
-    "lat": -5.409,
-    "lon": -35.3150888,
+    "lat": -5.411556,
+    "lon": -35.315083,
+    "data": "09/05/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Maxaranguape",
+    "lat": -5.411556,
+    "lon": -35.315083,
     "data": "09/05/2022",
     "nova": false
   },
@@ -8373,6 +8418,15 @@
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Natal",
+    "lat": -5.758889,
+    "lon": -35.247222,
+    "data": "09/12/2008",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Natal",
     "lat": -5.755528,
     "lon": -35.245867,
     "data": "09/12/2008",
@@ -9844,6 +9898,15 @@
     "lon": -35.09,
     "data": "10/12/2021",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Parnamirim",
+    "lat": -5.91619,
+    "lon": -35.22788,
+    "data": "10/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -26313,7 +26376,7 @@
     "lat": -6.485764,
     "lon": -35.561002,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28532,6 +28595,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Rio do Fogo",
+    "lat": -5.335811,
+    "lon": -35.366161,
+    "data": "27/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Rio do Fogo",
     "lat": -5.335811,
     "lon": -35.366161,

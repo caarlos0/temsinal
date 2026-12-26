@@ -3987,6 +3987,24 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Alta Floresta",
+    "lat": -9.87991,
+    "lon": -56.07753,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Lucas do Rio Verde",
+    "lat": -13.4195,
+    "lon": -56.080042,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Alto Araguaia",
@@ -30375,6 +30393,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Sorriso",
+    "lat": -12.54202778,
+    "lon": -55.75480556,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Cuiabá",
@@ -34923,8 +34950,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Sinop",
-    "lat": -11.836,
-    "lon": -55.507694,
+    "lat": -11.836202,
+    "lon": -55.508386,
     "data": "22/06/2022",
     "nova": false
   },
@@ -34941,8 +34968,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Sinop",
-    "lat": -11.836,
-    "lon": -55.507694,
+    "lat": -11.836202,
+    "lon": -55.508386,
     "data": "22/06/2022",
     "nova": false
   },
@@ -36393,7 +36420,7 @@
     "lat": -11.92386,
     "lon": -55.50973,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -36402,7 +36429,7 @@
     "lat": -11.92386,
     "lon": -55.50973,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -36411,7 +36438,7 @@
     "lat": -11.92386,
     "lon": -55.50973,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -36420,7 +36447,7 @@
     "lat": -11.92386,
     "lon": -55.50973,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -38445,7 +38472,7 @@
     "lat": -11.85301,
     "lon": -55.54273,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -38454,7 +38481,7 @@
     "lat": -11.85301,
     "lon": -55.54273,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -38463,7 +38490,7 @@
     "lat": -12.511833,
     "lon": -55.754233,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -38472,7 +38499,7 @@
     "lat": -12.511833,
     "lon": -55.754233,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",

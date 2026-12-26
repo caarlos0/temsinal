@@ -35337,8 +35337,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Esteio",
-    "lat": -29.850611,
-    "lon": -51.185944,
+    "lat": -29.849638,
+    "lon": -51.181694,
     "data": "06/10/2023",
     "nova": false
   },
@@ -35348,6 +35348,15 @@
     "municipio": "Esteio",
     "lat": -29.84428,
     "lon": -51.16603,
+    "data": "06/10/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Esteio",
+    "lat": -29.849638,
+    "lon": -51.181694,
     "data": "06/10/2023",
     "nova": false
   },
@@ -47683,6 +47692,33 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Dom Pedrito",
+    "lat": -30.97324,
+    "lon": -54.66634,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Dom Pedrito",
+    "lat": -30.97324,
+    "lon": -54.66634,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Dom Pedrito",
+    "lat": -30.97324,
+    "lon": -54.66634,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Farroupilha",
     "lat": -29.21427,
@@ -54921,8 +54957,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Capão da Canoa",
-    "lat": -29.754806,
-    "lon": -50.011583,
+    "lat": -29.75475,
+    "lon": -50.01125,
     "data": "10/05/2023",
     "nova": false
   },
@@ -54930,8 +54966,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Capão da Canoa",
-    "lat": -29.754806,
-    "lon": -50.011583,
+    "lat": -29.75475,
+    "lon": -50.01125,
     "data": "10/05/2023",
     "nova": false
   },
@@ -54939,8 +54975,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Capão da Canoa",
-    "lat": -29.754806,
-    "lon": -50.011583,
+    "lat": -29.75475,
+    "lon": -50.01125,
     "data": "10/05/2023",
     "nova": false
   },
@@ -54948,8 +54984,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Capão da Canoa",
-    "lat": -29.754806,
-    "lon": -50.011583,
+    "lat": -29.75475,
+    "lon": -50.01125,
     "data": "10/05/2023",
     "nova": false
   },
@@ -60670,6 +60706,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Alto Alegre",
+    "lat": -28.843669,
+    "lon": -52.981663,
+    "data": "10/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Balneário Pinhal",
     "lat": -30.28861,
@@ -60690,8 +60735,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Cidreira",
-    "lat": -30.21611,
-    "lon": -50.22139,
+    "lat": -30.216278,
+    "lon": -50.221472,
     "data": "11/02/2005",
     "nova": false
   },
@@ -60699,8 +60744,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cidreira",
-    "lat": -30.21611,
-    "lon": -50.22139,
+    "lat": -30.216278,
+    "lon": -50.221472,
+    "data": "11/02/2005",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cidreira",
+    "lat": -30.216278,
+    "lon": -50.221472,
     "data": "11/02/2005",
     "nova": false
   },
@@ -75738,8 +75792,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Santa Cruz do Sul",
-    "lat": -29.56089444,
-    "lon": -52.335125,
+    "lat": -29.57658333,
+    "lon": -52.34472222,
     "data": "14/11/2025",
     "nova": false
   },
@@ -75747,8 +75801,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Santa Cruz do Sul",
-    "lat": -29.56089444,
-    "lon": -52.335125,
+    "lat": -29.57658333,
+    "lon": -52.34472222,
     "data": "14/11/2025",
     "nova": false
   },
@@ -77088,8 +77142,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Capão da Canoa",
-    "lat": -29.687642,
-    "lon": -49.979994,
+    "lat": -29.687139,
+    "lon": -49.980056,
     "data": "15/07/2004",
     "nova": false
   },
@@ -77097,8 +77151,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Capão da Canoa",
-    "lat": -29.687642,
-    "lon": -49.979994,
+    "lat": -29.687139,
+    "lon": -49.980056,
     "data": "15/07/2004",
     "nova": false
   },
@@ -77106,8 +77160,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Capão da Canoa",
-    "lat": -29.687642,
-    "lon": -49.979994,
+    "lat": -29.687139,
+    "lon": -49.980056,
     "data": "15/07/2004",
     "nova": false
   },
@@ -77115,8 +77169,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Capão da Canoa",
-    "lat": -29.687642,
-    "lon": -49.979994,
+    "lat": -29.687139,
+    "lon": -49.980056,
     "data": "15/07/2004",
     "nova": false
   },
@@ -101409,7 +101463,7 @@
     "lat": -31.14929,
     "lon": -50.81051,
     "data": "19/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -101418,7 +101472,7 @@
     "lat": -31.14929,
     "lon": -50.81051,
     "data": "19/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -116304,7 +116358,7 @@
     "lat": -30.03362,
     "lon": -51.05654,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116313,7 +116367,7 @@
     "lat": -30.00643,
     "lon": -51.06611,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116322,7 +116376,7 @@
     "lat": -30.00416667,
     "lon": -51.04833333,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116331,7 +116385,7 @@
     "lat": -30.03362,
     "lon": -51.05654,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116340,7 +116394,7 @@
     "lat": -30.00643,
     "lon": -51.06611,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116349,7 +116403,7 @@
     "lat": -30.00416667,
     "lon": -51.04833333,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116358,7 +116412,7 @@
     "lat": -31.442983,
     "lon": -52.422114,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116367,7 +116421,7 @@
     "lat": -31.442983,
     "lon": -52.422114,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116376,7 +116430,7 @@
     "lat": -28.363931,
     "lon": -53.777631,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116385,7 +116439,7 @@
     "lat": -28.363931,
     "lon": -53.777631,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116394,7 +116448,7 @@
     "lat": -29.05,
     "lon": -50.136667,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116403,7 +116457,7 @@
     "lat": -29.05,
     "lon": -50.136667,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116412,7 +116466,7 @@
     "lat": -27.993611,
     "lon": -54.836667,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116421,7 +116475,7 @@
     "lat": -27.993611,
     "lon": -54.836667,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116430,7 +116484,7 @@
     "lat": -29.095847,
     "lon": -51.986581,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116439,7 +116493,7 @@
     "lat": -29.087611,
     "lon": -51.990019,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116448,7 +116502,7 @@
     "lat": -29.095847,
     "lon": -51.986581,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116457,7 +116511,7 @@
     "lat": -29.087611,
     "lon": -51.990019,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116466,7 +116520,7 @@
     "lat": -27.853969,
     "lon": -52.302,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116475,7 +116529,7 @@
     "lat": -27.853969,
     "lon": -52.302,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116484,7 +116538,7 @@
     "lat": -29.569889,
     "lon": -53.442833,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116493,7 +116547,7 @@
     "lat": -29.569889,
     "lon": -53.442833,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116502,7 +116556,7 @@
     "lat": -32.027556,
     "lon": -53.389417,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116511,7 +116565,7 @@
     "lat": -32.027556,
     "lon": -53.389417,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116520,7 +116574,7 @@
     "lat": -27.563219,
     "lon": -53.9748,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116529,7 +116583,7 @@
     "lat": -27.563219,
     "lon": -53.9748,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116538,7 +116592,7 @@
     "lat": -28.634519,
     "lon": -53.095189,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116547,7 +116601,7 @@
     "lat": -28.634519,
     "lon": -53.095189,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116556,7 +116610,7 @@
     "lat": -27.462778,
     "lon": -51.907222,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116565,7 +116619,7 @@
     "lat": -27.462778,
     "lon": -51.907222,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116574,7 +116628,7 @@
     "lat": -28.390831,
     "lon": -52.688611,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116583,7 +116637,7 @@
     "lat": -28.390831,
     "lon": -52.688611,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116592,7 +116646,7 @@
     "lat": -28.625339,
     "lon": -52.953261,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116601,7 +116655,7 @@
     "lat": -28.625339,
     "lon": -52.953261,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116610,7 +116664,7 @@
     "lat": -29.03805,
     "lon": -52.293611,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116619,7 +116673,7 @@
     "lat": -29.03805,
     "lon": -52.293611,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116628,7 +116682,7 @@
     "lat": -27.70805,
     "lon": -53.961661,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116637,7 +116691,7 @@
     "lat": -27.70805,
     "lon": -53.961661,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116646,7 +116700,7 @@
     "lat": -28.632769,
     "lon": -52.863881,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116655,7 +116709,7 @@
     "lat": -28.632769,
     "lon": -52.863881,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116664,7 +116718,7 @@
     "lat": -27.57581,
     "lon": -52.021752,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -116673,7 +116727,7 @@
     "lat": -27.57581,
     "lon": -52.021752,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -126156,8 +126210,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Torres",
-    "lat": -29.33056,
-    "lon": -49.72444,
+    "lat": -29.330639,
+    "lon": -49.724583,
     "data": "24/02/2003",
     "nova": false
   },
@@ -126174,8 +126228,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Torres",
-    "lat": -29.33056,
-    "lon": -49.72444,
+    "lat": -29.330639,
+    "lon": -49.724583,
     "data": "24/02/2003",
     "nova": false
   },
@@ -126192,8 +126246,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Torres",
-    "lat": -29.33056,
-    "lon": -49.72444,
+    "lat": -29.330639,
+    "lon": -49.724583,
     "data": "24/02/2003",
     "nova": false
   },
@@ -126201,8 +126255,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Torres",
-    "lat": -29.33056,
-    "lon": -49.72444,
+    "lat": -29.330639,
+    "lon": -49.724583,
     "data": "24/02/2003",
     "nova": false
   },
@@ -130209,7 +130263,7 @@
     "lat": -30.065556,
     "lon": -51.236278,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -130218,7 +130272,7 @@
     "lat": -30.065556,
     "lon": -51.236278,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -132312,8 +132366,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itati",
-    "lat": -29.48898,
-    "lon": -50.10486,
+    "lat": -29.487236,
+    "lon": -50.104222,
     "data": "26/01/2024",
     "nova": false
   },
@@ -132321,8 +132375,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itati",
-    "lat": -29.48898,
-    "lon": -50.10486,
+    "lat": -29.487236,
+    "lon": -50.104222,
     "data": "26/01/2024",
     "nova": false
   },

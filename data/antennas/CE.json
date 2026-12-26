@@ -3376,7 +3376,61 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Aracati",
+    "lat": -4.57344,
+    "lon": -37.79834,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Aracati",
+    "lat": -4.57344,
+    "lon": -37.79834,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Aracati",
+    "lat": -4.57344,
+    "lon": -37.79834,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "3G",
+    "municipio": "Caucaia",
+    "lat": -3.74758,
+    "lon": -38.94991,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Caucaia",
+    "lat": -3.7321,
+    "lon": -38.71227,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Caucaia",
+    "lat": -3.72748,
+    "lon": -38.72122,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
     "municipio": "Caucaia",
     "lat": -3.74758,
     "lon": -38.94991,
@@ -3387,8 +3441,35 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Caucaia",
-    "lat": -3.74758,
-    "lon": -38.94991,
+    "lat": -3.7321,
+    "lon": -38.71227,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Caucaia",
+    "lat": -3.72748,
+    "lon": -38.72122,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Caucaia",
+    "lat": -3.7321,
+    "lon": -38.71227,
+    "data": "02/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Caucaia",
+    "lat": -3.72748,
+    "lon": -38.72122,
     "data": "02/12/2026",
     "nova": true
   },
@@ -7779,8 +7860,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Acarape",
-    "lat": -4.220306,
-    "lon": -38.701111,
+    "lat": -4.220416,
+    "lon": -38.706166,
     "data": "05/07/2011",
     "nova": false
   },
@@ -7788,8 +7869,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Acarape",
-    "lat": -4.220306,
-    "lon": -38.701111,
+    "lat": -4.220416,
+    "lon": -38.706166,
     "data": "05/07/2011",
     "nova": false
   },
@@ -7797,8 +7878,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Acarape",
-    "lat": -4.220306,
-    "lon": -38.701111,
+    "lat": -4.220416,
+    "lon": -38.706166,
     "data": "05/07/2011",
     "nova": false
   },
@@ -15201,6 +15282,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Baturité",
+    "lat": -4.32659,
+    "lon": -38.86466,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Baturité",
+    "lat": -4.32659,
+    "lon": -38.86466,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Crato",
@@ -21328,6 +21427,132 @@
     "lon": -39.149194,
     "data": "11/12/2015",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Banabuiú",
+    "lat": -5.154837,
+    "lon": -38.880859,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Banabuiú",
+    "lat": -5.154837,
+    "lon": -38.880859,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Camocim",
+    "lat": -2.975444,
+    "lon": -40.936472,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Caririaçu",
+    "lat": -7.103309,
+    "lon": -39.158801,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Caririaçu",
+    "lat": -7.103309,
+    "lon": -39.158801,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Caucaia",
+    "lat": -3.74931,
+    "lon": -38.9477,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Caucaia",
+    "lat": -3.74931,
+    "lon": -38.9477,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "3G",
+    "municipio": "Madalena",
+    "lat": -4.776611,
+    "lon": -39.433028,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Madalena",
+    "lat": -4.844908,
+    "lon": -39.392063,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Madalena",
+    "lat": -4.776611,
+    "lon": -39.433028,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Miraíma",
+    "lat": -3.583286,
+    "lon": -40.0473,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Parambu",
+    "lat": -6.19417,
+    "lon": -40.77445,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Russas",
+    "lat": -4.700789,
+    "lon": -38.220019,
+    "data": "11/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santa Quitéria",
+    "lat": -4.178665,
+    "lon": -40.240367,
+    "data": "11/12/2026",
+    "nova": true
   },
   {
     "operadora": "Claro",
@@ -42381,6 +42606,15 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Crateús",
+    "lat": -5.186758,
+    "lon": -40.8289,
+    "data": "17/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Crateús",
@@ -62790,7 +63024,7 @@
     "lat": -3.004922,
     "lon": -40.129128,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -62799,7 +63033,7 @@
     "lat": -2.965111,
     "lon": -40.124525,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -62808,7 +63042,7 @@
     "lat": -3.7422,
     "lon": -38.61184,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -62817,7 +63051,7 @@
     "lat": -3.7422,
     "lon": -38.61184,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -62826,7 +63060,7 @@
     "lat": -3.227456,
     "lon": -39.556428,
     "data": "23/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -66273,7 +66507,7 @@
     "lat": -3.8777,
     "lon": -38.460556,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -66282,7 +66516,7 @@
     "lat": -3.8777,
     "lon": -38.460556,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -74163,8 +74397,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Beberibe",
-    "lat": -4.22667,
-    "lon": -38.04528,
+    "lat": -4.227,
+    "lon": -38.044667,
     "data": "28/04/2005",
     "nova": false
   },
@@ -74172,8 +74406,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Beberibe",
-    "lat": -4.22667,
-    "lon": -38.04528,
+    "lat": -4.227,
+    "lon": -38.044667,
     "data": "28/04/2005",
     "nova": false
   },
@@ -74190,8 +74424,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Beberibe",
-    "lat": -4.22667,
-    "lon": -38.04528,
+    "lat": -4.227,
+    "lon": -38.044667,
     "data": "28/04/2005",
     "nova": false
   },
@@ -77889,8 +78123,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Camocim",
-    "lat": -2.8783555,
-    "lon": -40.9528777,
+    "lat": -2.878361,
+    "lon": -40.952889,
     "data": "29/11/2021",
     "nova": false
   },

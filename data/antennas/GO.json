@@ -7713,6 +7713,42 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Catalão",
+    "lat": -18.166294,
+    "lon": -47.943856,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Goiatuba",
+    "lat": -18.013117,
+    "lon": -49.360542,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Santa Helena de Goiás",
+    "lat": -17.811789,
+    "lon": -50.597964,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Vila Propício",
+    "lat": -15.219694,
+    "lon": -48.645528,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Abadia de Goiás",
@@ -10551,8 +10587,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Anápolis",
-    "lat": -16.36827778,
-    "lon": -48.96452778,
+    "lat": -16.368277,
+    "lon": -48.964527,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10614,8 +10650,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Anápolis",
-    "lat": -16.36827778,
-    "lon": -48.96452778,
+    "lat": -16.368277,
+    "lon": -48.964527,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10704,8 +10740,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Anápolis",
-    "lat": -16.36827778,
-    "lon": -48.96452778,
+    "lat": -16.368277,
+    "lon": -48.964527,
     "data": "05/07/2022",
     "nova": false
   },
@@ -16644,8 +16680,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Goiânia",
-    "lat": -16.675421,
-    "lon": -49.276393,
+    "lat": -16.675433,
+    "lon": -49.2767,
     "data": "06/11/2023",
     "nova": false
   },
@@ -16655,6 +16691,15 @@
     "municipio": "Goiânia",
     "lat": -16.69947,
     "lon": -49.28241,
+    "data": "06/11/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Goiânia",
+    "lat": -16.675433,
+    "lon": -49.2767,
     "data": "06/11/2023",
     "nova": false
   },
@@ -16673,6 +16718,15 @@
     "municipio": "Goiânia",
     "lat": -16.69947,
     "lon": -49.28241,
+    "data": "06/11/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Goiânia",
+    "lat": -16.675433,
+    "lon": -49.2767,
     "data": "06/11/2023",
     "nova": false
   },
@@ -22383,6 +22437,24 @@
     "nova": false
   },
   {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Águas Lindas de Goiás",
+    "lat": -15.78063,
+    "lon": -48.29883,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Águas Lindas de Goiás",
+    "lat": -15.78063,
+    "lon": -48.29883,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Formosa",
@@ -27795,8 +27867,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Edéia",
-    "lat": -17.337603,
-    "lon": -49.924961,
+    "lat": -17.337611,
+    "lon": -49.925139,
     "data": "11/02/2005",
     "nova": false
   },
@@ -27804,8 +27876,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Edéia",
-    "lat": -17.337603,
-    "lon": -49.924961,
+    "lat": -17.337611,
+    "lon": -49.925139,
     "data": "11/02/2005",
     "nova": false
   },
@@ -27813,8 +27885,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Edéia",
-    "lat": -17.337603,
-    "lon": -49.924961,
+    "lat": -17.337611,
+    "lon": -49.925139,
     "data": "11/02/2005",
     "nova": false
   },
@@ -40123,6 +40195,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Cumari",
+    "lat": -18.266639,
+    "lon": -48.148333,
+    "data": "14/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Aparecida de Goiânia",
     "lat": -16.740039,
@@ -49698,6 +49779,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Goiânia",
+    "lat": -16.625888,
+    "lon": -49.223083,
+    "data": "18/06/2019",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Britânia",
@@ -51231,6 +51321,15 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Goiânia",
+    "lat": -16.6755,
+    "lon": -49.272306,
+    "data": "18/09/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Goiânia",
     "lat": -16.674111,
     "lon": -49.257861,
     "data": "18/09/2002",
@@ -52034,6 +52133,15 @@
     "municipio": "Alexânia",
     "lat": -16.11614,
     "lon": -48.53564,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Anápolis",
+    "lat": -16.325694,
+    "lon": -48.957203,
     "data": "18/11/2026",
     "nova": true
   },
@@ -53170,6 +53278,24 @@
     "lon": -49.388719,
     "data": "18/12/2024",
     "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Santa Rita do Novo Destino",
+    "lat": -14.867475,
+    "lon": -49.01353333,
+    "data": "18/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São Francisco de Goiás",
+    "lat": -15.94922222,
+    "lon": -49.18835,
+    "data": "18/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -62880,7 +63006,7 @@
     "lat": -16.500342,
     "lon": -49.020258,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -62889,7 +63015,7 @@
     "lat": -16.500342,
     "lon": -49.020258,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -62898,7 +63024,7 @@
     "lat": -18.231889,
     "lon": -47.835278,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -62907,7 +63033,7 @@
     "lat": -18.231889,
     "lon": -47.835278,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",
@@ -63174,8 +63300,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.665839,
-    "lon": -49.259761,
+    "lat": -16.665833,
+    "lon": -49.25975,
     "data": "23/01/2020",
     "nova": false
   },
@@ -63183,8 +63309,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Goiânia",
-    "lat": -16.665839,
-    "lon": -49.259761,
+    "lat": -16.665833,
+    "lon": -49.25975,
     "data": "23/01/2020",
     "nova": false
   },
@@ -65165,6 +65291,15 @@
     "municipio": "Goiânia",
     "lat": -16.748694,
     "lon": -49.374806,
+    "data": "23/10/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Goiânia",
+    "lat": -16.678806,
+    "lon": -49.300778,
     "data": "23/10/2019",
     "nova": false
   },
@@ -68834,6 +68969,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Goiânia",
+    "lat": -16.603361,
+    "lon": -49.184111,
+    "data": "25/01/2008",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Goiânia",
     "lat": -16.603361,
     "lon": -49.184111,

@@ -6571,6 +6571,24 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "Colatina",
+    "lat": -19.54325,
+    "lon": -40.49656,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Colatina",
+    "lat": -19.54325,
+    "lon": -40.49656,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Vitória",
     "lat": -20.24628,
@@ -9712,6 +9730,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Fundão",
+    "lat": -20.028389,
+    "lon": -40.161028,
+    "data": "07/08/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Itapemirim",
     "lat": -21.03211,
@@ -10258,6 +10285,42 @@
     "lon": -40.21102,
     "data": "07/12/2021",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Serra",
+    "lat": -20.162775,
+    "lon": -40.273749,
+    "data": "07/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Serra",
+    "lat": -20.123292,
+    "lon": -40.187071,
+    "data": "07/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Serra",
+    "lat": -20.162775,
+    "lon": -40.273749,
+    "data": "07/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Serra",
+    "lat": -20.123292,
+    "lon": -40.187071,
+    "data": "07/12/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -11410,6 +11473,42 @@
     "lon": -40.295881,
     "data": "08/12/2023",
     "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Vitória",
+    "lat": -20.29137,
+    "lon": -40.29,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "Vitória",
+    "lat": -20.28021,
+    "lon": -40.28748,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Vitória",
+    "lat": -20.29137,
+    "lon": -40.29,
+    "data": "08/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Vitória",
+    "lat": -20.28021,
+    "lon": -40.28748,
+    "data": "08/12/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -16418,6 +16517,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Iúna",
+    "lat": -20.346398,
+    "lon": -41.52795,
+    "data": "11/12/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Iúna",
     "lat": -20.346398,
     "lon": -41.52795,
@@ -26759,6 +26867,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Guarapari",
+    "lat": -20.628193,
+    "lon": -40.482784,
+    "data": "15/10/2014",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Guarapari",
     "lat": -20.628193,
     "lon": -40.482784,
@@ -39471,7 +39588,7 @@
     "lat": -19.88137,
     "lon": -40.08618,
     "data": "19/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -39480,7 +39597,7 @@
     "lat": -19.88137,
     "lon": -40.08618,
     "data": "19/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -39489,7 +39606,7 @@
     "lat": -19.88137,
     "lon": -40.08618,
     "data": "19/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -46171,6 +46288,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "João Neiva",
+    "lat": -19.753074,
+    "lon": -40.385544,
+    "data": "22/04/2020",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Vila Velha",
     "lat": -20.374333,
@@ -49105,6 +49231,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Marataízes",
+    "lat": -21.044296,
+    "lon": -40.846668,
+    "data": "24/02/2016",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Nova Venécia",
     "lat": -18.71028,
@@ -50572,6 +50707,24 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Guarapari",
+    "lat": -20.722722,
+    "lon": -40.577972,
+    "data": "24/07/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Guarapari",
+    "lat": -20.554039,
+    "lon": -40.414081,
+    "data": "24/07/2024",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Guaçuí",
     "lat": -20.794161,
@@ -51108,7 +51261,7 @@
     "lat": -19.370833,
     "lon": -40.060638,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -51117,7 +51270,7 @@
     "lat": -19.370833,
     "lon": -40.060638,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -51126,7 +51279,7 @@
     "lat": -20.35208333,
     "lon": -40.29772222,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -51135,7 +51288,7 @@
     "lat": -20.35208333,
     "lon": -40.29772222,
     "data": "24/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -52949,6 +53102,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Guarapari",
+    "lat": -20.631676,
+    "lon": -40.434259,
+    "data": "26/01/2017",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Guarapari",
     "lat": -20.631676,
     "lon": -40.434259,

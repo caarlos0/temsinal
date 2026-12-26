@@ -2259,6 +2259,42 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.393405,
+    "lon": -63.12795,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.290292,
+    "lon": -63.153699,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Itapuã do Oeste",
+    "lat": -9.24385,
+    "lon": -63.165614,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Porto Velho",
+    "lat": -8.83453,
+    "lon": -63.936058,
+    "data": "04/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Alta Floresta D'Oeste",
@@ -6384,8 +6420,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ariquemes",
-    "lat": -9.9283,
-    "lon": -63.0394,
+    "lat": -9.928444,
+    "lon": -63.039611,
     "data": "11/08/2022",
     "nova": false
   },
@@ -6411,8 +6447,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Ariquemes",
-    "lat": -9.9283,
-    "lon": -63.0394,
+    "lat": -9.928444,
+    "lon": -63.039611,
     "data": "11/08/2022",
     "nova": false
   },
@@ -13200,7 +13236,7 @@
     "lat": -10.408439,
     "lon": -65.334228,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -13209,7 +13245,7 @@
     "lat": -10.408439,
     "lon": -65.334228,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",

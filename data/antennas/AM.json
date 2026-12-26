@@ -3630,7 +3630,7 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.075686,
+    "lat": -3.075683,
     "lon": -59.957189,
     "data": "03/05/2022",
     "nova": false
@@ -7680,15 +7680,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.083898,
-    "lon": -59.90114,
-    "data": "06/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
     "lat": -3.075735,
     "lon": -59.883937,
     "data": "06/12/2024",
@@ -7727,6 +7718,15 @@
     "municipio": "Manaus",
     "lat": -3.063724,
     "lon": -59.907916,
+    "data": "06/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -3.060178,
+    "lon": -59.941444,
     "data": "06/12/2024",
     "nova": false
   },
@@ -7833,6 +7833,15 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Manaus",
+    "lat": -3.021331,
+    "lon": -59.929359,
+    "data": "06/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
     "lat": -3.019633,
     "lon": -59.984853,
     "data": "06/12/2024",
@@ -7869,15 +7878,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.012088,
-    "lon": -59.890673,
-    "data": "06/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
     "lat": -3.008271,
     "lon": -60.077257,
     "data": "06/12/2024",
@@ -7898,6 +7898,15 @@
     "municipio": "Manaus",
     "lat": -2.998689,
     "lon": -60.095705,
+    "data": "06/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -2.984828,
+    "lon": -60.017662,
     "data": "06/12/2024",
     "nova": false
   },
@@ -7934,15 +7943,6 @@
     "municipio": "Manaus",
     "lat": -2.96052,
     "lon": -60.031284,
-    "data": "06/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
-    "lat": -2.957114,
-    "lon": -60.037812,
     "data": "06/12/2024",
     "nova": false
   },
@@ -8076,15 +8076,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Manaus",
-    "lat": -3.083898,
-    "lon": -59.90114,
-    "data": "06/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Manaus",
     "lat": -3.075735,
     "lon": -59.883937,
     "data": "06/12/2024",
@@ -8123,6 +8114,15 @@
     "municipio": "Manaus",
     "lat": -3.063724,
     "lon": -59.907916,
+    "data": "06/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -3.060178,
+    "lon": -59.941444,
     "data": "06/12/2024",
     "nova": false
   },
@@ -8229,6 +8229,15 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Manaus",
+    "lat": -3.021331,
+    "lon": -59.929359,
+    "data": "06/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
     "lat": -3.019633,
     "lon": -59.984853,
     "data": "06/12/2024",
@@ -8265,15 +8274,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Manaus",
-    "lat": -3.012088,
-    "lon": -59.890673,
-    "data": "06/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Manaus",
     "lat": -3.008271,
     "lon": -60.077257,
     "data": "06/12/2024",
@@ -8294,6 +8294,15 @@
     "municipio": "Manaus",
     "lat": -2.998689,
     "lon": -60.095705,
+    "data": "06/12/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -2.984828,
+    "lon": -60.017662,
     "data": "06/12/2024",
     "nova": false
   },
@@ -8330,15 +8339,6 @@
     "municipio": "Manaus",
     "lat": -2.96052,
     "lon": -60.031284,
-    "data": "06/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Manaus",
-    "lat": -2.957114,
-    "lon": -60.037812,
     "data": "06/12/2024",
     "nova": false
   },
@@ -9087,6 +9087,15 @@
     "lat": -3.013269,
     "lon": -59.91045,
     "data": "08/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -3.010693,
+    "lon": -60.00174,
+    "data": "08/01/2025",
     "nova": false
   },
   {
@@ -13998,8 +14007,8 @@
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Manaus",
-    "lat": -3.04814,
-    "lon": -60.0076,
+    "lat": -3.04819,
+    "lon": -60.00743,
     "data": "12/06/2008",
     "nova": false
   },
@@ -14340,8 +14349,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Manaus",
-    "lat": -3.04814,
-    "lon": -60.0076,
+    "lat": -3.04819,
+    "lon": -60.00743,
     "data": "12/06/2008",
     "nova": false
   },
@@ -14682,8 +14691,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.04814,
-    "lon": -60.0076,
+    "lat": -3.04819,
+    "lon": -60.00743,
     "data": "12/06/2008",
     "nova": false
   },
@@ -15024,8 +15033,8 @@
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Manaus",
-    "lat": -3.04814,
-    "lon": -60.0076,
+    "lat": -3.04819,
+    "lon": -60.00743,
     "data": "12/06/2008",
     "nova": false
   },
@@ -28452,15 +28461,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Manaus",
-    "lat": -3.068222,
-    "lon": -59.942111,
-    "data": "23/10/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Manaus",
     "lat": -3.067056,
     "lon": -60.002889,
     "data": "23/10/2002",
@@ -28517,6 +28517,15 @@
     "municipio": "Manaus",
     "lat": -3.034806,
     "lon": -60.002,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Manaus",
+    "lat": -3.02925,
+    "lon": -59.977119,
     "data": "23/10/2002",
     "nova": false
   },
@@ -28713,15 +28722,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Manaus",
-    "lat": -3.068222,
-    "lon": -59.942111,
-    "data": "23/10/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Manaus",
     "lat": -3.067056,
     "lon": -60.002889,
     "data": "23/10/2002",
@@ -28778,6 +28778,15 @@
     "municipio": "Manaus",
     "lat": -3.034806,
     "lon": -60.002,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Manaus",
+    "lat": -3.02925,
+    "lon": -59.977119,
     "data": "23/10/2002",
     "nova": false
   },
@@ -28974,15 +28983,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Manaus",
-    "lat": -3.068222,
-    "lon": -59.942111,
-    "data": "23/10/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Manaus",
     "lat": -3.067056,
     "lon": -60.002889,
     "data": "23/10/2002",
@@ -29039,6 +29039,15 @@
     "municipio": "Manaus",
     "lat": -3.034806,
     "lon": -60.002,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -3.02925,
+    "lon": -59.977119,
     "data": "23/10/2002",
     "nova": false
   },
@@ -29235,15 +29244,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Manaus",
-    "lat": -3.068222,
-    "lon": -59.942111,
-    "data": "23/10/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Manaus",
     "lat": -3.067056,
     "lon": -60.002889,
     "data": "23/10/2002",
@@ -29300,6 +29300,15 @@
     "municipio": "Manaus",
     "lat": -3.034806,
     "lon": -60.002,
+    "data": "23/10/2002",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Manaus",
+    "lat": -3.02925,
+    "lon": -59.977119,
     "data": "23/10/2002",
     "nova": false
   },
@@ -30353,6 +30362,15 @@
     "municipio": "Manaus",
     "lat": -3.053306,
     "lon": -60.080194,
+    "data": "24/10/2022",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "Manaus",
+    "lat": -3.04814,
+    "lon": -60.0076,
     "data": "24/10/2022",
     "nova": false
   },
@@ -37215,6 +37233,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Manaus",
+    "lat": -2.983806,
+    "lon": -60.0027,
+    "data": "28/05/2025",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Manaus",
@@ -40585,7 +40612,7 @@
     "tecnologia": "4G",
     "municipio": "Manaus",
     "lat": -3.03775,
-    "lon": -59.934639,
+    "lon": -59.934638,
     "data": "31/05/2019",
     "nova": false
   },
@@ -40621,7 +40648,7 @@
     "tecnologia": "5G",
     "municipio": "Manaus",
     "lat": -3.03775,
-    "lon": -59.934639,
+    "lon": -59.934638,
     "data": "31/05/2019",
     "nova": false
   },

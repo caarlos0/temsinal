@@ -8947,6 +8947,15 @@
   },
   {
     "operadora": "Claro",
+    "tecnologia": "5G",
+    "municipio": "Palmas",
+    "lat": -10.29712,
+    "lon": -48.36036,
+    "data": "15/02/2013",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Paraíso do Tocantins",
     "lat": -10.18041,
@@ -9646,6 +9655,24 @@
     "lon": -47.709089,
     "data": "15/12/2023",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aragominas",
+    "lat": -6.83872,
+    "lon": -48.69986,
+    "data": "15/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Aragominas",
+    "lat": -6.83622,
+    "lon": -48.83192,
+    "data": "15/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -11327,6 +11354,15 @@
     "municipio": "Ananás",
     "lat": -6.303015,
     "lon": -48.295621,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "2G",
+    "municipio": "Barrolândia",
+    "lat": -9.846528,
+    "lon": -48.724611,
     "data": "18/11/2026",
     "nova": true
   },
@@ -13470,7 +13506,7 @@
     "lat": -5.470111,
     "lon": -47.883444,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -13479,7 +13515,7 @@
     "lat": -5.470111,
     "lon": -47.883444,
     "data": "22/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
