@@ -201,15 +201,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Boa Vista",
-    "lat": 2.774306,
-    "lon": -60.720556,
-    "data": "02/06/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Boa Vista",
     "lat": 2.807694,
     "lon": -60.692278,
     "data": "02/06/2003",
@@ -239,15 +230,6 @@
     "municipio": "Boa Vista",
     "lat": 2.824917,
     "lon": -60.706639,
-    "data": "02/06/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Boa Vista",
-    "lat": 2.839389,
-    "lon": -60.661611,
     "data": "02/06/2003",
     "nova": false
   },
@@ -264,15 +246,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Boa Vista",
-    "lat": 2.774306,
-    "lon": -60.720556,
-    "data": "02/06/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Boa Vista",
     "lat": 2.807694,
     "lon": -60.692278,
     "data": "02/06/2003",
@@ -302,15 +275,6 @@
     "municipio": "Boa Vista",
     "lat": 2.824917,
     "lon": -60.706639,
-    "data": "02/06/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Boa Vista",
-    "lat": 2.839389,
-    "lon": -60.661611,
     "data": "02/06/2003",
     "nova": false
   },
@@ -327,15 +291,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Boa Vista",
-    "lat": 2.774306,
-    "lon": -60.720556,
-    "data": "02/06/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Boa Vista",
     "lat": 2.807694,
     "lon": -60.692278,
     "data": "02/06/2003",
@@ -365,15 +320,6 @@
     "municipio": "Boa Vista",
     "lat": 2.824917,
     "lon": -60.706639,
-    "data": "02/06/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Boa Vista",
-    "lat": 2.839389,
-    "lon": -60.661611,
     "data": "02/06/2003",
     "nova": false
   },
@@ -515,33 +461,6 @@
   {
     "operadora": "Claro",
     "tecnologia": "2G",
-    "municipio": "S?o Luiz do Anau?",
-    "lat": 1.0161,
-    "lon": -60.0402,
-    "data": "03/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "3G",
-    "municipio": "S?o Luiz do Anau?",
-    "lat": 1.0161,
-    "lon": -60.0402,
-    "data": "03/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "4G",
-    "municipio": "S?o Luiz do Anau?",
-    "lat": 1.0161,
-    "lon": -60.0402,
-    "data": "03/03/2015",
-    "nova": false
-  },
-  {
-    "operadora": "Claro",
-    "tecnologia": "2G",
     "municipio": "São João da Baliza",
     "lat": 0.94632,
     "lon": -59.91385,
@@ -572,6 +491,33 @@
     "municipio": "São João da Baliza",
     "lat": 0.94632,
     "lon": -59.91385,
+    "data": "03/03/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "2G",
+    "municipio": "São Luiz do Anauá",
+    "lat": 1.0161,
+    "lon": -60.0402,
+    "data": "03/03/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "3G",
+    "municipio": "São Luiz do Anauá",
+    "lat": 1.0161,
+    "lon": -60.0402,
+    "data": "03/03/2015",
+    "nova": false
+  },
+  {
+    "operadora": "Claro",
+    "tecnologia": "4G",
+    "municipio": "São Luiz do Anauá",
+    "lat": 1.0161,
+    "lon": -60.0402,
     "data": "03/03/2015",
     "nova": false
   },
@@ -5403,15 +5349,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Boa Vista",
-    "lat": 2.822222,
-    "lon": -60.719583,
-    "data": "29/03/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Boa Vista",
     "lat": 2.823639,
     "lon": -60.751944,
     "data": "29/03/2011",
@@ -5448,15 +5385,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Boa Vista",
-    "lat": 2.822222,
-    "lon": -60.719583,
-    "data": "29/03/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Boa Vista",
     "lat": 2.823639,
     "lon": -60.751944,
     "data": "29/03/2011",
@@ -5486,15 +5414,6 @@
     "municipio": "Boa Vista",
     "lat": 2.78778,
     "lon": -60.74056,
-    "data": "29/03/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Boa Vista",
-    "lat": 2.822222,
-    "lon": -60.719583,
     "data": "29/03/2011",
     "nova": false
   },
@@ -5950,8 +5869,26 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "São João da Baliza",
+    "lat": 0.94788056,
+    "lon": -59.91246944,
+    "data": "30/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "São João da Baliza",
+    "lat": 0.94788056,
+    "lon": -59.91246944,
+    "data": "30/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "S?o Luiz do Anau?",
+    "municipio": "São Luiz do Anauá",
     "lat": 1.015077,
     "lon": -60.041371,
     "data": "30/04/2022",
@@ -5960,7 +5897,7 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "S?o Luiz do Anau?",
+    "municipio": "São Luiz do Anauá",
     "lat": 1.015077,
     "lon": -60.041371,
     "data": "30/04/2022",
@@ -5969,27 +5906,9 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "S?o Luiz do Anau?",
+    "municipio": "São Luiz do Anauá",
     "lat": 1.015077,
     "lon": -60.041371,
-    "data": "30/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "São João da Baliza",
-    "lat": 0.94788056,
-    "lon": -59.91246944,
-    "data": "30/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "São João da Baliza",
-    "lat": 0.94788056,
-    "lon": -59.91246944,
     "data": "30/04/2022",
     "nova": false
   },

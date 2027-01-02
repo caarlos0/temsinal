@@ -2998,6 +2998,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Nossa Senhora do Socorro",
+    "lat": -10.855667,
+    "lon": -37.057611,
+    "data": "05/01/2018",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Pacatuba",
     "lat": -10.4535,
@@ -3875,15 +3884,6 @@
     "municipio": "Poço Verde",
     "lat": -10.71482,
     "lon": -38.18321,
-    "data": "06/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Tomar do Geru",
-    "lat": -11.375,
-    "lon": -37.83833,
     "data": "06/07/2022",
     "nova": false
   },
@@ -4691,6 +4691,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Lagarto",
+    "lat": -11.016869,
+    "lon": -37.637231,
+    "data": "07/12/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Lagarto",
     "lat": -11.016869,
     "lon": -37.637231,
@@ -6651,24 +6660,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aracaju",
-    "lat": -11.001444,
-    "lon": -37.068667,
-    "data": "11/06/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aracaju",
-    "lat": -11.001444,
-    "lon": -37.068667,
-    "data": "11/06/2019",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Aquidabã",
@@ -7644,15 +7635,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Aracaju",
-    "lat": -10.931763,
-    "lon": -37.047891,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Aracaju",
     "lat": -10.925961,
     "lon": -37.043673,
     "data": "12/12/2024",
@@ -8462,42 +8444,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Itabaiana",
-    "lat": -10.687561,
-    "lon": -37.426842,
-    "data": "14/06/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Itabaiana",
-    "lat": -10.687561,
-    "lon": -37.426842,
-    "data": "14/06/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Itabaiana",
-    "lat": -10.687561,
-    "lon": -37.426842,
-    "data": "14/06/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Itabaiana",
-    "lat": -10.687561,
-    "lon": -37.426842,
-    "data": "14/06/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Lagarto",
     "lat": -10.912694,
     "lon": -37.670444,
@@ -9078,24 +9024,6 @@
     "lat": -10.960028,
     "lon": -37.076417,
     "data": "15/05/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aracaju",
-    "lat": -10.942778,
-    "lon": -37.068611,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aracaju",
-    "lat": -10.942778,
-    "lon": -37.068611,
-    "data": "15/05/2015",
     "nova": false
   },
   {
@@ -10809,15 +10737,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aracaju",
-    "lat": -10.94278,
-    "lon": -37.05889,
-    "data": "17/10/2016",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Aracaju",
@@ -11021,15 +10940,6 @@
     "municipio": "Itabaianinha",
     "lat": -11.275,
     "lon": -37.78861,
-    "data": "18/09/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Poço Redondo",
-    "lat": -9.80917,
-    "lon": -37.67861,
     "data": "18/09/2017",
     "nova": false
   },
@@ -13088,6 +12998,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Nossa Senhora do Socorro",
+    "lat": -10.867222,
+    "lon": -37.093333,
+    "data": "22/05/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Nossa Senhora do Socorro",
     "lat": -10.867222,
     "lon": -37.093333,
@@ -15851,24 +15770,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Aquidabã",
-    "lat": -10.29533,
-    "lon": -37.02159,
-    "data": "24/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aquidabã",
-    "lat": -10.29533,
-    "lon": -37.02159,
-    "data": "24/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
     "municipio": "Pacatuba",
     "lat": -10.454017,
     "lon": -36.644189,
@@ -18138,15 +18039,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Aracaju",
-    "lat": -10.897292,
-    "lon": -37.081078,
-    "data": "27/10/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Aracaju",
     "lat": -10.894778,
     "lon": -37.060556,
     "data": "27/10/2023",
@@ -18428,15 +18320,6 @@
     "municipio": "Lagarto",
     "lat": -10.912694,
     "lon": -37.670472,
-    "data": "27/10/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Laranjeiras",
-    "lat": -10.822797,
-    "lon": -37.164583,
     "data": "27/10/2023",
     "nova": false
   },
@@ -20490,33 +20373,6 @@
     "lat": -11.02521,
     "lon": -37.47686,
     "data": "30/01/2008",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Aracaju",
-    "lat": -10.926333,
-    "lon": -37.050194,
-    "data": "30/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aracaju",
-    "lat": -10.926333,
-    "lon": -37.050194,
-    "data": "30/01/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aracaju",
-    "lat": -10.926333,
-    "lon": -37.050194,
-    "data": "30/01/2018",
     "nova": false
   },
   {

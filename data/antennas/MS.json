@@ -2484,33 +2484,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
-    "lat": -20.475222,
-    "lon": -54.602806,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Campo Grande",
-    "lat": -20.475222,
-    "lon": -54.602806,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.475222,
-    "lon": -54.602806,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "2G",
     "municipio": "Campo Grande",
@@ -4537,34 +4510,7 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
-    "lat": -20.42975,
-    "lon": -54.655028,
-    "data": "05/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Campo Grande",
-    "lat": -20.441,
-    "lon": -54.591583,
-    "data": "05/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Campo Grande",
-    "lat": -20.42975,
-    "lon": -54.655028,
-    "data": "05/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Campo Grande",
     "lat": -20.441,
     "lon": -54.591583,
@@ -4575,8 +4521,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Campo Grande",
-    "lat": -20.42975,
-    "lon": -54.655028,
+    "lat": -20.441,
+    "lon": -54.591583,
     "data": "05/04/2022",
     "nova": false
   },
@@ -6519,15 +6465,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Campo Grande",
-    "lat": -20.460356,
-    "lon": -54.608464,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
     "lat": -20.451528,
     "lon": -54.617083,
     "data": "07/08/2023",
@@ -6537,26 +6474,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Campo Grande",
-    "lat": -20.460356,
-    "lon": -54.608464,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Campo Grande",
     "lat": -20.451528,
     "lon": -54.617083,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.460356,
-    "lon": -54.608464,
     "data": "07/08/2023",
     "nova": false
   },
@@ -10911,15 +10830,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Aquidauana",
-    "lat": -20.4658,
-    "lon": -55.7839,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aquidauana",
     "lat": -20.4447,
     "lon": -55.6369,
     "data": "11/08/2022",
@@ -10963,15 +10873,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Dourados",
-    "lat": -22.2139,
-    "lon": -54.7186,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Dourados",
     "lat": -22.235331,
@@ -10985,15 +10886,6 @@
     "municipio": "Dourados",
     "lat": -22.219361,
     "lon": -54.795833,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Dourados",
-    "lat": -22.2139,
-    "lon": -54.7186,
     "data": "11/08/2022",
     "nova": false
   },
@@ -11021,15 +10913,6 @@
     "municipio": "Rio Verde de Mato Grosso",
     "lat": -18.9189,
     "lon": -54.8436,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Verde de Mato Grosso",
-    "lat": -18.9092,
-    "lon": -54.8383,
     "data": "11/08/2022",
     "nova": false
   },
@@ -15015,33 +14898,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Campo Grande",
-    "lat": -20.45722,
-    "lon": -54.67111,
-    "data": "15/05/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Campo Grande",
-    "lat": -20.45722,
-    "lon": -54.67111,
-    "data": "15/05/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.45722,
-    "lon": -54.67111,
-    "data": "15/05/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
     "lat": -20.3975,
     "lon": -54.55861,
     "data": "15/05/2015",
@@ -16308,15 +16164,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Três Lagoas",
-    "lat": -20.806472,
-    "lon": -51.68,
-    "data": "16/03/2020",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Nova Alvorada do Sul",
@@ -16914,15 +16761,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Campo Grande",
-    "lat": -20.46361111,
-    "lon": -54.55833333,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
     "lat": -20.463416,
     "lon": -54.58025,
     "data": "16/11/2022",
@@ -16934,15 +16772,6 @@
     "municipio": "Campo Grande",
     "lat": -20.456442,
     "lon": -54.609628,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.437528,
-    "lon": -54.5425,
     "data": "16/11/2022",
     "nova": false
   },
@@ -17022,15 +16851,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Campo Grande",
-    "lat": -20.437528,
-    "lon": -54.5425,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Campo Grande",
     "lat": -20.4363,
     "lon": -54.65555,
     "data": "16/11/2022",
@@ -17065,28 +16885,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Miranda",
-    "lat": -20.240889,
-    "lon": -56.376194,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Miranda",
     "lat": -20.244389,
     "lon": -56.382833,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Miranda",
-    "lat": -20.240889,
-    "lon": -56.376194,
     "data": "16/11/2022",
     "nova": false
   },
@@ -19389,15 +19191,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Campo Grande",
-    "lat": -20.455861,
-    "lon": -54.588217,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
     "lat": -20.448667,
     "lon": -54.608778,
     "data": "18/09/2002",
@@ -19470,15 +19263,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Campo Grande",
-    "lat": -20.455861,
-    "lon": -54.588217,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Campo Grande",
     "lat": -20.448667,
     "lon": -54.608778,
     "data": "18/09/2002",
@@ -19544,15 +19328,6 @@
     "municipio": "Campo Grande",
     "lat": -20.460361,
     "lon": -54.608472,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.455861,
-    "lon": -54.588217,
     "data": "18/09/2002",
     "nova": false
   },
@@ -19830,6 +19605,15 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Campo Grande",
+    "lat": -20.419972,
+    "lon": -54.549472,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Campo Grande",
     "lat": -20.4146,
     "lon": -54.6448,
     "data": "18/11/2026",
@@ -19838,6 +19622,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Coxim",
+    "lat": -18.513866,
+    "lon": -54.742302,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Coxim",
     "lat": -18.513866,
     "lon": -54.742302,
@@ -20180,6 +19973,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Rio Verde de Mato Grosso",
+    "lat": -18.910757,
+    "lon": -54.837914,
+    "data": "19/02/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Rio Verde de Mato Grosso",
     "lat": -18.910757,
     "lon": -54.837914,
@@ -20877,6 +20679,15 @@
     "lat": -22.54417,
     "lon": -55.70417,
     "data": "19/12/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Três Lagoas",
+    "lat": -20.806472,
+    "lon": -51.68,
+    "data": "19/12/2024",
     "nova": false
   },
   {
@@ -23313,15 +23124,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Campo Grande",
-    "lat": -20.48444,
-    "lon": -54.59417,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
     "lat": -20.482361,
     "lon": -54.624,
     "data": "22/06/2022",
@@ -23675,24 +23477,6 @@
     "municipio": "Três Lagoas",
     "lat": -20.796627,
     "lon": -51.714653,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Três Lagoas",
-    "lat": -20.78028,
-    "lon": -51.68944,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Três Lagoas",
-    "lat": -20.76389,
-    "lon": -51.70556,
     "data": "22/06/2022",
     "nova": false
   },
@@ -24153,33 +23937,6 @@
     "lat": -20.199,
     "lon": -56.5043,
     "data": "23/01/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Campo Grande",
-    "lat": -20.500306,
-    "lon": -54.583639,
-    "data": "23/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Campo Grande",
-    "lat": -20.500306,
-    "lon": -54.583639,
-    "data": "23/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Grande",
-    "lat": -20.500306,
-    "lon": -54.583639,
-    "data": "23/02/2012",
     "nova": false
   },
   {
@@ -28365,7 +28122,7 @@
     "lat": -22.308981,
     "lon": -54.7785,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28374,7 +28131,7 @@
     "lat": -22.272744,
     "lon": -54.828,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28383,7 +28140,7 @@
     "lat": -22.248511,
     "lon": -54.7935,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28392,7 +28149,7 @@
     "lat": -22.237311,
     "lon": -54.840402,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28401,7 +28158,7 @@
     "lat": -22.21403,
     "lon": -54.785383,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28410,7 +28167,7 @@
     "lat": -22.2107,
     "lon": -54.8262,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28419,7 +28176,7 @@
     "lat": -22.308981,
     "lon": -54.7785,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28428,7 +28185,7 @@
     "lat": -22.272744,
     "lon": -54.828,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28437,7 +28194,7 @@
     "lat": -22.248511,
     "lon": -54.7935,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28446,7 +28203,7 @@
     "lat": -22.237311,
     "lon": -54.840402,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28455,7 +28212,7 @@
     "lat": -22.21403,
     "lon": -54.785383,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28464,7 +28221,7 @@
     "lat": -22.2107,
     "lon": -54.8262,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",

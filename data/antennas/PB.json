@@ -5025,15 +5025,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "João Pessoa",
-    "lat": -7.15775,
-    "lon": -34.901806,
-    "data": "04/09/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
     "lat": -7.150419,
     "lon": -34.804453,
     "data": "04/09/2015",
@@ -5043,26 +5034,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "João Pessoa",
-    "lat": -7.15775,
-    "lon": -34.901806,
-    "data": "04/09/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
     "lat": -7.150419,
     "lon": -34.804453,
-    "data": "04/09/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "João Pessoa",
-    "lat": -7.15775,
-    "lon": -34.901806,
     "data": "04/09/2015",
     "nova": false
   },
@@ -8029,24 +8002,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Patos",
-    "lat": -7.045944,
-    "lon": -37.272333,
-    "data": "08/01/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Patos",
-    "lat": -7.045944,
-    "lon": -37.272333,
-    "data": "08/01/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Bayeux",
     "lat": -7.151444,
@@ -8069,6 +8024,15 @@
     "municipio": "Bayeux",
     "lat": -7.151444,
     "lon": -34.922858,
+    "data": "08/02/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Bayeux",
+    "lat": -7.1225,
+    "lon": -34.91417,
     "data": "08/02/2017",
     "nova": false
   },
@@ -15400,24 +15364,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.111028,
-    "lon": -34.823583,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.105,
-    "lon": -34.829861,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "João Pessoa",
     "lat": -7.118472,
@@ -15440,24 +15386,6 @@
     "municipio": "João Pessoa",
     "lat": -7.113861,
     "lon": -34.822278,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "João Pessoa",
-    "lat": -7.111028,
-    "lon": -34.823583,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "João Pessoa",
-    "lat": -7.105,
-    "lon": -34.829861,
     "data": "14/06/2023",
     "nova": false
   },
@@ -18432,42 +18360,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Lagoa",
-    "lat": -6.590111,
-    "lon": -37.909111,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Lagoa",
-    "lat": -6.590111,
-    "lon": -37.909111,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Piancó",
-    "lat": -7.193161,
-    "lon": -37.902903,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Piancó",
-    "lat": -7.193161,
-    "lon": -37.902903,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Santa Rita",
@@ -18491,24 +18383,6 @@
     "municipio": "Santa Rita",
     "lat": -7.1257,
     "lon": -34.96938,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea",
-    "lat": -6.772408,
-    "lon": -36.989117,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea",
-    "lat": -6.772408,
-    "lon": -36.989117,
     "data": "17/11/2025",
     "nova": false
   },
@@ -19233,24 +19107,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.199611,
-    "lon": -34.859833,
-    "data": "18/12/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.199611,
-    "lon": -34.859833,
-    "data": "18/12/2015",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Alcantil",
@@ -19868,24 +19724,6 @@
     "municipio": "Logradouro",
     "lat": -6.61323,
     "lon": -35.4454,
-    "data": "19/08/2020",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Santa Teresinha",
-    "lat": -7.08389,
-    "lon": -37.45108,
-    "data": "19/08/2020",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Santa Teresinha",
-    "lat": -7.08389,
-    "lon": -37.45108,
     "data": "19/08/2020",
     "nova": false
   },
@@ -24888,15 +24726,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Campina Grande",
-    "lat": -7.220306,
-    "lon": -35.92225,
-    "data": "23/03/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Campina Grande",
     "lat": -7.20694,
     "lon": -35.89417,
     "data": "23/03/2004",
@@ -24915,15 +24744,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Campina Grande",
-    "lat": -7.220306,
-    "lon": -35.92225,
-    "data": "23/03/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Campina Grande",
     "lat": -7.20694,
     "lon": -35.89417,
     "data": "23/03/2004",
@@ -24935,15 +24755,6 @@
     "municipio": "Campina Grande",
     "lat": -7.25083,
     "lon": -35.90833,
-    "data": "23/03/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campina Grande",
-    "lat": -7.220306,
-    "lon": -35.92225,
     "data": "23/03/2004",
     "nova": false
   },
@@ -24962,15 +24773,6 @@
     "municipio": "Campina Grande",
     "lat": -7.25083,
     "lon": -35.90833,
-    "data": "23/03/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Campina Grande",
-    "lat": -7.220306,
-    "lon": -35.92225,
     "data": "23/03/2004",
     "nova": false
   },
@@ -26404,6 +26206,33 @@
     "lon": -35.88972,
     "data": "23/11/2006",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "João Pessoa",
+    "lat": -7.149053,
+    "lon": -34.842703,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "João Pessoa",
+    "lat": -7.149053,
+    "lon": -34.842703,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "João Pessoa",
+    "lat": -7.097736,
+    "lon": -34.83445,
+    "data": "23/12/2026",
+    "nova": true
   },
   {
     "operadora": "TIM",
@@ -28468,6 +28297,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Lucena",
+    "lat": -6.899167,
+    "lon": -34.872778,
+    "data": "24/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Mamanguape",
     "lat": -6.835278,
@@ -28640,6 +28478,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Pitimbu",
+    "lat": -7.472222,
+    "lon": -34.813333,
+    "data": "24/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Pitimbu",
     "lat": -7.472222,
     "lon": -34.813333,
@@ -29409,24 +29256,6 @@
     "lat": -6.97146,
     "lon": -34.8323,
     "data": "25/07/2006",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "João Pessoa",
-    "lat": -7.195806,
-    "lon": -34.883444,
-    "data": "25/09/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "João Pessoa",
-    "lat": -7.195806,
-    "lon": -34.883444,
-    "data": "25/09/2015",
     "nova": false
   },
   {
@@ -30354,7 +30183,7 @@
     "lat": -7.27431,
     "lon": -35.91793,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30363,7 +30192,7 @@
     "lat": -7.26418,
     "lon": -35.93236,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30372,7 +30201,7 @@
     "lat": -7.24957,
     "lon": -35.87002,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30381,7 +30210,7 @@
     "lat": -7.24474,
     "lon": -35.9016,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30390,7 +30219,7 @@
     "lat": -7.229329,
     "lon": -35.936013,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30399,7 +30228,7 @@
     "lat": -7.22837,
     "lon": -35.9209,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30408,7 +30237,7 @@
     "lat": -7.22667,
     "lon": -35.88012,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30417,7 +30246,7 @@
     "lat": -7.224728,
     "lon": -35.899446,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30426,7 +30255,7 @@
     "lat": -7.203388,
     "lon": -35.918972,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30435,7 +30264,7 @@
     "lat": -7.27431,
     "lon": -35.91793,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30444,7 +30273,7 @@
     "lat": -7.26418,
     "lon": -35.93236,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30453,7 +30282,7 @@
     "lat": -7.24957,
     "lon": -35.87002,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30462,7 +30291,7 @@
     "lat": -7.24474,
     "lon": -35.9016,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30471,7 +30300,7 @@
     "lat": -7.229329,
     "lon": -35.936013,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30480,7 +30309,7 @@
     "lat": -7.22837,
     "lon": -35.9209,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30489,7 +30318,7 @@
     "lat": -7.22667,
     "lon": -35.88012,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30498,7 +30327,7 @@
     "lat": -7.224728,
     "lon": -35.899446,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -30507,7 +30336,7 @@
     "lat": -7.203388,
     "lon": -35.918972,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",

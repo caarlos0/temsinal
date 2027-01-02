@@ -2909,27 +2909,9 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Ouro Preto do Oeste",
-    "lat": -10.71,
-    "lon": -62.2625,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Rolim de Moura",
     "lat": -11.73833,
     "lon": -61.77972,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rolim de Moura",
-    "lat": -11.7272,
-    "lon": -61.75974,
     "data": "05/07/2022",
     "nova": false
   },
@@ -5652,6 +5634,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Ouro Preto do Oeste",
+    "lat": -10.71,
+    "lon": -62.2625,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Machadinho D'Oeste",
@@ -6491,15 +6482,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Cacoal",
-    "lat": -11.4233,
-    "lon": -61.4375,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Ji-Paraná",
     "lat": -10.8889,
     "lon": -61.9181,
@@ -6548,15 +6530,6 @@
     "municipio": "São Miguel do Guaporé",
     "lat": -11.6906,
     "lon": -62.715786,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Vilhena",
-    "lat": -12.7561,
-    "lon": -60.1039,
     "data": "11/08/2022",
     "nova": false
   },
@@ -7311,44 +7284,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Porto Velho",
-    "lat": -8.766154,
-    "lon": -63.908484,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Porto Velho",
     "lat": -8.765011,
     "lon": -63.873553,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Porto Velho",
-    "lat": -8.764489,
-    "lon": -63.905975,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Porto Velho",
-    "lat": -8.760811,
-    "lon": -63.908715,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Porto Velho",
-    "lat": -8.759185,
-    "lon": -63.911709,
     "data": "12/12/2024",
     "nova": false
   },
@@ -9063,24 +9000,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Guajará-Mirim",
-    "lat": -10.76611,
-    "lon": -65.31139,
-    "data": "15/05/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Guajará-Mirim",
-    "lat": -10.76611,
-    "lon": -65.31139,
-    "data": "15/05/2013",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Chupinguaia",
@@ -9681,24 +9600,6 @@
     "lat": -10.42687,
     "lon": -62.13215,
     "data": "16/10/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ji-Paraná",
-    "lat": -10.88694,
-    "lon": -61.91139,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ji-Paraná",
-    "lat": -10.86417,
-    "lon": -61.97028,
-    "data": "16/11/2022",
     "nova": false
   },
   {
@@ -12285,24 +12186,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Porto Velho",
-    "lat": -8.756556,
-    "lon": -63.874806,
-    "data": "20/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Porto Velho",
-    "lat": -8.756556,
-    "lon": -63.874806,
-    "data": "20/11/2002",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Buritis",
@@ -13062,15 +12945,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Ji-Paraná",
-    "lat": -10.89778,
-    "lon": -61.91639,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ji-Paraná",
     "lat": -10.88083,
     "lon": -61.94556,
     "data": "22/06/2022",
@@ -13091,15 +12965,6 @@
     "municipio": "Ji-Paraná",
     "lat": -10.87667,
     "lon": -61.90639,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ji-Paraná",
-    "lat": -10.86222,
-    "lon": -61.93972,
     "data": "22/06/2022",
     "nova": false
   },
@@ -15057,15 +14922,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ji-Paraná",
-    "lat": -10.89475,
-    "lon": -61.927,
-    "data": "26/08/2019",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Ariquemes",
@@ -16786,24 +16642,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Jaru",
-    "lat": -10.42861,
-    "lon": -62.47917,
-    "data": "29/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Pimenta Bueno",
-    "lat": -11.67556,
-    "lon": -61.18528,
-    "data": "29/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Porto Velho",
     "lat": -8.736111,
@@ -17164,33 +17002,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Porto Velho",
-    "lat": -8.771028,
-    "lon": -63.896639,
-    "data": "30/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Porto Velho",
-    "lat": -8.771028,
-    "lon": -63.896639,
-    "data": "30/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Porto Velho",
-    "lat": -8.771028,
-    "lon": -63.896639,
-    "data": "30/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Porto Velho",
     "lat": -8.739036,
@@ -17538,7 +17349,7 @@
     "lat": -9.20611,
     "lon": -63.07592,
     "data": "30/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -17547,7 +17358,7 @@
     "lat": -9.20611,
     "lon": -63.07592,
     "data": "30/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",

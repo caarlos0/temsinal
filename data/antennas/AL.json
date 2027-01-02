@@ -4609,15 +4609,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Maceió",
-    "lat": -9.605,
-    "lon": -35.735278,
-    "data": "04/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Maceió",
     "lat": -9.665922,
@@ -4631,15 +4622,6 @@
     "municipio": "Maceió",
     "lat": -9.643611,
     "lon": -35.713639,
-    "data": "04/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Maceió",
-    "lat": -9.605,
-    "lon": -35.735278,
     "data": "04/09/2009",
     "nova": false
   },
@@ -4663,15 +4645,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.605,
-    "lon": -35.735278,
-    "data": "04/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Maceió",
     "lat": -9.665922,
@@ -4685,15 +4658,6 @@
     "municipio": "Maceió",
     "lat": -9.643611,
     "lon": -35.713639,
-    "data": "04/09/2009",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Maceió",
-    "lat": -9.605,
-    "lon": -35.735278,
     "data": "04/09/2009",
     "nova": false
   },
@@ -4785,24 +4749,6 @@
     "lat": -9.23667,
     "lon": -35.35306,
     "data": "04/12/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Água Branca",
-    "lat": -9.271694,
-    "lon": -37.939167,
-    "data": "04/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Água Branca",
-    "lat": -9.271694,
-    "lon": -37.939167,
-    "data": "04/12/2024",
     "nova": false
   },
   {
@@ -11126,6 +11072,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Palmeira dos Índios",
+    "lat": -9.385556,
+    "lon": -36.625778,
+    "data": "12/02/2009",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Palmeira dos Índios",
     "lat": -9.385556,
     "lon": -36.625778,
@@ -17857,6 +17812,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Piaçabuçu",
+    "lat": -10.40556,
+    "lon": -36.43583,
+    "data": "20/01/2006",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Pilar",
     "lat": -9.606944,
@@ -18849,26 +18813,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Arapiraca",
-    "lat": -9.756917,
-    "lon": -36.669972,
-    "data": "20/11/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Arapiraca",
     "lat": -9.732028,
     "lon": -36.651139,
-    "data": "20/11/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
-    "lat": -9.812972,
-    "lon": -36.613194,
     "data": "20/11/2012",
     "nova": false
   },
@@ -18894,26 +18840,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Arapiraca",
-    "lat": -9.756917,
-    "lon": -36.669972,
-    "data": "20/11/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Arapiraca",
     "lat": -9.732028,
     "lon": -36.651139,
-    "data": "20/11/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Arapiraca",
-    "lat": -9.812972,
-    "lon": -36.613194,
     "data": "20/11/2012",
     "nova": false
   },
@@ -18932,15 +18860,6 @@
     "municipio": "Arapiraca",
     "lat": -9.761444,
     "lon": -36.654194,
-    "data": "20/11/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Arapiraca",
-    "lat": -9.756917,
-    "lon": -36.669972,
     "data": "20/11/2012",
     "nova": false
   },
@@ -22032,6 +21951,24 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Maceió",
+    "lat": -9.558653,
+    "lon": -35.746325,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Maceió",
+    "lat": -9.558653,
+    "lon": -35.746325,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Maceió",
@@ -22730,15 +22667,6 @@
     "municipio": "Maceió",
     "lat": -9.553583,
     "lon": -35.757861,
-    "data": "24/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Palmeira dos Índios",
-    "lat": -9.420417,
-    "lon": -36.621389,
     "data": "24/07/2019",
     "nova": false
   },
@@ -23477,15 +23405,6 @@
     "municipio": "Maceió",
     "lat": -9.66556,
     "lon": -35.74194,
-    "data": "26/08/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Maceió",
-    "lat": -9.660833,
-    "lon": -35.701,
     "data": "26/08/2019",
     "nova": false
   },
@@ -26930,24 +26849,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Atalaia",
-    "lat": -9.51333,
-    "lon": -36.01056,
-    "data": "29/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Atalaia",
-    "lat": -9.51333,
-    "lon": -36.01056,
-    "data": "29/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Barra de Santo Antônio",
     "lat": -9.406694,
     "lon": -35.506111,
@@ -28310,15 +28211,6 @@
     "municipio": "União dos Palmares",
     "lat": -9.170806,
     "lon": -36.014028,
-    "data": "29/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Viçosa",
-    "lat": -9.4225,
-    "lon": -36.32528,
     "data": "29/10/1999",
     "nova": false
   },
@@ -28328,24 +28220,6 @@
     "municipio": "Viçosa",
     "lat": -9.37278,
     "lon": -36.24472,
-    "data": "29/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Viçosa",
-    "lat": -9.4225,
-    "lon": -36.32528,
-    "data": "29/10/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Viçosa",
-    "lat": -9.4225,
-    "lon": -36.32528,
     "data": "29/10/1999",
     "nova": false
   },

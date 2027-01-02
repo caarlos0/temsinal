@@ -3879,15 +3879,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Grande",
-    "lat": -15.627111,
-    "lon": -56.104806,
-    "data": "04/11/2005",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Várzea Grande",
@@ -3906,29 +3897,11 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea Grande",
-    "lat": -15.627111,
-    "lon": -56.104806,
-    "data": "04/11/2005",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Várzea Grande",
     "lat": -15.6465,
     "lon": -56.1501,
-    "data": "04/11/2005",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Várzea Grande",
-    "lat": -15.627111,
-    "lon": -56.104806,
     "data": "04/11/2005",
     "nova": false
   },
@@ -3957,15 +3930,6 @@
     "lat": -11.84824,
     "lon": -55.51116,
     "data": "04/11/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.599861,
-    "lon": -56.120194,
-    "data": "04/12/2024",
     "nova": false
   },
   {
@@ -5582,6 +5546,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
+    "municipio": "Cuiabá",
+    "lat": -15.636083,
+    "lon": -56.024667,
+    "data": "05/04/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
     "municipio": "Cuiabá",
     "lat": -15.636083,
     "lon": -56.024667,
@@ -9857,24 +9830,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Apiacás",
-    "lat": -9.563083,
-    "lon": -57.394194,
-    "data": "07/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Apiacás",
-    "lat": -9.563083,
-    "lon": -57.394194,
-    "data": "07/04/2009",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Campos de Júlio",
     "lat": -13.720556,
     "lon": -59.258611,
@@ -10841,6 +10796,15 @@
     "municipio": "Cuiabá",
     "lat": -15.578,
     "lon": -56.07706,
+    "data": "08/01/2025",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Cuiabá",
+    "lat": -15.56085,
+    "lon": -56.044519,
     "data": "08/01/2025",
     "nova": false
   },
@@ -13763,33 +13727,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Colniza",
-    "lat": -9.4547,
-    "lon": -59.223,
-    "data": "09/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Colniza",
-    "lat": -9.4547,
-    "lon": -59.223,
-    "data": "09/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Colniza",
-    "lat": -9.4547,
-    "lon": -59.223,
-    "data": "09/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Cuiabá",
     "lat": -15.630972,
     "lon": -56.053944,
@@ -13802,6 +13739,15 @@
     "municipio": "Cuiabá",
     "lat": -15.609611,
     "lon": -56.076528,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Cuiabá",
+    "lat": -15.573056,
+    "lon": -56.058472,
     "data": "09/08/2023",
     "nova": false
   },
@@ -13820,6 +13766,15 @@
     "municipio": "Cuiabá",
     "lat": -15.609611,
     "lon": -56.076528,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Cuiabá",
+    "lat": -15.573056,
+    "lon": -56.058472,
     "data": "09/08/2023",
     "nova": false
   },
@@ -13847,6 +13802,15 @@
     "municipio": "Cuiabá",
     "lat": -15.583611,
     "lon": -56.115917,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Cuiabá",
+    "lat": -15.573056,
+    "lon": -56.058472,
     "data": "09/08/2023",
     "nova": false
   },
@@ -14829,15 +14793,6 @@
     "lat": -15.65297,
     "lon": -56.09659,
     "data": "10/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.56085,
-    "lon": -56.044519,
-    "data": "10/09/2019",
     "nova": false
   },
   {
@@ -19217,15 +19172,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Confresa",
-    "lat": -10.648667,
-    "lon": -51.570417,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Primavera do Leste",
     "lat": -15.257619,
     "lon": -54.141744,
@@ -19338,15 +19284,6 @@
     "lat": -13.54298,
     "lon": -58.82864,
     "data": "13/07/2021",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cuiabá",
-    "lat": -15.588194,
-    "lon": -56.082056,
-    "data": "13/07/2023",
     "nova": false
   },
   {
@@ -21585,7 +21522,7 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Cuiabá",
-    "lat": -15.590028,
+    "lat": -15.59002778,
     "lon": -56.12025,
     "data": "14/01/2019",
     "nova": false
@@ -21594,7 +21531,7 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cuiabá",
-    "lat": -15.590028,
+    "lat": -15.59002778,
     "lon": -56.12025,
     "data": "14/01/2019",
     "nova": false
@@ -22200,15 +22137,6 @@
     "lat": -15.6375,
     "lon": -56.18556,
     "data": "14/03/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cuiabá",
-    "lat": -15.636083,
-    "lon": -56.024667,
-    "data": "14/03/2024",
     "nova": false
   },
   {
@@ -23580,15 +23508,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cuiabá",
-    "lat": -15.568722,
-    "lon": -56.065833,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Campo Novo do Parecis",
@@ -23783,6 +23702,15 @@
     "municipio": "Cuiabá",
     "lat": -15.546694,
     "lon": -56.078861,
+    "data": "15/07/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Cuiabá",
+    "lat": -15.615194,
+    "lon": -56.086444,
     "data": "15/07/2004",
     "nova": false
   },
@@ -24384,24 +24312,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Barra do Garças",
-    "lat": -15.88417,
-    "lon": -52.29,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Barra do Garças",
-    "lat": -15.8825,
-    "lon": -52.23972,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Barra do Garças",
     "lat": -15.871972,
     "lon": -52.259639,
     "data": "15/07/2022",
@@ -24411,35 +24321,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Barra do Garças",
-    "lat": -15.88417,
-    "lon": -52.29,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Barra do Garças",
-    "lat": -15.8825,
-    "lon": -52.23972,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Barra do Garças",
     "lat": -15.871972,
     "lon": -52.259639,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Campo Verde",
-    "lat": -15.555,
-    "lon": -55.15194,
     "data": "15/07/2022",
     "nova": false
   },
@@ -24557,15 +24440,6 @@
     "municipio": "Cuiabá",
     "lat": -15.64194,
     "lon": -56.04833,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.62083,
-    "lon": -56.06056,
     "data": "15/07/2022",
     "nova": false
   },
@@ -24636,15 +24510,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cuiabá",
-    "lat": -15.5754,
-    "lon": -56.035,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
     "lat": -15.568944,
     "lon": -56.073083,
     "data": "15/07/2022",
@@ -24769,15 +24634,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juína",
-    "lat": -11.43056,
-    "lon": -58.77333,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Poxoréu",
     "lat": -15.831056,
@@ -24809,15 +24665,6 @@
     "municipio": "Primavera do Leste",
     "lat": -15.557,
     "lon": -54.298806,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Primavera do Leste",
-    "lat": -15.57278,
-    "lon": -54.31944,
     "data": "15/07/2022",
     "nova": false
   },
@@ -24967,15 +24814,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Tangará da Serra",
-    "lat": -14.60472,
-    "lon": -57.47278,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Tangará da Serra",
     "lat": -14.636889,
@@ -24998,15 +24836,6 @@
     "municipio": "Tangará da Serra",
     "lat": -14.619722,
     "lon": -57.48675,
-    "data": "15/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Tangará da Serra",
-    "lat": -14.60472,
-    "lon": -57.47278,
     "data": "15/07/2022",
     "nova": false
   },
@@ -25291,34 +25120,7 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Cuiabá",
-    "lat": -15.582167,
-    "lon": -56.092167,
-    "data": "15/09/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Cuiabá",
-    "lat": -15.604722,
-    "lon": -56.059222,
-    "data": "15/09/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cuiabá",
-    "lat": -15.582167,
-    "lon": -56.092167,
-    "data": "15/09/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Cuiabá",
     "lat": -15.604722,
     "lon": -56.059222,
@@ -25329,17 +25131,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cuiabá",
-    "lat": -15.582167,
-    "lon": -56.092167,
-    "data": "15/09/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Cuiabá",
-    "lat": -15.61944,
-    "lon": -56.11917,
+    "lat": -15.604722,
+    "lon": -56.059222,
     "data": "15/09/2003",
     "nova": false
   },
@@ -25952,33 +25745,6 @@
     "municipio": "Matupá",
     "lat": -10.17278,
     "lon": -54.93194,
-    "data": "16/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Várzea Grande",
-    "lat": -15.636083,
-    "lon": -56.119187,
-    "data": "16/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Grande",
-    "lat": -15.636083,
-    "lon": -56.119187,
-    "data": "16/04/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea Grande",
-    "lat": -15.636083,
-    "lon": -56.119187,
     "data": "16/04/2007",
     "nova": false
   },
@@ -26616,44 +26382,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cuiabá",
-    "lat": -15.64083,
-    "lon": -55.97333,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.60472,
-    "lon": -56.05917,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
     "lat": -15.598222,
     "lon": -56.091556,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.58833,
-    "lon": -56.05944,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.58361,
-    "lon": -56.11583,
     "data": "16/11/2022",
     "nova": false
   },
@@ -28521,24 +28251,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.615611,
-    "lon": -56.024694,
-    "data": "18/05/2020",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Cuiabá",
-    "lat": -15.615611,
-    "lon": -56.024694,
-    "data": "18/05/2020",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Jauru",
@@ -29235,15 +28947,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Cuiabá",
-    "lat": -15.610528,
-    "lon": -56.07375,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Cuiabá",
     "lat": -15.588389,
     "lon": -56.11125,
     "data": "18/09/2002",
@@ -29271,15 +28974,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Cuiabá",
-    "lat": -15.610528,
-    "lon": -56.07375,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cuiabá",
     "lat": -15.588389,
     "lon": -56.11125,
     "data": "18/09/2002",
@@ -29300,15 +28994,6 @@
     "municipio": "Cuiabá",
     "lat": -15.632667,
     "lon": -56.0535,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.610528,
-    "lon": -56.07375,
     "data": "18/09/2002",
     "nova": false
   },
@@ -29354,15 +29039,6 @@
     "municipio": "Cuiabá",
     "lat": -15.582444,
     "lon": -56.079972,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Várzea Grande",
-    "lat": -15.65525,
-    "lon": -56.14075,
     "data": "18/09/2002",
     "nova": false
   },
@@ -29379,26 +29055,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Várzea Grande",
-    "lat": -15.65525,
-    "lon": -56.14075,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Grande",
     "lat": -15.652056,
     "lon": -56.120194,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea Grande",
-    "lat": -15.65525,
-    "lon": -56.14075,
     "data": "18/09/2002",
     "nova": false
   },
@@ -33924,15 +33582,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Cuiabá",
-    "lat": -15.573056,
-    "lon": -56.058472,
-    "data": "21/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Cuiabá",
     "lat": -15.424322,
     "lon": -56.024047,
     "data": "21/09/2004",
@@ -33951,26 +33600,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Cuiabá",
-    "lat": -15.573056,
-    "lon": -56.058472,
-    "data": "21/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cuiabá",
     "lat": -15.424322,
     "lon": -56.024047,
-    "data": "21/09/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
-    "lat": -15.573056,
-    "lon": -56.058472,
     "data": "21/09/2004",
     "nova": false
   },
@@ -34680,15 +34311,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cuiabá",
-    "lat": -15.63028,
-    "lon": -56.07278,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cuiabá",
     "lat": -15.608666,
     "lon": -56.11025,
     "data": "22/06/2022",
@@ -34932,24 +34554,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Sinop",
-    "lat": -11.86611,
-    "lon": -55.50528,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Sinop",
-    "lat": -11.85725,
-    "lon": -55.51163889,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Sinop",
     "lat": -11.836202,
     "lon": -55.508386,
     "data": "22/06/2022",
@@ -34995,15 +34599,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Várzea Grande",
-    "lat": -15.65925,
-    "lon": -56.162806,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Grande",
     "lat": -15.651606,
     "lon": -56.103225,
     "data": "22/06/2022",
@@ -35058,17 +34653,17 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Várzea Grande",
-    "lat": -15.613611,
-    "lon": -56.172222,
+    "lat": -15.627111,
+    "lon": -56.104806,
     "data": "22/06/2022",
     "nova": false
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
+    "tecnologia": "3G",
     "municipio": "Várzea Grande",
-    "lat": -15.65925,
-    "lon": -56.162806,
+    "lat": -15.613611,
+    "lon": -56.172222,
     "data": "22/06/2022",
     "nova": false
   },
@@ -35139,6 +34734,15 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Várzea Grande",
+    "lat": -15.627111,
+    "lon": -56.104806,
+    "data": "22/06/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Várzea Grande",
     "lat": -15.613611,
     "lon": -56.172222,
     "data": "22/06/2022",
@@ -35204,6 +34808,15 @@
     "municipio": "Várzea Grande",
     "lat": -15.628308,
     "lon": -56.160167,
+    "data": "22/06/2022",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Várzea Grande",
+    "lat": -15.627111,
+    "lon": -56.104806,
     "data": "22/06/2022",
     "nova": false
   },
@@ -35965,42 +35578,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Grande",
-    "lat": -15.650278,
-    "lon": -56.103056,
-    "data": "23/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Grande",
-    "lat": -15.628083,
-    "lon": -56.159,
-    "data": "23/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea Grande",
-    "lat": -15.650278,
-    "lon": -56.103056,
-    "data": "23/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea Grande",
-    "lat": -15.628083,
-    "lon": -56.159,
-    "data": "23/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Rondonópolis",
     "lat": -16.696389,
@@ -36505,6 +36082,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Cuiabá",
+    "lat": -15.568722,
+    "lon": -56.065833,
+    "data": "24/01/2014",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Cuiabá",
     "lat": -15.60306,
@@ -36626,6 +36212,15 @@
     "municipio": "Cuiabá",
     "lat": -15.6215,
     "lon": -56.083194,
+    "data": "24/02/2003",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Cuiabá",
+    "lat": -15.61944,
+    "lon": -56.11917,
     "data": "24/02/2003",
     "nova": false
   },
@@ -37370,6 +36965,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
+    "municipio": "Confresa",
+    "lat": -10.648667,
+    "lon": -51.570417,
+    "data": "24/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
     "municipio": "Confresa",
     "lat": -10.648667,
     "lon": -51.570417,
@@ -39659,15 +39263,6 @@
     "municipio": "Tangará da Serra",
     "lat": -14.633972,
     "lon": -57.485028,
-    "data": "26/02/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Tesouro",
-    "lat": -16.082033,
-    "lon": -53.554314,
     "data": "26/02/2024",
     "nova": false
   },
@@ -45144,6 +44739,15 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Cuiabá",
+    "lat": -15.590028,
+    "lon": -56.12025,
+    "data": "29/10/2019",
+    "nova": false
+  },
+  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Rondonópolis",
@@ -45762,24 +45366,6 @@
     "lat": -15.24765,
     "lon": -59.3135,
     "data": "30/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cuiabá",
-    "lat": -15.615194,
-    "lon": -56.086444,
-    "data": "30/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Rondonópolis",
-    "lat": -16.44676,
-    "lon": -54.62933,
-    "data": "30/06/2025",
     "nova": false
   },
   {
@@ -46632,15 +46218,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Várzea Grande",
-    "lat": -15.647639,
-    "lon": -56.192028,
-    "data": "30/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Várzea Grande",
     "lat": -15.639888,
     "lon": -56.170166,
     "data": "30/12/2002",
@@ -46650,26 +46227,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Várzea Grande",
-    "lat": -15.647639,
-    "lon": -56.192028,
-    "data": "30/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Grande",
     "lat": -15.639888,
     "lon": -56.170166,
-    "data": "30/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea Grande",
-    "lat": -15.647639,
-    "lon": -56.192028,
     "data": "30/12/2002",
     "nova": false
   },

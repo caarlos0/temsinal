@@ -93,15 +93,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Macapá",
-    "lat": 0.03972,
-    "lon": -51.1326,
-    "data": "02/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
     "lat": -0.005222,
     "lon": -51.098139,
     "data": "02/07/2021",
@@ -900,15 +891,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Laranjal do Jari",
-    "lat": -0.83444,
-    "lon": -52.51389,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Macapá",
@@ -1128,8 +1110,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Oiapoque",
-    "lat": 3.84167,
-    "lon": -51.83528,
+    "lat": 3.841667,
+    "lon": -51.835278,
     "data": "05/11/2010",
     "nova": false
   },
@@ -1137,8 +1119,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Oiapoque",
-    "lat": 3.84167,
-    "lon": -51.83528,
+    "lat": 3.841667,
+    "lon": -51.835278,
     "data": "05/11/2010",
     "nova": false
   },
@@ -1146,8 +1128,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Oiapoque",
-    "lat": 3.84167,
-    "lon": -51.83528,
+    "lat": 3.841667,
+    "lon": -51.835278,
     "data": "05/11/2010",
     "nova": false
   },
@@ -1155,8 +1137,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Oiapoque",
-    "lat": 3.84167,
-    "lon": -51.83528,
+    "lat": 3.841667,
+    "lon": -51.835278,
     "data": "05/11/2010",
     "nova": false
   },
@@ -1428,6 +1410,15 @@
     "lat": -0.044167,
     "lon": -51.109,
     "data": "06/11/2007",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Macapá",
+    "lat": 0.03972,
+    "lon": -51.1326,
+    "data": "06/11/2023",
     "nova": false
   },
   {
@@ -1770,60 +1761,6 @@
     "lat": -0.006167,
     "lon": -51.08875,
     "data": "08/07/2009",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.0395,
-    "lon": -51.056972,
-    "data": "08/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.080539,
-    "lon": -51.052688,
-    "data": "08/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.0395,
-    "lon": -51.056972,
-    "data": "08/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.080539,
-    "lon": -51.052688,
-    "data": "08/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.0395,
-    "lon": -51.056972,
-    "data": "08/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.0395,
-    "lon": -51.056972,
-    "data": "08/08/2023",
     "nova": false
   },
   {
@@ -2298,24 +2235,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.028333,
-    "lon": -51.117222,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
     "lat": 0.083139,
     "lon": -51.074806,
     "data": "10/02/2012",
@@ -2336,24 +2255,6 @@
     "municipio": "Macapá",
     "lat": 0.10025,
     "lon": -51.083028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.028333,
-    "lon": -51.117222,
     "data": "10/02/2012",
     "nova": false
   },
@@ -2388,24 +2289,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.028333,
-    "lon": -51.117222,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
     "lat": 0.083139,
     "lon": -51.074806,
     "data": "10/02/2012",
@@ -2426,15 +2309,6 @@
     "municipio": "Macapá",
     "lat": 0.10025,
     "lon": -51.083028,
-    "data": "10/02/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": -0.04417,
-    "lon": -51.130028,
     "data": "10/02/2012",
     "nova": false
   },
@@ -3162,15 +3036,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Macapá",
-    "lat": 0.010648,
-    "lon": -51.075137,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
     "lat": 0.045864,
     "lon": -51.130369,
     "data": "13/06/2023",
@@ -3180,26 +3045,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Macapá",
-    "lat": 0.010648,
-    "lon": -51.075137,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
     "lat": 0.045864,
     "lon": -51.130369,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.010648,
-    "lon": -51.075137,
     "data": "13/06/2023",
     "nova": false
   },
@@ -3891,44 +3738,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Macapá",
-    "lat": 0.019268,
-    "lon": -51.067691,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.021053,
-    "lon": -51.172856,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
     "lat": 0.026583,
     "lon": -51.054833,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.044507,
-    "lon": -51.126769,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.091694,
-    "lon": -51.065861,
     "data": "14/06/2023",
     "nova": false
   },
@@ -3945,44 +3756,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Macapá",
-    "lat": 0.019268,
-    "lon": -51.067691,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.021053,
-    "lon": -51.172856,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
     "lat": 0.026583,
     "lon": -51.054833,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.044507,
-    "lon": -51.126769,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.091694,
-    "lon": -51.065861,
     "data": "14/06/2023",
     "nova": false
   },
@@ -3999,35 +3774,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Macapá",
-    "lat": 0.019268,
-    "lon": -51.067691,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
     "lat": 0.026583,
     "lon": -51.054833,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.044507,
-    "lon": -51.126769,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.091694,
-    "lon": -51.065861,
     "data": "14/06/2023",
     "nova": false
   },
@@ -5082,33 +4830,6 @@
     "lat": 0.01139,
     "lon": -51.08806,
     "data": "18/03/2020",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.033778,
-    "lon": -51.097917,
-    "data": "18/06/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.033778,
-    "lon": -51.097917,
-    "data": "18/06/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.033778,
-    "lon": -51.097917,
-    "data": "18/06/2019",
     "nova": false
   },
   {
@@ -6183,33 +5904,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Santana",
-    "lat": -0.0050361,
-    "lon": -51.14475,
-    "data": "23/08/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Santana",
-    "lat": -0.0050361,
-    "lon": -51.14475,
-    "data": "23/08/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Santana",
-    "lat": -0.0050361,
-    "lon": -51.14475,
-    "data": "23/08/2011",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Santana",
@@ -6234,33 +5928,6 @@
     "lat": -0.05083,
     "lon": -51.17625,
     "data": "23/08/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.037709,
-    "lon": -51.073582,
-    "data": "23/09/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.041614,
-    "lon": -51.058789,
-    "data": "23/09/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": 0.043425,
-    "lon": -51.075679,
-    "data": "23/09/2024",
     "nova": false
   },
   {
@@ -6978,15 +6645,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Macapá",
-    "lat": -0.044167,
-    "lon": -51.109,
-    "data": "27/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
     "lat": 0.004139,
     "lon": -51.075583,
     "data": "27/02/2003",
@@ -7007,15 +6665,6 @@
     "municipio": "Macapá",
     "lat": 0.017111,
     "lon": -51.082917,
-    "data": "27/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Macapá",
-    "lat": 0.026333,
-    "lon": -51.055444,
     "data": "27/02/2003",
     "nova": false
   },
@@ -7104,15 +6753,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Macapá",
-    "lat": -0.044167,
-    "lon": -51.109,
-    "data": "27/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
     "lat": 0.004139,
     "lon": -51.075583,
     "data": "27/02/2003",
@@ -7133,15 +6773,6 @@
     "municipio": "Macapá",
     "lat": 0.017111,
     "lon": -51.082917,
-    "data": "27/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Macapá",
-    "lat": 0.026333,
-    "lon": -51.055444,
     "data": "27/02/2003",
     "nova": false
   },
@@ -7230,15 +6861,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Macapá",
-    "lat": -0.044167,
-    "lon": -51.109,
-    "data": "27/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
     "lat": 0.004139,
     "lon": -51.075583,
     "data": "27/02/2003",
@@ -7259,15 +6881,6 @@
     "municipio": "Macapá",
     "lat": 0.017111,
     "lon": -51.082917,
-    "data": "27/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Macapá",
-    "lat": 0.026333,
-    "lon": -51.055444,
     "data": "27/02/2003",
     "nova": false
   },
@@ -7349,15 +6962,6 @@
     "municipio": "Macapá",
     "lat": 0.095667,
     "lon": -51.048667,
-    "data": "27/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Macapá",
-    "lat": -0.044167,
-    "lon": -51.109,
     "data": "27/02/2003",
     "nova": false
   },
@@ -8776,24 +8380,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Calçoene",
-    "lat": 2.49833333,
-    "lon": -50.95555556,
-    "data": "30/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Calçoene",
-    "lat": 2.49833333,
-    "lon": -50.95555556,
-    "data": "30/04/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Cutias",
     "lat": 0.968417,
@@ -9258,7 +8844,7 @@
     "lat": -0.84621,
     "lon": -52.52602,
     "data": "30/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Vivo",

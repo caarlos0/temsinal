@@ -38,33 +38,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Icapuí",
-    "lat": -4.71259,
-    "lon": -37.35625,
-    "data": "01/01/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Icapuí",
-    "lat": -4.71259,
-    "lon": -37.35625,
-    "data": "01/01/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Icapuí",
-    "lat": -4.71259,
-    "lon": -37.35625,
-    "data": "01/01/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Redenção",
     "lat": -4.23225,
     "lon": -38.72142,
@@ -995,6 +968,15 @@
     "municipio": "Fortaleza",
     "lat": -3.72026,
     "lon": -38.47481,
+    "data": "01/04/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Fortaleza",
+    "lat": -3.71923,
+    "lon": -38.5172,
     "data": "01/04/2024",
     "nova": false
   },
@@ -4590,42 +4572,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.809611,
-    "lon": -38.556611,
-    "data": "03/06/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.809611,
-    "lon": -38.556611,
-    "data": "03/06/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.809611,
-    "lon": -38.556611,
-    "data": "03/06/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.809611,
-    "lon": -38.556611,
-    "data": "03/06/2014",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
@@ -7857,33 +7803,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Acarape",
-    "lat": -4.220416,
-    "lon": -38.706166,
-    "data": "05/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Acarape",
-    "lat": -4.220416,
-    "lon": -38.706166,
-    "data": "05/07/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Acarape",
-    "lat": -4.220416,
-    "lon": -38.706166,
-    "data": "05/07/2011",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Horizonte",
@@ -9030,8 +8949,26 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Iguatu",
-    "lat": -6.375166,
-    "lon": -39.295272,
+    "lat": -6.372169,
+    "lon": -39.298947,
+    "data": "06/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Iguatu",
+    "lat": -6.372169,
+    "lon": -39.298947,
+    "data": "06/03/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Iguatu",
+    "lat": -6.372169,
+    "lon": -39.298947,
     "data": "06/03/2024",
     "nova": false
   },
@@ -11940,42 +11877,6 @@
     "lat": -3.766667,
     "lon": -38.575833,
     "data": "07/12/2001",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Crato",
-    "lat": -7.25639,
-    "lon": -39.42861,
-    "data": "07/12/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Crato",
-    "lat": -7.23583,
-    "lon": -39.42917,
-    "data": "07/12/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Crato",
-    "lat": -7.23,
-    "lon": -39.41889,
-    "data": "07/12/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Crato",
-    "lat": -7.23,
-    "lon": -39.37333,
-    "data": "07/12/2016",
     "nova": false
   },
   {
@@ -15319,6 +15220,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Crato",
+    "lat": -7.231667,
+    "lon": -39.409167,
+    "data": "09/02/2009",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Crato",
     "lat": -7.231667,
@@ -15413,51 +15323,6 @@
     "municipio": "Marco",
     "lat": -3.12222,
     "lon": -40.15194,
-    "data": "09/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Russas",
-    "lat": -4.942528,
-    "lon": -37.980556,
-    "data": "09/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Russas",
-    "lat": -4.942528,
-    "lon": -37.980556,
-    "data": "09/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Russas",
-    "lat": -4.942528,
-    "lon": -37.980556,
-    "data": "09/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Tauá",
-    "lat": -5.993361,
-    "lon": -40.29825,
-    "data": "09/04/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Tauá",
-    "lat": -5.993361,
-    "lon": -40.29825,
     "data": "09/04/2013",
     "nova": false
   },
@@ -16427,18 +16292,18 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Eusébio",
-    "lat": -3.897833,
-    "lon": -38.444139,
+    "municipio": "Brejo Santo",
+    "lat": -7.4845,
+    "lon": -38.986778,
     "data": "10/02/2025",
     "nova": false
   },
   {
     "operadora": "TIM",
     "tecnologia": "5G",
-    "municipio": "Eusébio",
-    "lat": -3.897833,
-    "lon": -38.444139,
+    "municipio": "Brejo Santo",
+    "lat": -7.4845,
+    "lon": -38.986778,
     "data": "10/02/2025",
     "nova": false
   },
@@ -16446,8 +16311,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.81474,
-    "lon": -38.543448,
+    "lat": -3.809611,
+    "lon": -38.556611,
     "data": "10/02/2025",
     "nova": false
   },
@@ -16464,8 +16329,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.81474,
-    "lon": -38.543448,
+    "lat": -3.809611,
+    "lon": -38.556611,
     "data": "10/02/2025",
     "nova": false
   },
@@ -16475,15 +16340,6 @@
     "municipio": "Fortaleza",
     "lat": -3.74743,
     "lon": -38.473826,
-    "data": "10/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.738171,
-    "lon": -38.477093,
     "data": "10/02/2025",
     "nova": false
   },
@@ -16509,17 +16365,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
-    "lat": -3.81474,
-    "lon": -38.543448,
-    "data": "10/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.738171,
-    "lon": -38.477093,
+    "lat": -3.809611,
+    "lon": -38.556611,
     "data": "10/02/2025",
     "nova": false
   },
@@ -17174,42 +17021,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Brejo Santo",
-    "lat": -7.4845,
-    "lon": -38.986778,
-    "data": "10/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brejo Santo",
-    "lat": -7.4845,
-    "lon": -38.986778,
-    "data": "10/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brejo Santo",
-    "lat": -7.4845,
-    "lon": -38.986778,
-    "data": "10/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brejo Santo",
-    "lat": -7.4845,
-    "lon": -38.986778,
-    "data": "10/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Capistrano",
     "lat": -4.468233,
     "lon": -38.900758,
@@ -17493,24 +17304,6 @@
     "lat": -3.316642,
     "lon": -40.141325,
     "data": "10/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Caucaia",
-    "lat": -3.767389,
-    "lon": -38.623611,
-    "data": "10/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Caucaia",
-    "lat": -3.767389,
-    "lon": -38.623611,
-    "data": "10/07/2015",
     "nova": false
   },
   {
@@ -18111,15 +17904,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
-    "lat": -3.788625,
-    "lon": -38.468072,
-    "data": "10/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
     "lat": -3.784461,
     "lon": -38.502231,
     "data": "10/12/2004",
@@ -18273,15 +18057,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.788625,
-    "lon": -38.468072,
-    "data": "10/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.784461,
     "lon": -38.502231,
     "data": "10/12/2004",
@@ -18428,15 +18203,6 @@
     "municipio": "Fortaleza",
     "lat": -3.789167,
     "lon": -38.600833,
-    "data": "10/12/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.788625,
-    "lon": -38.468072,
     "data": "10/12/2004",
     "nova": false
   },
@@ -18749,6 +18515,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Iguatu",
+    "lat": -6.371944,
+    "lon": -39.306694,
+    "data": "10/12/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Iguatu",
     "lat": -6.371944,
     "lon": -39.306694,
@@ -23581,6 +23356,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Itapipoca",
+    "lat": -3.512528,
+    "lon": -39.5475,
+    "data": "12/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itapiúna",
     "lat": -4.56495,
@@ -23927,33 +23711,6 @@
     "municipio": "Mombaça",
     "lat": -5.746139,
     "lon": -39.626389,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Morada Nova",
-    "lat": -5.10722,
-    "lon": -38.37111,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Morada Nova",
-    "lat": -5.10722,
-    "lon": -38.37111,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Morada Nova",
-    "lat": -5.10722,
-    "lon": -38.37111,
     "data": "12/11/1999",
     "nova": false
   },
@@ -24642,33 +24399,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Várzea Alegre",
-    "lat": -6.79139,
-    "lon": -39.29583,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Várzea Alegre",
-    "lat": -6.79139,
-    "lon": -39.29583,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Várzea Alegre",
-    "lat": -6.79139,
-    "lon": -39.29583,
-    "data": "12/11/1999",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
@@ -25025,15 +24755,6 @@
     "municipio": "Fortaleza",
     "lat": -3.712272,
     "lon": -38.58462,
-    "data": "12/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.836639,
-    "lon": -38.563228,
     "data": "12/12/2024",
     "nova": false
   },
@@ -27435,8 +27156,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itapipoca",
-    "lat": -3.480663,
-    "lon": -39.571853,
+    "lat": -3.476361,
+    "lon": -39.574694,
     "data": "13/07/2023",
     "nova": false
   },
@@ -27444,8 +27165,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Itapipoca",
-    "lat": -3.480663,
-    "lon": -39.571853,
+    "lat": -3.476361,
+    "lon": -39.574694,
     "data": "13/07/2023",
     "nova": false
   },
@@ -27453,8 +27174,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itapipoca",
-    "lat": -3.480663,
-    "lon": -39.571853,
+    "lat": -3.476361,
+    "lon": -39.574694,
+    "data": "13/07/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Itapipoca",
+    "lat": -3.476361,
+    "lon": -39.574694,
     "data": "13/07/2023",
     "nova": false
   },
@@ -27627,15 +27357,6 @@
     "lat": -3.68131,
     "lon": -40.36672,
     "data": "13/11/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Quixadá",
-    "lat": -4.980083,
-    "lon": -38.989917,
-    "data": "13/11/2015",
     "nova": false
   },
   {
@@ -28576,15 +28297,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Iguatu",
-    "lat": -6.373833,
-    "lon": -39.298278,
-    "data": "14/01/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Maracanaú",
     "lat": -3.848028,
@@ -29364,24 +29076,6 @@
     "lat": -6.87083,
     "lon": -39.36944,
     "data": "14/08/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.758167,
-    "lon": -38.461667,
-    "data": "14/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.758167,
-    "lon": -38.461667,
-    "data": "14/08/2023",
     "nova": false
   },
   {
@@ -41448,26 +41142,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.8575,
-    "lon": -38.4982,
-    "data": "17/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.82028,
     "lon": -38.6175,
-    "data": "17/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.81664,
-    "lon": -38.4887,
     "data": "17/06/2025",
     "nova": false
   },
@@ -41502,26 +41178,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
-    "lat": -3.8575,
-    "lon": -38.4982,
-    "data": "17/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
     "lat": -3.82028,
     "lon": -38.6175,
-    "data": "17/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.81664,
-    "lon": -38.4887,
     "data": "17/06/2025",
     "nova": false
   },
@@ -41927,24 +41585,6 @@
     "municipio": "Eusébio",
     "lat": -3.88203,
     "lon": -38.48511,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Reriutaba",
-    "lat": -4.142722,
-    "lon": -40.578528,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Reriutaba",
-    "lat": -4.142722,
-    "lon": -40.578528,
     "data": "17/11/2025",
     "nova": false
   },
@@ -43338,24 +42978,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
-    "lat": -3.75119,
-    "lon": -38.4714,
-    "data": "18/07/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.74025,
-    "lon": -38.5877,
-    "data": "18/07/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
     "lat": -3.73498,
     "lon": -38.458,
     "data": "18/07/2025",
@@ -43365,44 +42987,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
-    "lat": -3.72384,
-    "lon": -38.5333,
-    "data": "18/07/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.72327,
-    "lon": -38.5133,
-    "data": "18/07/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
     "lat": -3.72262,
     "lon": -38.4791,
-    "data": "18/07/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.71414,
-    "lon": -38.5599,
-    "data": "18/07/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.7065,
-    "lon": -38.5894,
     "data": "18/07/2025",
     "nova": false
   },
@@ -47467,34 +47053,7 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.720833,
-    "lon": -38.531111,
-    "data": "19/02/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.810806,
-    "lon": -38.518778,
-    "data": "19/02/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.720833,
-    "lon": -38.531111,
-    "data": "19/02/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.810806,
     "lon": -38.518778,
@@ -47505,8 +47064,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.720833,
-    "lon": -38.531111,
+    "lat": -3.810806,
+    "lon": -38.518778,
     "data": "19/02/2016",
     "nova": false
   },
@@ -48720,15 +48279,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itapipoca",
-    "lat": -3.484083,
-    "lon": -39.569194,
-    "data": "19/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Itapipoca",
     "lat": -3.311222,
     "lon": -39.514528,
     "data": "19/08/2013",
@@ -48736,24 +48286,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Itapipoca",
-    "lat": -3.484083,
-    "lon": -39.569194,
-    "data": "19/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Itapipoca",
-    "lat": -3.484083,
-    "lon": -39.569194,
-    "data": "19/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Missão Velha",
     "lat": -7.256406,
@@ -48993,69 +48525,6 @@
     "lat": -6.65008,
     "lon": -38.6953,
     "data": "19/08/2020",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.24083,
-    "lon": -39.30278,
-    "data": "19/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.22639,
-    "lon": -39.31194,
-    "data": "19/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.225639,
-    "lon": -39.294611,
-    "data": "19/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.21861,
-    "lon": -39.31639,
-    "data": "19/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.20778,
-    "lon": -39.31833,
-    "data": "19/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.20611,
-    "lon": -39.30889,
-    "data": "19/09/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Juazeiro do Norte",
-    "lat": -7.20139,
-    "lon": -39.27528,
-    "data": "19/09/2016",
     "nova": false
   },
   {
@@ -51571,15 +51040,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Crato",
-    "lat": -7.231667,
-    "lon": -39.409167,
-    "data": "20/04/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Fortaleza",
     "lat": -3.730556,
@@ -51591,8 +51051,26 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Iguatu",
-    "lat": -6.357356,
-    "lon": -39.299208,
+    "lat": -6.35747222,
+    "lon": -39.29894444,
+    "data": "20/04/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Iguatu",
+    "lat": -6.35747222,
+    "lon": -39.29894444,
+    "data": "20/04/2017",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Iguatu",
+    "lat": -6.35747222,
+    "lon": -39.29894444,
     "data": "20/04/2017",
     "nova": false
   },
@@ -51611,15 +51089,6 @@
     "municipio": "Fortaleza",
     "lat": -3.84755,
     "lon": -38.47473,
-    "data": "20/04/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.767511,
-    "lon": -38.531194,
     "data": "20/04/2018",
     "nova": false
   },
@@ -51638,15 +51107,6 @@
     "municipio": "Fortaleza",
     "lat": -3.78725,
     "lon": -38.479639,
-    "data": "20/04/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.767511,
-    "lon": -38.531194,
     "data": "20/04/2018",
     "nova": false
   },
@@ -56280,8 +55740,8 @@
     "operadora": "Claro",
     "tecnologia": "3G",
     "municipio": "Juazeiro do Norte",
-    "lat": -7.24148,
-    "lon": -39.26495,
+    "lat": -7.24221,
+    "lon": -39.26382,
     "data": "21/08/2024",
     "nova": false
   },
@@ -56289,8 +55749,8 @@
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Juazeiro do Norte",
-    "lat": -7.24148,
-    "lon": -39.26495,
+    "lat": -7.24221,
+    "lon": -39.26382,
     "data": "21/08/2024",
     "nova": false
   },
@@ -56298,8 +55758,8 @@
     "operadora": "Claro",
     "tecnologia": "5G",
     "municipio": "Juazeiro do Norte",
-    "lat": -7.24148,
-    "lon": -39.26495,
+    "lat": -7.24221,
+    "lon": -39.26382,
     "data": "21/08/2024",
     "nova": false
   },
@@ -60876,15 +60336,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.71923,
-    "lon": -38.5172,
-    "data": "23/09/2024",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
@@ -63063,6 +62514,51 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Crateús",
+    "lat": -5.186758,
+    "lon": -40.828901,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Fortaleza",
+    "lat": -3.764656,
+    "lon": -38.574578,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Fortaleza",
+    "lat": -3.764656,
+    "lon": -38.574578,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Quixadá",
+    "lat": -4.97,
+    "lon": -39.023564,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Quixadá",
+    "lat": -4.97,
+    "lon": -39.023564,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Cruz",
@@ -64657,33 +64153,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.806361,
-    "lon": -38.532333,
-    "data": "24/03/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.806361,
-    "lon": -38.532333,
-    "data": "24/03/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.806361,
-    "lon": -38.532333,
-    "data": "24/03/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Jijoca de Jericoacoara",
     "lat": -2.794528,
@@ -65049,24 +64518,6 @@
     "lat": -3.698583,
     "lon": -40.527889,
     "data": "24/05/2021",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.813749,
-    "lon": -38.507268,
-    "data": "24/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.813749,
-    "lon": -38.507268,
-    "data": "24/05/2023",
     "nova": false
   },
   {
@@ -66435,15 +65886,6 @@
     "lat": -3.6615,
     "lon": -41.06611,
     "data": "24/11/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.756533,
-    "lon": -38.489111,
-    "data": "24/11/2025",
     "nova": false
   },
   {
@@ -68671,24 +68113,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aratuba",
-    "lat": -4.39528,
-    "lon": -39.02389,
-    "data": "25/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aratuba",
-    "lat": -4.39528,
-    "lon": -39.02389,
-    "data": "25/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
     "lat": -3.7622,
@@ -68817,15 +68241,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
-    "lat": -3.82125,
-    "lon": -38.512306,
-    "data": "26/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
     "lat": -3.815906,
     "lon": -38.507044,
     "data": "26/01/2016",
@@ -68837,15 +68252,6 @@
     "municipio": "Fortaleza",
     "lat": -3.790972,
     "lon": -38.493111,
-    "data": "26/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.775592,
-    "lon": -38.501978,
     "data": "26/01/2016",
     "nova": false
   },
@@ -68889,15 +68295,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Fortaleza",
-    "lat": -3.82125,
-    "lon": -38.512306,
-    "data": "26/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
     "lat": -3.815906,
     "lon": -38.507044,
     "data": "26/01/2016",
@@ -68909,15 +68306,6 @@
     "municipio": "Fortaleza",
     "lat": -3.790972,
     "lon": -38.493111,
-    "data": "26/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.775592,
-    "lon": -38.501978,
     "data": "26/01/2016",
     "nova": false
   },
@@ -69528,8 +68916,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itapipoca",
-    "lat": -3.148889,
-    "lon": -39.440556,
+    "lat": -3.14888889,
+    "lon": -39.44055556,
     "data": "26/07/1999",
     "nova": false
   },
@@ -69537,8 +68925,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Itapipoca",
-    "lat": -3.148889,
-    "lon": -39.440556,
+    "lat": -3.14888889,
+    "lon": -39.44055556,
     "data": "26/07/1999",
     "nova": false
   },
@@ -69546,8 +68934,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Itapipoca",
-    "lat": -3.148889,
-    "lon": -39.440556,
+    "lat": -3.14888889,
+    "lon": -39.44055556,
+    "data": "26/07/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Itapipoca",
+    "lat": -3.14888889,
+    "lon": -39.44055556,
     "data": "26/07/1999",
     "nova": false
   },
@@ -70338,6 +69735,15 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Crato",
+    "lat": -7.265806,
+    "lon": -39.454861,
+    "data": "26/10/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Crato",
     "lat": -7.245167,
     "lon": -39.374139,
     "data": "26/10/2023",
@@ -71007,7 +70413,7 @@
     "lat": -3.88258,
     "lon": -38.61516,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -71016,7 +70422,7 @@
     "lat": -3.85907,
     "lon": -38.5798,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -71025,7 +70431,7 @@
     "lat": -3.81122,
     "lon": -38.63338,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -71034,7 +70440,7 @@
     "lat": -3.88258,
     "lon": -38.61516,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -71043,7 +70449,7 @@
     "lat": -3.85907,
     "lon": -38.5798,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -71052,7 +70458,7 @@
     "lat": -3.81122,
     "lon": -38.63338,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -71061,7 +70467,7 @@
     "lat": -3.692472,
     "lon": -40.344444,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -71070,7 +70476,7 @@
     "lat": -3.692472,
     "lon": -40.344444,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -71789,33 +71195,6 @@
     "municipio": "Pedra Branca",
     "lat": -5.436669,
     "lon": -39.707789,
-    "data": "27/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Varjota",
-    "lat": -4.196533,
-    "lon": -40.47625,
-    "data": "27/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Varjota",
-    "lat": -4.196533,
-    "lon": -40.47625,
-    "data": "27/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Varjota",
-    "lat": -4.196533,
-    "lon": -40.47625,
     "data": "27/04/2006",
     "nova": false
   },
@@ -73306,15 +72685,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Fortaleza",
-    "lat": -3.735556,
-    "lon": -38.556972,
-    "data": "27/12/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Fortaleza",
     "lat": -3.773889,
@@ -73337,15 +72707,6 @@
     "municipio": "Fortaleza",
     "lat": -3.753083,
     "lon": -38.541694,
-    "data": "27/12/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Fortaleza",
-    "lat": -3.735556,
-    "lon": -38.556972,
     "data": "27/12/1999",
     "nova": false
   },
@@ -73378,15 +72739,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Fortaleza",
-    "lat": -3.735556,
-    "lon": -38.556972,
-    "data": "27/12/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Fortaleza",
     "lat": -3.773889,
@@ -73409,15 +72761,6 @@
     "municipio": "Fortaleza",
     "lat": -3.753083,
     "lon": -38.541694,
-    "data": "27/12/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Fortaleza",
-    "lat": -3.735556,
-    "lon": -38.556972,
     "data": "27/12/1999",
     "nova": false
   },
@@ -74298,8 +73641,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Aracati",
-    "lat": -4.52528,
-    "lon": -37.70194,
+    "lat": -4.525308,
+    "lon": -37.701967,
     "data": "28/04/2005",
     "nova": false
   },
@@ -74307,8 +73650,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Aracati",
-    "lat": -4.52528,
-    "lon": -37.70194,
+    "lat": -4.525308,
+    "lon": -37.701967,
     "data": "28/04/2005",
     "nova": false
   },
@@ -74316,8 +73659,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Aracati",
-    "lat": -4.52528,
-    "lon": -37.70194,
+    "lat": -4.525308,
+    "lon": -37.701967,
     "data": "28/04/2005",
     "nova": false
   },
@@ -74325,8 +73668,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Aracati",
-    "lat": -4.52528,
-    "lon": -37.70194,
+    "lat": -4.525308,
+    "lon": -37.701967,
     "data": "28/04/2005",
     "nova": false
   },
@@ -74522,6 +73865,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "Crato",
+    "lat": -7.258167,
+    "lon": -39.429583,
+    "data": "28/04/2005",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "Crato",
     "lat": -7.258167,
     "lon": -39.429583,

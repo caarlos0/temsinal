@@ -622,33 +622,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Cruzeiro do Sul",
-    "lat": -7.63046,
-    "lon": -72.6691,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Cruzeiro do Sul",
-    "lat": -7.63046,
-    "lon": -72.6691,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cruzeiro do Sul",
-    "lat": -7.63046,
-    "lon": -72.6691,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Rio Branco",
     "lat": -9.95863,
@@ -707,15 +680,6 @@
     "municipio": "Rio Branco",
     "lat": -9.966167,
     "lon": -67.859972,
-    "data": "04/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
-    "lat": -9.96361,
-    "lon": -67.79306,
     "data": "04/07/2019",
     "nova": false
   },
@@ -1413,24 +1377,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Sena Madureira",
-    "lat": -9.068361,
-    "lon": -68.662083,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Sena Madureira",
-    "lat": -9.068361,
-    "lon": -68.662083,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Rio Branco",
@@ -2093,6 +2039,15 @@
     "municipio": "Rio Branco",
     "lat": -9.960944,
     "lon": -67.852208,
+    "data": "08/12/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Rio Branco",
+    "lat": -9.95313,
+    "lon": -67.86002,
     "data": "08/12/2023",
     "nova": false
   },
@@ -2810,15 +2765,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Cruzeiro do Sul",
-    "lat": -7.6211,
-    "lon": -72.6697,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Rio Branco",
     "lat": -9.941444,
     "lon": -67.874111,
@@ -3108,15 +3054,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Rio Branco",
-    "lat": -9.938306,
-    "lon": -67.813528,
-    "data": "13/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Rio Branco",
     "lat": -9.937444,
     "lon": -67.814444,
     "data": "13/07/2022",
@@ -3144,24 +3081,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Rio Branco",
-    "lat": -9.95313,
-    "lon": -67.86002,
-    "data": "13/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
-    "lat": -9.938306,
-    "lon": -67.813528,
-    "data": "13/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
     "lat": -9.937444,
     "lon": -67.814444,
     "data": "13/07/2022",
@@ -3182,15 +3101,6 @@
     "municipio": "Rio Branco",
     "lat": -9.956667,
     "lon": -67.82075,
-    "data": "13/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Rio Branco",
-    "lat": -9.938306,
-    "lon": -67.813528,
     "data": "13/07/2022",
     "nova": false
   },
@@ -3799,55 +3709,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Rio Branco",
-    "lat": -9.97194,
-    "lon": -67.81333,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Rio Branco",
-    "lat": -9.967111,
-    "lon": -67.849328,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Rio Branco",
     "lat": -9.973806,
     "lon": -67.835278,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
-    "lat": -9.97194,
-    "lon": -67.81333,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
-    "lat": -9.967111,
-    "lon": -67.849328,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
-    "lat": -9.96056,
-    "lon": -67.85222,
     "data": "16/11/2022",
     "nova": false
   },
@@ -3866,15 +3731,6 @@
     "municipio": "Rio Branco",
     "lat": -9.973806,
     "lon": -67.835278,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Rio Branco",
-    "lat": -9.96694,
-    "lon": -67.84917,
     "data": "16/11/2022",
     "nova": false
   },
@@ -6438,15 +6294,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Rio Branco",
-    "lat": -9.958611,
-    "lon": -67.837972,
-    "data": "27/05/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Rio Branco",
     "lat": -9.95275,
     "lon": -67.798111,
     "data": "27/05/2004",
@@ -6456,26 +6303,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Rio Branco",
-    "lat": -9.958611,
-    "lon": -67.837972,
-    "data": "27/05/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Rio Branco",
     "lat": -9.95275,
     "lon": -67.798111,
-    "data": "27/05/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
-    "lat": -9.958611,
-    "lon": -67.837972,
     "data": "27/05/2004",
     "nova": false
   },
@@ -6545,6 +6374,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Feijó",
+    "lat": -8.167269,
+    "lon": -70.3563,
+    "data": "27/06/2002",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Feijó",
     "lat": -8.167269,
     "lon": -70.3563,
@@ -7696,15 +7534,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Rio Branco",
-    "lat": -9.937444,
-    "lon": -67.82775,
-    "data": "30/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Rio Branco",
     "lat": -9.998139,
@@ -7732,15 +7561,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Rio Branco",
-    "lat": -9.937444,
-    "lon": -67.82775,
-    "data": "30/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Rio Branco",
     "lat": -9.998139,
@@ -7763,15 +7583,6 @@
     "municipio": "Rio Branco",
     "lat": -9.95895,
     "lon": -67.845769,
-    "data": "30/12/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Rio Branco",
-    "lat": -9.937444,
-    "lon": -67.82775,
     "data": "30/12/2002",
     "nova": false
   },

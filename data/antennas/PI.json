@@ -3090,8 +3090,17 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
-    "lat": -2.960055,
-    "lon": -41.763722,
+    "lat": -2.96005556,
+    "lon": -41.76372222,
+    "data": "03/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.96005556,
+    "lon": -41.76372222,
     "data": "03/11/2026",
     "nova": true
   },
@@ -8182,6 +8191,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Parnaíba",
+    "lat": -2.91725,
+    "lon": -41.755306,
+    "data": "09/11/1999",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Pedro II",
     "lat": -4.427222,
@@ -9579,26 +9597,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Picos",
-    "lat": -7.07825,
-    "lon": -41.441972,
-    "data": "10/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Picos",
     "lat": -7.07583,
     "lon": -41.48083,
-    "data": "10/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Picos",
-    "lat": -7.07825,
-    "lon": -41.441972,
     "data": "10/07/2012",
     "nova": false
   },
@@ -14968,78 +14968,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.100083,
-    "lon": -42.760861,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.065444,
-    "lon": -42.750778,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -5.100083,
-    "lon": -42.760861,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -5.065444,
-    "lon": -42.750778,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.100083,
-    "lon": -42.760861,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.065444,
-    "lon": -42.750778,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Teresina",
-    "lat": -5.100083,
-    "lon": -42.760861,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Teresina",
-    "lat": -5.065444,
-    "lon": -42.750778,
-    "data": "15/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Teresina",
     "lat": -5.142861,
@@ -16254,33 +16182,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.096361,
-    "lon": -42.80775,
-    "data": "16/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -5.096361,
-    "lon": -42.80775,
-    "data": "16/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.096361,
-    "lon": -42.80775,
-    "data": "16/12/2014",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Teresina",
@@ -16310,6 +16211,24 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
+    "municipio": "Picos",
+    "lat": -7.07825,
+    "lon": -41.441972,
+    "data": "17/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Picos",
+    "lat": -7.07825,
+    "lon": -41.441972,
+    "data": "17/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "2G",
     "municipio": "Piripiri",
     "lat": -4.293111,
     "lon": -41.774111,
@@ -16327,6 +16246,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Piripiri",
+    "lat": -4.25925,
+    "lon": -41.765194,
+    "data": "17/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Piripiri",
     "lat": -4.293111,
@@ -16345,10 +16273,28 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Piripiri",
+    "lat": -4.25925,
+    "lon": -41.765194,
+    "data": "17/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Piripiri",
     "lat": -4.293111,
     "lon": -41.774111,
+    "data": "17/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Piripiri",
+    "lat": -4.25925,
+    "lon": -41.765194,
     "data": "17/01/2024",
     "nova": false
   },
@@ -16944,42 +16890,6 @@
     "lat": -5.0325,
     "lon": -42.748888,
     "data": "17/08/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Amarante",
-    "lat": -6.248189,
-    "lon": -42.84725,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Nova Santa Rita",
-    "lat": -8.074167,
-    "lon": -42.048611,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Simões",
-    "lat": -7.601658,
-    "lon": -40.818719,
-    "data": "17/11/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Simões",
-    "lat": -7.601658,
-    "lon": -40.818719,
-    "data": "17/11/2025",
     "nova": false
   },
   {
@@ -17654,33 +17564,6 @@
     "municipio": "Paes Landim",
     "lat": -7.77828,
     "lon": -42.25628,
-    "data": "18/02/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Piripiri",
-    "lat": -4.25925,
-    "lon": -41.765194,
-    "data": "18/02/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Piripiri",
-    "lat": -4.25925,
-    "lon": -41.765194,
-    "data": "18/02/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Piripiri",
-    "lat": -4.25925,
-    "lon": -41.765194,
     "data": "18/02/2013",
     "nova": false
   },
@@ -20090,24 +19973,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Picos",
-    "lat": -7.079361,
-    "lon": -41.470861,
-    "data": "20/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Picos",
-    "lat": -7.079361,
-    "lon": -41.470861,
-    "data": "20/08/1999",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "São João do Piauí",
     "lat": -8.359562,
     "lon": -42.246787,
@@ -21864,15 +21729,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Luís Correia",
-    "lat": -2.90417,
-    "lon": -41.5575,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Luís Correia",
     "lat": -2.896025,
     "lon": -41.624472,
     "data": "22/04/2024",
@@ -21945,15 +21801,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Parnaíba",
-    "lat": -2.905,
-    "lon": -41.759556,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Parnaíba",
     "lat": -2.90475,
     "lon": -41.777972,
     "data": "22/04/2024",
@@ -21999,15 +21846,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.224417,
-    "lon": -42.749944,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
     "lat": -5.19,
     "lon": -42.758389,
     "data": "22/04/2024",
@@ -22035,15 +21873,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.1509,
-    "lon": -42.791372,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
     "lat": -5.143556,
     "lon": -42.780611,
     "data": "22/04/2024",
@@ -22055,15 +21884,6 @@
     "municipio": "Teresina",
     "lat": -5.136028,
     "lon": -42.792917,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.132167,
-    "lon": -42.785611,
     "data": "22/04/2024",
     "nova": false
   },
@@ -22089,35 +21909,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.115833,
-    "lon": -42.753556,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.115694,
-    "lon": -42.803306,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
     "lat": -5.110194,
     "lon": -42.810444,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.109417,
-    "lon": -42.739667,
     "data": "22/04/2024",
     "nova": false
   },
@@ -22134,60 +21927,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.106944,
-    "lon": -42.794444,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.102389,
-    "lon": -42.804111,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.101139,
-    "lon": -42.810556,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.100056,
-    "lon": -42.752611,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.099,
-    "lon": -42.788722,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.09575,
-    "lon": -42.8055,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
     "lat": -5.095306,
     "lon": -42.815917,
     "data": "22/04/2024",
@@ -22197,71 +21936,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.09475,
-    "lon": -42.799833,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.090333,
-    "lon": -42.794639,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.089833,
-    "lon": -42.81675,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.089447,
-    "lon": -42.809922,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.088083,
-    "lon": -42.736639,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
     "lat": -5.082611,
     "lon": -42.788639,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.082447,
-    "lon": -42.809347,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.082444,
-    "lon": -42.782028,
     "data": "22/04/2024",
     "nova": false
   },
@@ -22287,89 +21963,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.075556,
-    "lon": -42.792222,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.074722,
-    "lon": -42.778639,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.072114,
-    "lon": -42.629244,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.069778,
-    "lon": -42.770389,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.068833,
-    "lon": -42.814,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.066361,
-    "lon": -42.789611,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
     "lat": -5.062528,
     "lon": -42.761417,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.062139,
-    "lon": -42.693528,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.059472,
-    "lon": -42.782361,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.058389,
-    "lon": -42.815694,
     "data": "22/04/2024",
     "nova": false
   },
@@ -22395,53 +21990,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Teresina",
-    "lat": -5.053583,
-    "lon": -42.787917,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
     "lat": -5.051667,
     "lon": -42.813333,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.0515,
-    "lon": -42.751805,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.041806,
-    "lon": -42.813889,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.029333,
-    "lon": -42.809333,
-    "data": "22/04/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.021028,
-    "lon": -42.764306,
     "data": "22/04/2024",
     "nova": false
   },
@@ -23842,34 +23392,7 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Parnaíba",
-    "lat": -2.91611,
-    "lon": -41.77028,
-    "data": "23/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Parnaíba",
-    "lat": -2.917889,
-    "lon": -41.747139,
-    "data": "23/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Parnaíba",
-    "lat": -2.91611,
-    "lon": -41.77028,
-    "data": "23/07/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Parnaíba",
     "lat": -2.917889,
     "lon": -41.747139,
@@ -23880,8 +23403,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Parnaíba",
-    "lat": -2.91611,
-    "lon": -41.77028,
+    "lat": -2.917889,
+    "lon": -41.747139,
     "data": "23/07/2013",
     "nova": false
   },
@@ -24748,6 +24271,24 @@
     "lon": -41.912831,
     "data": "23/12/2025",
     "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Teresina",
+    "lat": -5.078217,
+    "lon": -42.794864,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Teresina",
+    "lat": -5.078217,
+    "lon": -42.794864,
+    "data": "23/12/2026",
+    "nova": true
   },
   {
     "operadora": "Vivo",
@@ -26238,15 +25779,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Teresina",
-    "lat": -5.094667,
-    "lon": -42.775444,
-    "data": "26/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
     "lat": -5.026556,
     "lon": -42.742333,
     "data": "26/01/2016",
@@ -26274,15 +25806,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Teresina",
-    "lat": -5.094667,
-    "lon": -42.775444,
-    "data": "26/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
     "lat": -5.026556,
     "lon": -42.742333,
     "data": "26/01/2016",
@@ -26303,15 +25826,6 @@
     "municipio": "Teresina",
     "lat": -5.096583,
     "lon": -42.743444,
-    "data": "26/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Teresina",
-    "lat": -5.094667,
-    "lon": -42.775444,
     "data": "26/01/2016",
     "nova": false
   },
@@ -28586,15 +28100,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Caraúbas do Piauí",
-    "lat": -3.473528,
-    "lon": -41.843778,
-    "data": "28/03/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Caridade do Piauí",
     "lat": -7.73038889,
     "lon": -40.98966667,
@@ -29458,15 +28963,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Teresina",
-    "lat": -5.049728,
-    "lon": -42.815281,
-    "data": "28/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Teresina",
     "lat": -5.090139,
@@ -29485,15 +28981,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Teresina",
-    "lat": -5.049728,
-    "lon": -42.815281,
-    "data": "28/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Teresina",
     "lat": -5.090139,
@@ -29507,15 +28994,6 @@
     "municipio": "Teresina",
     "lat": -5.066411,
     "lon": -42.7898,
-    "data": "28/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Teresina",
-    "lat": -5.049728,
-    "lon": -42.815281,
     "data": "28/12/2010",
     "nova": false
   },

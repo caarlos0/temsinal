@@ -1487,15 +1487,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Iporá",
-    "lat": -16.427611,
-    "lon": -51.12125,
-    "data": "01/09/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Quirinópolis",
     "lat": -18.45806,
     "lon": -50.45333,
@@ -1522,15 +1513,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Quirinópolis",
-    "lat": -18.446194,
-    "lon": -50.436167,
-    "data": "01/09/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Quirinópolis",
     "lat": -18.45806,
@@ -1824,15 +1806,6 @@
     "lat": -16.21918,
     "lon": -47.93284,
     "data": "01/12/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Urutaí",
-    "lat": -17.46677,
-    "lon": -48.20292,
-    "data": "01/12/2022",
     "nova": false
   },
   {
@@ -6355,28 +6328,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.656411,
-    "lon": -49.316404,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
     "lat": -16.737583,
     "lon": -49.200667,
-    "data": "04/04/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.656411,
-    "lon": -49.316404,
     "data": "04/04/2023",
     "nova": false
   },
@@ -8893,6 +8848,15 @@
   },
   {
     "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Pirenópolis",
+    "lat": -15.8555,
+    "lon": -48.943728,
+    "data": "05/02/2025",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Porangatu",
     "lat": -13.312591,
@@ -10578,35 +10542,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Anápolis",
-    "lat": -16.3725,
-    "lon": -48.9457,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Anápolis",
     "lat": -16.368277,
     "lon": -48.964527,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Anápolis",
-    "lat": -16.351147,
-    "lon": -48.902026,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Anápolis",
-    "lat": -16.33083,
-    "lon": -48.97,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10621,64 +10558,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Anápolis",
-    "lat": -16.28469,
-    "lon": -48.93867,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Anápolis",
-    "lat": -16.281944,
-    "lon": -48.974722,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
-    "lat": -16.3725,
-    "lon": -48.9457,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Anápolis",
     "lat": -16.368277,
     "lon": -48.964527,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
-    "lat": -16.351147,
-    "lon": -48.902026,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
-    "lat": -16.34531,
-    "lon": -48.93847,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
-    "lat": -16.33083,
-    "lon": -48.97,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10704,35 +10587,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Anápolis",
-    "lat": -16.315167,
-    "lon": -48.962889,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
     "lat": -16.298583,
     "lon": -48.95675,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
-    "lat": -16.28469,
-    "lon": -48.93867,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Anápolis",
-    "lat": -16.281944,
-    "lon": -48.974722,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10742,15 +10598,6 @@
     "municipio": "Anápolis",
     "lat": -16.368277,
     "lon": -48.964527,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Anápolis",
-    "lat": -16.33083,
-    "lon": -48.97,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10778,24 +10625,6 @@
     "municipio": "Anápolis",
     "lat": -16.298583,
     "lon": -48.95675,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.812722,
-    "lon": -49.346028,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.77156944,
-    "lon": -49.30321944,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10814,24 +10643,6 @@
     "municipio": "Aparecida de Goiânia",
     "lat": -16.813194,
     "lon": -49.224194,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.812722,
-    "lon": -49.346028,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.77156944,
-    "lon": -49.30321944,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10911,35 +10722,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Goiânia",
-    "lat": -16.61389,
-    "lon": -49.355,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Goiânia",
     "lat": -16.57472,
     "lon": -49.27611,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.730222,
-    "lon": -49.225583,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.72861,
-    "lon": -49.31667,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10965,26 +10749,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Goiânia",
-    "lat": -16.701667,
-    "lon": -49.35525,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
     "lat": -16.699194,
     "lon": -49.242361,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.695122,
-    "lon": -49.2261,
     "data": "05/07/2022",
     "nova": false
   },
@@ -11091,24 +10857,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.730222,
-    "lon": -49.225583,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.72861,
-    "lon": -49.31667,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.721222,
     "lon": -49.240167,
     "data": "05/07/2022",
@@ -11208,15 +10956,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.701667,
-    "lon": -49.35525,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.70031,
     "lon": -49.26949,
     "data": "05/07/2022",
@@ -11246,15 +10985,6 @@
     "municipio": "Goiânia",
     "lat": -16.695861,
     "lon": -49.255111,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.695122,
-    "lon": -49.2261,
     "data": "05/07/2022",
     "nova": false
   },
@@ -11478,26 +11208,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.67306,
-    "lon": -49.29528,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.6725,
     "lon": -49.30528,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.67222,
-    "lon": -49.29306,
     "data": "05/07/2022",
     "nova": false
   },
@@ -11613,26 +11325,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.65972,
-    "lon": -49.26806,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.656139,
     "lon": -49.332889,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.655,
-    "lon": -49.25361,
     "data": "05/07/2022",
     "nova": false
   },
@@ -11678,15 +11372,6 @@
     "municipio": "Goiânia",
     "lat": -16.621509,
     "lon": -49.318914,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.61389,
-    "lon": -49.355,
     "data": "05/07/2022",
     "nova": false
   },
@@ -12236,15 +11921,6 @@
     "municipio": "São Luís de Montes Belos",
     "lat": -16.51861,
     "lon": -50.37167,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "São Luís de Montes Belos",
-    "lat": -16.51444,
-    "lon": -50.37611,
     "data": "05/07/2022",
     "nova": false
   },
@@ -15242,24 +14918,6 @@
     "municipio": "Itapaci",
     "lat": -14.954111,
     "lon": -49.549528,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Luziânia",
-    "lat": -16.256972,
-    "lon": -47.937472,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Luziânia",
-    "lat": -16.256972,
-    "lon": -47.937472,
     "data": "06/03/2023",
     "nova": false
   },
@@ -20369,24 +20027,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Formosa",
-    "lat": -15.544222,
-    "lon": -47.313444,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Formosa",
-    "lat": -15.544222,
-    "lon": -47.313444,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
     "municipio": "Luziânia",
     "lat": -16.248667,
     "lon": -47.905361,
@@ -21998,33 +21638,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Formosa",
-    "lat": -15.54378,
-    "lon": -47.33742,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Formosa",
-    "lat": -15.54378,
-    "lon": -47.33742,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Formosa",
-    "lat": -15.54378,
-    "lon": -47.33742,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Goianésia",
     "lat": -15.308306,
     "lon": -49.128056,
@@ -23574,6 +23187,24 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Goiânia",
+    "lat": -16.730222,
+    "lon": -49.225583,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Goiânia",
+    "lat": -16.701667,
+    "lon": -49.35525,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Goiânia",
     "lat": -16.683416,
     "lon": -49.276805,
     "data": "09/08/2023",
@@ -23583,8 +23214,26 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
+    "lat": -16.730222,
+    "lon": -49.225583,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Goiânia",
     "lat": -16.708389,
     "lon": -49.272444,
+    "data": "09/08/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Goiânia",
+    "lat": -16.701667,
+    "lon": -49.35525,
     "data": "09/08/2023",
     "nova": false
   },
@@ -29242,15 +28891,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Ceres",
-    "lat": -15.2969,
-    "lon": -49.5953,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Ceres",
     "lat": -15.3114,
@@ -29440,15 +29080,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Itapaci",
-    "lat": -14.9722,
-    "lon": -49.5717,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Itapuranga",
     "lat": -15.562306,
@@ -29566,24 +29197,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Jataí",
-    "lat": -17.8897,
-    "lon": -51.7253,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Jataí",
-    "lat": -17.8897,
-    "lon": -51.7253,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Jataí",
     "lat": -17.8786,
@@ -29615,33 +29228,6 @@
     "municipio": "Montividiu",
     "lat": -17.4706,
     "lon": -51.1617,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Morrinhos",
-    "lat": -17.7335,
-    "lon": -49.1026,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Morrinhos",
-    "lat": -17.7335,
-    "lon": -49.1026,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Mozarlândia",
-    "lat": -14.7542,
-    "lon": -50.5483,
     "data": "11/08/2022",
     "nova": false
   },
@@ -29837,36 +29423,9 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Trindade",
-    "lat": -16.6456,
-    "lon": -49.3886,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Uruana",
     "lat": -15.5022,
     "lon": -49.687,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Uruaçu",
-    "lat": -14.535889,
-    "lon": -49.155306,
-    "data": "11/08/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Uruaçu",
-    "lat": -14.5194,
-    "lon": -49.1287,
     "data": "11/08/2022",
     "nova": false
   },
@@ -34795,6 +34354,24 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Senador Canedo",
+    "lat": -16.692541,
+    "lon": -49.1834,
+    "data": "13/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Senador Canedo",
+    "lat": -16.692541,
+    "lon": -49.1834,
+    "data": "13/05/2026",
+    "nova": true
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Senador Canedo",
     "lat": -16.692541,
@@ -34818,51 +34395,6 @@
     "lat": -18.360083,
     "lon": -47.779889,
     "data": "13/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Caiapônia",
-    "lat": -16.96,
-    "lon": -51.809444,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Catalão",
-    "lat": -18.177583,
-    "lon": -47.944722,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Catalão",
-    "lat": -18.177583,
-    "lon": -47.944722,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Catalão",
-    "lat": -18.177583,
-    "lon": -47.944722,
-    "data": "13/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Catalão",
-    "lat": -18.177583,
-    "lon": -47.944722,
-    "data": "13/06/2023",
     "nova": false
   },
   {
@@ -34971,15 +34503,6 @@
     "lat": -13.28675,
     "lon": -46.39572,
     "data": "13/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Cristalina",
-    "lat": -16.771556,
-    "lon": -47.610278,
-    "data": "13/07/2022",
     "nova": false
   },
   {
@@ -35096,15 +34619,6 @@
     "municipio": "Trindade",
     "lat": -16.661222,
     "lon": -49.502083,
-    "data": "13/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Trindade",
-    "lat": -16.638333,
-    "lon": -49.489361,
     "data": "13/07/2022",
     "nova": false
   },
@@ -38161,37 +37675,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.820028,
-    "lon": -49.295806,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.820028,
-    "lon": -49.295806,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Aparecida de Goiânia",
     "lat": -16.746556,
     "lon": -49.229667,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.820028,
-    "lon": -49.295806,
     "data": "14/03/2024",
     "nova": false
   },
@@ -38210,15 +37697,6 @@
     "municipio": "Aparecida de Goiânia",
     "lat": -16.746556,
     "lon": -49.229667,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.820028,
-    "lon": -49.295806,
     "data": "14/03/2024",
     "nova": false
   },
@@ -38278,15 +37756,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Jataí",
-    "lat": -17.879167,
-    "lon": -51.724444,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Jataí",
     "lat": -17.893532,
@@ -38296,55 +37765,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Jataí",
-    "lat": -17.879167,
-    "lon": -51.724444,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Jataí",
     "lat": -17.893532,
     "lon": -51.726982,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Jataí",
-    "lat": -17.879167,
-    "lon": -51.724444,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Senador Canedo",
-    "lat": -16.704317,
-    "lon": -49.109047,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Senador Canedo",
-    "lat": -16.704317,
-    "lon": -49.109047,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Senador Canedo",
-    "lat": -16.704317,
-    "lon": -49.109047,
     "data": "14/03/2024",
     "nova": false
   },
@@ -46371,15 +45795,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.63444,
-    "lon": -49.22972,
-    "data": "17/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.623444,
     "lon": -49.282722,
     "data": "17/07/2019",
@@ -46481,33 +45896,6 @@
     "municipio": "Rio Verde",
     "lat": -17.807389,
     "lon": -50.954611,
-    "data": "17/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "São João d'Aliança",
-    "lat": -14.715219,
-    "lon": -47.521981,
-    "data": "17/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "São João d'Aliança",
-    "lat": -14.715219,
-    "lon": -47.521981,
-    "data": "17/08/2021",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "São João d'Aliança",
-    "lat": -14.715219,
-    "lon": -47.521981,
     "data": "17/08/2021",
     "nova": false
   },
@@ -50547,15 +49935,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Goiânia",
-    "lat": -16.713556,
-    "lon": -49.236528,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Goiânia",
     "lat": -16.706555,
     "lon": -49.247333,
     "data": "18/09/2002",
@@ -50612,15 +49991,6 @@
     "municipio": "Goiânia",
     "lat": -16.688333,
     "lon": -49.264917,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Goiânia",
-    "lat": -16.679278,
-    "lon": -49.266639,
     "data": "18/09/2002",
     "nova": false
   },
@@ -50781,15 +50151,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Goiânia",
-    "lat": -16.713556,
-    "lon": -49.236528,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
     "lat": -16.706555,
     "lon": -49.247333,
     "data": "18/09/2002",
@@ -50846,15 +50207,6 @@
     "municipio": "Goiânia",
     "lat": -16.688333,
     "lon": -49.264917,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
-    "lat": -16.679278,
-    "lon": -49.266639,
     "data": "18/09/2002",
     "nova": false
   },
@@ -51015,15 +50367,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
-    "lat": -16.713556,
-    "lon": -49.236528,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
     "lat": -16.706555,
     "lon": -49.247333,
     "data": "18/09/2002",
@@ -51080,15 +50423,6 @@
     "municipio": "Goiânia",
     "lat": -16.688333,
     "lon": -49.264917,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.679278,
-    "lon": -49.266639,
     "data": "18/09/2002",
     "nova": false
   },
@@ -52176,6 +51510,15 @@
     "operadora": "Vivo",
     "tecnologia": "5G",
     "municipio": "Anápolis",
+    "lat": -16.31592,
+    "lon": -48.953171,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Anápolis",
     "lat": -16.2552,
     "lon": -48.9377,
     "data": "18/11/2026",
@@ -52196,6 +51539,15 @@
     "municipio": "Aparecida de Goiânia",
     "lat": -16.756278,
     "lon": -49.208722,
+    "data": "18/11/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Aparecida de Goiânia",
+    "lat": -16.798475,
+    "lon": -49.275224,
     "data": "18/11/2026",
     "nova": true
   },
@@ -56431,15 +55783,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Alto Paraíso de Goiás",
-    "lat": -14.180306,
-    "lon": -47.836694,
-    "data": "20/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Bela Vista de Goiás",
     "lat": -17.096633,
@@ -57138,15 +56481,6 @@
     "lat": -15.74285,
     "lon": -48.338761,
     "data": "20/10/2021",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Goiânia",
-    "lat": -16.572943,
-    "lon": -49.241195,
-    "data": "20/10/2023",
     "nova": false
   },
   {
@@ -59122,28 +58456,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Nova Veneza",
-    "lat": -16.361444,
-    "lon": -49.332111,
-    "data": "21/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Nova Veneza",
     "lat": -16.371367,
     "lon": -49.321158,
-    "data": "21/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Nova Veneza",
-    "lat": -16.361444,
-    "lon": -49.332111,
     "data": "21/06/2022",
     "nova": false
   },
@@ -60059,6 +59375,15 @@
   {
     "operadora": "Vivo",
     "tecnologia": "4G",
+    "municipio": "Anicuns",
+    "lat": -16.452103,
+    "lon": -49.953733,
+    "data": "21/09/2000",
+    "nova": false
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
     "municipio": "Anicuns",
     "lat": -16.452103,
     "lon": -49.953733,
@@ -61822,24 +61147,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Caldas Novas",
-    "lat": -17.74361,
-    "lon": -48.59,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Caldas Novas",
-    "lat": -17.74361,
-    "lon": -48.59,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Caldas Novas",
     "lat": -17.740556,
@@ -61853,15 +61160,6 @@
     "municipio": "Caldas Novas",
     "lat": -17.740189,
     "lon": -48.634858,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Caldas Novas",
-    "lat": -17.723333,
-    "lon": -48.63,
     "data": "22/06/2022",
     "nova": false
   },
@@ -61925,15 +61223,6 @@
     "municipio": "Inhumas",
     "lat": -16.35788889,
     "lon": -49.49486667,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Inhumas",
-    "lat": -16.37806,
-    "lon": -49.47917,
     "data": "22/06/2022",
     "nova": false
   },
@@ -62015,15 +61304,6 @@
     "municipio": "Itaberaí",
     "lat": -16.007098,
     "lon": -49.794784,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Jaraguá",
-    "lat": -15.761,
-    "lon": -49.319611,
     "data": "22/06/2022",
     "nova": false
   },
@@ -62150,24 +61430,6 @@
     "municipio": "Minaçu",
     "lat": -13.532556,
     "lon": -48.225,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Porangatu",
-    "lat": -13.44972,
-    "lon": -49.14944,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Porangatu",
-    "lat": -13.437417,
-    "lon": -49.134556,
     "data": "22/06/2022",
     "nova": false
   },
@@ -65748,15 +65010,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Goiânia",
-    "lat": -16.687278,
-    "lon": -49.277417,
-    "data": "24/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Goiânia",
     "lat": -16.679944,
     "lon": -49.286472,
     "data": "24/02/2003",
@@ -65802,15 +65055,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Goiânia",
-    "lat": -16.687278,
-    "lon": -49.277417,
-    "data": "24/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Goiânia",
     "lat": -16.679944,
     "lon": -49.286472,
     "data": "24/02/2003",
@@ -65849,15 +65093,6 @@
     "municipio": "Goiânia",
     "lat": -16.6925,
     "lon": -49.247944,
-    "data": "24/02/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Goiânia",
-    "lat": -16.687278,
-    "lon": -49.277417,
     "data": "24/02/2003",
     "nova": false
   },
@@ -66916,7 +66151,25 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Alto Paraíso de Goiás",
+    "lat": -14.180306,
+    "lon": -47.836694,
+    "data": "24/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
+    "municipio": "Caiapônia",
+    "lat": -16.96,
+    "lon": -51.809444,
+    "data": "24/05/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
     "municipio": "Caiapônia",
     "lat": -16.96,
     "lon": -51.809444,
@@ -71029,6 +70282,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Trindade",
+    "lat": -16.638333,
+    "lon": -49.489361,
+    "data": "26/02/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Trindade",
     "lat": -16.638333,
@@ -73347,7 +72609,7 @@
     "lat": -15.7497,
     "lon": -48.2765,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73356,7 +72618,7 @@
     "lat": -15.7418,
     "lon": -48.257,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73365,7 +72627,7 @@
     "lat": -15.733361,
     "lon": -48.276527,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73374,7 +72636,7 @@
     "lat": -15.7107,
     "lon": -48.286,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73383,7 +72645,7 @@
     "lat": -15.7497,
     "lon": -48.2765,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73392,7 +72654,7 @@
     "lat": -15.7418,
     "lon": -48.257,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73401,7 +72663,7 @@
     "lat": -15.733361,
     "lon": -48.276527,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73410,7 +72672,7 @@
     "lat": -15.725819,
     "lon": -48.283463,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73419,7 +72681,7 @@
     "lat": -15.723383,
     "lon": -48.285063,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73428,7 +72690,7 @@
     "lat": -15.714708,
     "lon": -48.287977,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -73437,7 +72699,7 @@
     "lat": -15.7107,
     "lon": -48.286,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -78409,6 +77671,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Goiânia",
+    "lat": -16.695122,
+    "lon": -49.2261,
+    "data": "28/09/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Goiânia",
     "lat": -16.728667,
@@ -78422,6 +77693,15 @@
     "municipio": "Goiânia",
     "lat": -16.707919,
     "lon": -49.286878,
+    "data": "28/09/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Goiânia",
+    "lat": -16.695122,
+    "lon": -49.2261,
     "data": "28/09/2023",
     "nova": false
   },
@@ -78458,6 +77738,15 @@
     "municipio": "Goiânia",
     "lat": -16.695122,
     "lon": -49.2261,
+    "data": "28/09/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Goiânia",
+    "lat": -16.572943,
+    "lon": -49.241195,
     "data": "28/09/2023",
     "nova": false
   },
@@ -80220,15 +79509,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Aparecida de Goiânia",
-    "lat": -16.81889,
-    "lon": -49.31278,
-    "data": "29/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Aparecida de Goiânia",
     "lat": -16.76722,
     "lon": -49.34361,
     "data": "29/06/2022",
@@ -80249,24 +79529,6 @@
     "municipio": "Aparecida de Goiânia",
     "lat": -16.823306,
     "lon": -49.285694,
-    "data": "29/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.81889,
-    "lon": -49.31278,
-    "data": "29/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Aparecida de Goiânia",
-    "lat": -16.81,
-    "lon": -49.32667,
     "data": "29/06/2022",
     "nova": false
   },
@@ -82571,15 +81833,6 @@
     "municipio": "Aparecida de Goiânia",
     "lat": -16.7416888,
     "lon": -49.277075,
-    "data": "30/06/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Catalão",
-    "lat": -18.153083,
-    "lon": -47.925833,
     "data": "30/06/2025",
     "nova": false
   },

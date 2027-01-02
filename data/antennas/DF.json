@@ -5634,24 +5634,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.776364,
-    "lon": -47.912256,
-    "data": "04/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.776364,
-    "lon": -47.912256,
-    "data": "04/05/2023",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Brasília",
@@ -5730,15 +5712,6 @@
     "lat": -15.839444,
     "lon": -47.978111,
     "data": "04/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.790779,
-    "lon": -47.892953,
-    "data": "04/07/2023",
     "nova": false
   },
   {
@@ -6054,24 +6027,6 @@
     "lat": -15.8488,
     "lon": -47.8218,
     "data": "04/08/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.747472,
-    "lon": -47.884611,
-    "data": "04/09/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.747472,
-    "lon": -47.884611,
-    "data": "04/09/2014",
     "nova": false
   },
   {
@@ -7446,15 +7401,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.87306,
-    "lon": -48.05694,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.866333,
     "lon": -47.960056,
     "data": "05/07/2022",
@@ -7466,15 +7412,6 @@
     "municipio": "Brasília",
     "lat": -15.838694,
     "lon": -48.092694,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.782389,
-    "lon": -48.131806,
     "data": "05/07/2022",
     "nova": false
   },
@@ -7583,15 +7520,6 @@
     "municipio": "Brasília",
     "lat": -15.879167,
     "lon": -48.109444,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.87306,
-    "lon": -48.05694,
     "data": "05/07/2022",
     "nova": false
   },
@@ -7905,15 +7833,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.782389,
-    "lon": -48.131806,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.77667,
     "lon": -47.87889,
     "data": "05/07/2022",
@@ -8105,15 +8024,6 @@
     "municipio": "Brasília",
     "lat": -15.879167,
     "lon": -48.109444,
-    "data": "05/07/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.87306,
-    "lon": -48.05694,
     "data": "05/07/2022",
     "nova": false
   },
@@ -10630,51 +10540,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.888944,
-    "lon": -48.097083,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.851286,
-    "lon": -47.949803,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.7776,
-    "lon": -47.88354,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.888944,
-    "lon": -48.097083,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.851286,
-    "lon": -47.949803,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
     "lat": -15.848728,
@@ -10697,15 +10562,6 @@
     "municipio": "Brasília",
     "lat": -15.816556,
     "lon": -48.015,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.7776,
-    "lon": -47.88354,
     "data": "06/03/2023",
     "nova": false
   },
@@ -10731,24 +10587,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.888944,
-    "lon": -48.097083,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.851286,
-    "lon": -47.949803,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.848728,
     "lon": -48.046578,
     "data": "06/03/2023",
@@ -10769,15 +10607,6 @@
     "municipio": "Brasília",
     "lat": -15.816556,
     "lon": -48.015,
-    "data": "06/03/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.7776,
-    "lon": -47.88354,
     "data": "06/03/2023",
     "nova": false
   },
@@ -11637,6 +11466,33 @@
     "nova": false
   },
   {
+    "operadora": "TIM",
+    "tecnologia": "2G",
+    "municipio": "Brasília",
+    "lat": -15.836778,
+    "lon": -48.049528,
+    "data": "06/10/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Brasília",
+    "lat": -15.836778,
+    "lon": -48.049528,
+    "data": "06/10/2023",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Brasília",
+    "lat": -15.836778,
+    "lon": -48.049528,
+    "data": "06/10/2023",
+    "nova": false
+  },
+  {
     "operadora": "Vivo",
     "tecnologia": "4G",
     "municipio": "Brasília",
@@ -12045,53 +11901,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.809,
-    "lon": -47.893306,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.804336,
-    "lon": -47.940278,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.77222,
     "lon": -47.877476,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.809,
-    "lon": -47.893306,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.807972,
-    "lon": -47.934667,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.804336,
-    "lon": -47.940278,
     "data": "07/08/2023",
     "nova": false
   },
@@ -12110,33 +11921,6 @@
     "municipio": "Brasília",
     "lat": -15.647972,
     "lon": -47.800222,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.809,
-    "lon": -47.893306,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.804336,
-    "lon": -47.940278,
-    "data": "07/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.781722,
-    "lon": -47.99658,
     "data": "07/08/2023",
     "nova": false
   },
@@ -12486,26 +12270,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.847889,
-    "lon": -48.121167,
-    "data": "08/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.75825,
     "lon": -47.8795,
-    "data": "08/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.847889,
-    "lon": -48.121167,
     "data": "08/03/2024",
     "nova": false
   },
@@ -12524,15 +12290,6 @@
     "municipio": "Brasília",
     "lat": -15.712916,
     "lon": -47.897805,
-    "data": "08/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.847889,
-    "lon": -48.121167,
     "data": "08/03/2024",
     "nova": false
   },
@@ -12948,24 +12705,6 @@
     "lat": -15.801108,
     "lon": -47.970158,
     "data": "08/05/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.772694,
-    "lon": -47.912111,
-    "data": "08/05/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.772694,
-    "lon": -47.912111,
-    "data": "08/05/2024",
     "nova": false
   },
   {
@@ -13530,35 +13269,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.838611,
-    "lon": -48.101833,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.785028,
-    "lon": -48.006056,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.781722,
     "lon": -47.996583,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.661381,
-    "lon": -47.837014,
     "data": "08/07/2015",
     "nova": false
   },
@@ -13602,35 +13314,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.838611,
-    "lon": -48.101833,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.785028,
-    "lon": -48.006056,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.781722,
     "lon": -47.996583,
-    "data": "08/07/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.661381,
-    "lon": -47.837014,
     "data": "08/07/2015",
     "nova": false
   },
@@ -14034,15 +13719,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Brasília",
-    "lat": -15.738805,
-    "lon": -47.753555,
-    "data": "08/10/2026",
-    "nova": true
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
     "lat": -15.737583,
     "lon": -47.901694,
     "data": "08/10/2026",
@@ -14322,15 +13998,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.841136,
-    "lon": -48.130558,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.831111,
     "lon": -47.873917,
     "data": "08/12/2010",
@@ -14342,15 +14009,6 @@
     "municipio": "Brasília",
     "lat": -15.828056,
     "lon": -48.131117,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.823417,
-    "lon": -48.117056,
     "data": "08/12/2010",
     "nova": false
   },
@@ -14439,26 +14097,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.841136,
-    "lon": -48.130558,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.831111,
     "lon": -47.873917,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.823417,
-    "lon": -48.117056,
     "data": "08/12/2010",
     "nova": false
   },
@@ -14556,15 +14196,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.841136,
-    "lon": -48.130558,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.831111,
     "lon": -47.873917,
     "data": "08/12/2010",
@@ -14576,15 +14207,6 @@
     "municipio": "Brasília",
     "lat": -15.828056,
     "lon": -48.131117,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.823417,
-    "lon": -48.117056,
     "data": "08/12/2010",
     "nova": false
   },
@@ -14693,15 +14315,6 @@
     "municipio": "Brasília",
     "lat": -15.828056,
     "lon": -48.131117,
-    "data": "08/12/2010",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.823417,
-    "lon": -48.117056,
     "data": "08/12/2010",
     "nova": false
   },
@@ -15186,15 +14799,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.714861,
-    "lon": -47.884389,
-    "data": "09/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.663111,
     "lon": -48.195222,
     "data": "09/08/2023",
@@ -15213,26 +14817,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.8218,
-    "lon": -47.9775,
-    "data": "09/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.8175,
     "lon": -47.910611,
-    "data": "09/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.714861,
-    "lon": -47.884389,
     "data": "09/08/2023",
     "nova": false
   },
@@ -15269,15 +14855,6 @@
     "municipio": "Brasília",
     "lat": -15.745172,
     "lon": -47.899692,
-    "data": "09/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.714861,
-    "lon": -47.884389,
     "data": "09/08/2023",
     "nova": false
   },
@@ -16332,33 +15909,6 @@
     "lat": -15.79561,
     "lon": -47.89271,
     "data": "10/05/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.793222,
-    "lon": -47.894111,
-    "data": "10/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.793222,
-    "lon": -47.894111,
-    "data": "10/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.793222,
-    "lon": -47.894111,
-    "data": "10/05/2023",
     "nova": false
   },
   {
@@ -21151,24 +20701,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.775119,
-    "lon": -47.917792,
-    "data": "11/01/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.775119,
-    "lon": -47.917792,
-    "data": "11/01/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
     "lat": -15.825472,
@@ -25185,44 +24717,8 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.85124,
-    "lon": -47.84693,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.828194,
-    "lon": -47.911194,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.826834,
-    "lon": -47.92459,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.824667,
     "lon": -48.118028,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.82385,
-    "lon": -47.91201,
     "data": "13/07/2023",
     "nova": false
   },
@@ -25250,15 +24746,6 @@
     "municipio": "Brasília",
     "lat": -15.77086,
     "lon": -47.884027,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.750806,
-    "lon": -47.895611,
     "data": "13/07/2023",
     "nova": false
   },
@@ -25284,44 +24771,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.85124,
-    "lon": -47.84693,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.828194,
-    "lon": -47.911194,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.826834,
-    "lon": -47.92459,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.824667,
     "lon": -48.118028,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.82385,
-    "lon": -47.91201,
     "data": "13/07/2023",
     "nova": false
   },
@@ -25347,26 +24798,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.7948,
-    "lon": -48.0414,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.77086,
     "lon": -47.884027,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.750806,
-    "lon": -47.895611,
     "data": "13/07/2023",
     "nova": false
   },
@@ -25392,44 +24825,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.85124,
-    "lon": -47.84693,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.828194,
-    "lon": -47.911194,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.826834,
-    "lon": -47.92459,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.824667,
     "lon": -48.118028,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.82385,
-    "lon": -47.91201,
     "data": "13/07/2023",
     "nova": false
   },
@@ -25455,26 +24852,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.7948,
-    "lon": -48.0414,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.77086,
     "lon": -47.884027,
-    "data": "13/07/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.750806,
-    "lon": -47.895611,
     "data": "13/07/2023",
     "nova": false
   },
@@ -26895,15 +26274,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.780278,
-    "lon": -47.885833,
-    "data": "14/01/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.765167,
     "lon": -47.783722,
     "data": "14/01/2019",
@@ -27991,15 +27361,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.805944,
-    "lon": -48.135219,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
     "lat": -15.900944,
@@ -28031,15 +27392,6 @@
     "municipio": "Brasília",
     "lat": -15.808911,
     "lon": -48.041117,
-    "data": "14/03/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.805944,
-    "lon": -48.135219,
     "data": "14/03/2024",
     "nova": false
   },
@@ -28711,15 +28063,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.675667,
-    "lon": -48.192639,
-    "data": "14/06/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
     "lat": -15.907,
@@ -28998,15 +28341,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.8695,
-    "lon": -47.920778,
-    "data": "14/11/2022",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Brasília",
@@ -29100,26 +28434,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.899972,
-    "lon": -48.048333,
-    "data": "15/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.876556,
     "lon": -48.103639,
-    "data": "15/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.876278,
-    "lon": -48.007806,
     "data": "15/01/2016",
     "nova": false
   },
@@ -29172,26 +28488,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.899972,
-    "lon": -48.048333,
-    "data": "15/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.876556,
     "lon": -48.103639,
-    "data": "15/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.876278,
-    "lon": -48.007806,
     "data": "15/01/2016",
     "nova": false
   },
@@ -29244,26 +28542,8 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Brasília",
-    "lat": -15.899972,
-    "lon": -48.048333,
-    "data": "15/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
     "lat": -15.876556,
     "lon": -48.103639,
-    "data": "15/01/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.876278,
-    "lon": -48.007806,
     "data": "15/01/2016",
     "nova": false
   },
@@ -30225,26 +29505,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.856139,
-    "lon": -47.953028,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.805028,
     "lon": -48.018222,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.75556,
-    "lon": -47.8125,
     "data": "15/05/2015",
     "nova": false
   },
@@ -30270,15 +29532,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.856139,
-    "lon": -47.953028,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.805028,
     "lon": -48.018222,
     "data": "15/05/2015",
@@ -30290,15 +29543,6 @@
     "municipio": "Brasília",
     "lat": -15.792556,
     "lon": -48.12775,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.75556,
-    "lon": -47.8125,
     "data": "15/05/2015",
     "nova": false
   },
@@ -30450,15 +29694,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.908056,
-    "lon": -47.761111,
-    "data": "15/06/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.847888,
     "lon": -48.121166,
     "data": "15/06/2007",
@@ -30486,15 +29721,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.908056,
-    "lon": -47.761111,
-    "data": "15/06/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.847888,
     "lon": -48.121166,
     "data": "15/06/2007",
@@ -30515,15 +29741,6 @@
     "municipio": "Brasília",
     "lat": -15.792222,
     "lon": -47.848244,
-    "data": "15/06/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.908056,
-    "lon": -47.761111,
     "data": "15/06/2007",
     "nova": false
   },
@@ -30579,15 +29796,6 @@
     "lat": -15.792222,
     "lon": -47.848244,
     "data": "15/06/2007",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.832528,
-    "lon": -48.013,
-    "data": "15/07/2004",
     "nova": false
   },
   {
@@ -30621,15 +29829,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.832528,
-    "lon": -48.013,
-    "data": "15/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.82875,
     "lon": -48.059056,
     "data": "15/07/2004",
@@ -30641,15 +29840,6 @@
     "municipio": "Brasília",
     "lat": -15.581638,
     "lon": -47.48175,
-    "data": "15/07/2004",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.832528,
-    "lon": -48.013,
     "data": "15/07/2004",
     "nova": false
   },
@@ -31632,15 +30822,6 @@
     "lat": -15.679778,
     "lon": -48.192556,
     "data": "16/01/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.772607,
-    "lon": -48.045444,
-    "data": "16/01/2024",
     "nova": false
   },
   {
@@ -32826,15 +32007,6 @@
     "operadora": "TIM",
     "tecnologia": "5G",
     "municipio": "Brasília",
-    "lat": -15.917028,
-    "lon": -47.770389,
-    "data": "16/11/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
     "lat": -15.831472,
     "lon": -47.917194,
     "data": "16/11/2022",
@@ -33211,15 +32383,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.809083,
-    "lon": -48.109667,
-    "data": "17/01/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
     "lat": -15.984144,
@@ -33366,15 +32529,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.803972,
-    "lon": -48.066972,
-    "data": "17/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.799583,
     "lon": -47.86425,
     "data": "17/05/2005",
@@ -33429,15 +32583,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.803972,
-    "lon": -48.066972,
-    "data": "17/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.799583,
     "lon": -47.86425,
     "data": "17/05/2005",
@@ -33485,15 +32630,6 @@
     "municipio": "Brasília",
     "lat": -15.807833,
     "lon": -47.867222,
-    "data": "17/05/2005",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.803972,
-    "lon": -48.066972,
     "data": "17/05/2005",
     "nova": false
   },
@@ -34567,33 +33703,6 @@
     "lon": -47.833025,
     "data": "18/03/2026",
     "nova": true
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.770889,
-    "lon": -47.884389,
-    "data": "18/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.770889,
-    "lon": -47.884389,
-    "data": "18/04/2006",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.770889,
-    "lon": -47.884389,
-    "data": "18/04/2006",
-    "nova": false
   },
   {
     "operadora": "Claro",
@@ -35715,15 +34824,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.836778,
-    "lon": -48.049528,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.836694,
     "lon": -47.867333,
     "data": "18/09/2002",
@@ -36084,15 +35184,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.836778,
-    "lon": -48.049528,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.836694,
     "lon": -47.867333,
     "data": "18/09/2002",
@@ -36419,15 +35510,6 @@
     "municipio": "Brasília",
     "lat": -15.841028,
     "lon": -48.020639,
-    "data": "18/09/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.836778,
-    "lon": -48.049528,
     "data": "18/09/2002",
     "nova": false
   },
@@ -37668,15 +36750,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -16.038194,
-    "lon": -48.030806,
-    "data": "18/10/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.870639,
     "lon": -47.7685,
     "data": "18/10/2016",
@@ -37688,15 +36761,6 @@
     "municipio": "Brasília",
     "lat": -15.818444,
     "lon": -47.955778,
-    "data": "18/10/2016",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -16.038194,
-    "lon": -48.030806,
     "data": "18/10/2016",
     "nova": false
   },
@@ -37968,15 +37032,6 @@
     "lat": -15.78664,
     "lon": -47.79169,
     "data": "18/10/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.98139,
-    "lon": -48.20778,
-    "data": "18/10/2022",
     "nova": false
   },
   {
@@ -38676,6 +37731,15 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
+    "lat": -15.780278,
+    "lon": -47.885833,
+    "data": "19/01/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Brasília",
     "lat": -15.763722,
     "lon": -47.8905,
     "data": "19/01/2024",
@@ -38766,26 +37830,8 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.7923,
-    "lon": -47.936,
-    "data": "19/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.647611,
     "lon": -47.778666,
-    "data": "19/05/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.7923,
-    "lon": -47.936,
     "data": "19/05/2023",
     "nova": false
   },
@@ -39061,10 +38107,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
+    "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.655444,
-    "lon": -47.799556,
+    "lat": -15.809083,
+    "lon": -48.109667,
     "data": "19/06/2015",
     "nova": false
   },
@@ -39083,15 +38129,6 @@
     "municipio": "Brasília",
     "lat": -15.765694,
     "lon": -47.923,
-    "data": "19/06/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.655444,
-    "lon": -47.799556,
     "data": "19/06/2015",
     "nova": false
   },
@@ -39128,15 +38165,6 @@
     "municipio": "Brasília",
     "lat": -15.765694,
     "lon": -47.923,
-    "data": "19/06/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.655444,
-    "lon": -47.799556,
     "data": "19/06/2015",
     "nova": false
   },
@@ -40317,42 +39345,6 @@
     "lat": -15.74721,
     "lon": -47.91239,
     "data": "19/12/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
-    "lat": -15.802178,
-    "lon": -47.925467,
-    "data": "19/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.802178,
-    "lon": -47.925467,
-    "data": "19/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.802178,
-    "lon": -47.925467,
-    "data": "19/12/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.802178,
-    "lon": -47.925467,
-    "data": "19/12/2024",
     "nova": false
   },
   {
@@ -42348,15 +41340,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.773611,
-    "lon": -47.877278,
-    "data": "21/07/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.757167,
     "lon": -47.882917,
     "data": "21/07/2003",
@@ -42377,15 +41360,6 @@
     "municipio": "Brasília",
     "lat": -15.804667,
     "lon": -47.89175,
-    "data": "21/07/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.773611,
-    "lon": -47.877278,
     "data": "21/07/2003",
     "nova": false
   },
@@ -42429,15 +41403,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.773611,
-    "lon": -47.877278,
-    "data": "21/07/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.757167,
     "lon": -47.882917,
     "data": "21/07/2003",
@@ -42467,15 +41432,6 @@
     "municipio": "Brasília",
     "lat": -15.804667,
     "lon": -47.89175,
-    "data": "21/07/2003",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.773611,
-    "lon": -47.877278,
     "data": "21/07/2003",
     "nova": false
   },
@@ -43869,15 +42825,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.846667,
-    "lon": -48.045667,
-    "data": "22/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.83925,
     "lon": -48.015333,
     "data": "22/05/2015",
@@ -43907,15 +42854,6 @@
     "municipio": "Brasília",
     "lat": -15.857028,
     "lon": -48.074472,
-    "data": "22/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.846667,
-    "lon": -48.045667,
     "data": "22/05/2015",
     "nova": false
   },
@@ -44222,15 +43160,6 @@
     "municipio": "Brasília",
     "lat": -15.997556,
     "lon": -48.054361,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.92619,
-    "lon": -48.10692,
     "data": "22/06/2022",
     "nova": false
   },
@@ -44643,15 +43572,6 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Brasília",
-    "lat": -15.780806,
-    "lon": -47.889889,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
     "lat": -15.775,
     "lon": -47.89444,
     "data": "22/06/2022",
@@ -44735,15 +43655,6 @@
     "municipio": "Brasília",
     "lat": -15.650483,
     "lon": -47.752686,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.63278,
-    "lon": -47.83296,
     "data": "22/06/2022",
     "nova": false
   },
@@ -45194,15 +44105,6 @@
     "municipio": "Brasília",
     "lat": -15.78944,
     "lon": -47.8875,
-    "data": "22/06/2022",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.780806,
-    "lon": -47.889889,
     "data": "22/06/2022",
     "nova": false
   },
@@ -51480,15 +50382,6 @@
     "nova": true
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
-    "lat": -15.842061,
-    "lon": -48.117789,
-    "data": "26/07/2019",
-    "nova": false
-  },
-  {
     "operadora": "Vivo",
     "tecnologia": "3G",
     "municipio": "Brasília",
@@ -51638,15 +50531,6 @@
     "municipio": "Brasília",
     "lat": -15.642611,
     "lon": -47.655,
-    "data": "26/07/2019",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.842061,
-    "lon": -48.117789,
     "data": "26/07/2019",
     "nova": false
   },
@@ -52671,15 +51555,6 @@
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Brasília",
-    "lat": -15.762056,
-    "lon": -47.889667,
-    "data": "26/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Brasília",
     "lat": -15.748667,
     "lon": -47.845222,
     "data": "26/11/2002",
@@ -52716,15 +51591,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Brasília",
-    "lat": -15.762056,
-    "lon": -47.889667,
-    "data": "26/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Brasília",
     "lat": -15.731694,
     "lon": -47.864972,
     "data": "26/11/2002",
@@ -52754,15 +51620,6 @@
     "municipio": "Brasília",
     "lat": -15.809444,
     "lon": -48.029722,
-    "data": "26/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Brasília",
-    "lat": -15.762056,
-    "lon": -47.889667,
     "data": "26/11/2002",
     "nova": false
   },
@@ -52808,15 +51665,6 @@
     "municipio": "Brasília",
     "lat": -15.809444,
     "lon": -48.029722,
-    "data": "26/11/2002",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Brasília",
-    "lat": -15.762056,
-    "lon": -47.889667,
     "data": "26/11/2002",
     "nova": false
   },
@@ -53096,6 +51944,15 @@
     "municipio": "Brasília",
     "lat": -15.733361,
     "lon": -47.897056,
+    "data": "26/12/2012",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Brasília",
+    "lat": -15.8695,
+    "lon": -47.920778,
     "data": "26/12/2012",
     "nova": false
   },

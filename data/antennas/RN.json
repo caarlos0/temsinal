@@ -1215,51 +1215,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Guamaré",
-    "lat": -5.134694,
-    "lon": -36.375139,
-    "data": "03/02/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Guamaré",
-    "lat": -5.134694,
-    "lon": -36.375139,
-    "data": "03/02/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Guamaré",
-    "lat": -5.107628,
-    "lon": -36.320853,
-    "data": "03/02/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Guamaré",
-    "lat": -5.134694,
-    "lon": -36.375139,
-    "data": "03/02/2017",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Guamaré",
-    "lat": -5.107628,
-    "lon": -36.320853,
-    "data": "03/02/2017",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "2G",
     "municipio": "Extremoz",
@@ -4636,6 +4591,15 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Tibau do Sul",
+    "lat": -6.232667,
+    "lon": -35.049472,
+    "data": "06/03/2019",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Carnaubais",
     "lat": -5.386611,
@@ -4758,24 +4722,6 @@
     "lat": -5.87722,
     "lon": -35.31694,
     "data": "06/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.792556,
-    "lon": -35.1985,
-    "data": "06/05/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Natal",
-    "lat": -5.792556,
-    "lon": -35.1985,
-    "data": "06/05/2024",
     "nova": false
   },
   {
@@ -5909,6 +5855,15 @@
     "municipio": "Natal",
     "lat": -5.75472,
     "lon": -35.24667,
+    "data": "08/07/2015",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Natal",
+    "lat": -5.725806,
+    "lon": -35.275278,
     "data": "08/07/2015",
     "nova": false
   },
@@ -7444,6 +7399,24 @@
   },
   {
     "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Guamaré",
+    "lat": -5.107628,
+    "lon": -36.320853,
+    "data": "09/12/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Guamaré",
+    "lat": -5.107628,
+    "lon": -36.320853,
+    "data": "09/12/2004",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Maxaranguape",
     "lat": -5.52167,
@@ -8929,37 +8902,10 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.806722,
-    "lon": -35.216778,
-    "data": "10/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.806722,
-    "lon": -35.216778,
-    "data": "10/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Natal",
     "lat": -5.754972,
     "lon": -35.246694,
-    "data": "10/02/2025",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Natal",
-    "lat": -5.806722,
-    "lon": -35.216778,
     "data": "10/02/2025",
     "nova": false
   },
@@ -10626,24 +10572,6 @@
     "lat": -5.76722,
     "lon": -35.36417,
     "data": "12/06/2014",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.88806,
-    "lon": -35.17028,
-    "data": "12/06/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.88806,
-    "lon": -35.17028,
-    "data": "12/06/2015",
     "nova": false
   },
   {
@@ -12537,33 +12465,6 @@
     "nova": false
   },
   {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Parnamirim",
-    "lat": -5.930753,
-    "lon": -35.262583,
-    "data": "14/05/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Parnamirim",
-    "lat": -5.930753,
-    "lon": -35.262583,
-    "data": "14/05/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Parnamirim",
-    "lat": -5.930753,
-    "lon": -35.262583,
-    "data": "14/05/2013",
-    "nova": false
-  },
-  {
     "operadora": "Claro",
     "tecnologia": "4G",
     "municipio": "Natal",
@@ -12821,24 +12722,6 @@
     "municipio": "Mossoró",
     "lat": -5.17611,
     "lon": -37.33382,
-    "data": "14/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.802818,
-    "lon": -35.231056,
-    "data": "14/08/2023",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.802818,
-    "lon": -35.231056,
     "data": "14/08/2023",
     "nova": false
   },
@@ -13755,15 +13638,6 @@
     "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Natal",
-    "lat": -5.74108,
-    "lon": -35.25744,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Natal",
     "lat": -5.735278,
     "lon": -35.236167,
     "data": "15/05/2015",
@@ -13773,26 +13647,8 @@
     "operadora": "TIM",
     "tecnologia": "4G",
     "municipio": "Natal",
-    "lat": -5.74108,
-    "lon": -35.25744,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Natal",
     "lat": -5.735278,
     "lon": -35.236167,
-    "data": "15/05/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Natal",
-    "lat": -5.74108,
-    "lon": -35.25744,
     "data": "15/05/2015",
     "nova": false
   },
@@ -14918,42 +14774,6 @@
     "municipio": "Jucurutu",
     "lat": -6.044472,
     "lon": -37.022528,
-    "data": "16/08/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Natal",
-    "lat": -5.862556,
-    "lon": -35.180833,
-    "data": "16/08/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Natal",
-    "lat": -5.862556,
-    "lon": -35.180833,
-    "data": "16/08/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Natal",
-    "lat": -5.862556,
-    "lon": -35.180833,
-    "data": "16/08/2011",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Natal",
-    "lat": -5.862556,
-    "lon": -35.180833,
     "data": "16/08/2011",
     "nova": false
   },
@@ -18380,24 +18200,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.207389,
-    "lon": -37.30475,
-    "data": "19/06/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.207389,
-    "lon": -37.30475,
-    "data": "19/06/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
     "municipio": "Natal",
     "lat": -5.824639,
     "lon": -35.264111,
@@ -18564,33 +18366,6 @@
     "lat": -6.47417,
     "lon": -37.09611,
     "data": "19/07/2012",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.21556,
-    "lon": -37.34528,
-    "data": "19/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.21556,
-    "lon": -37.34528,
-    "data": "19/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.21556,
-    "lon": -37.34528,
-    "data": "19/08/2013",
     "nova": false
   },
   {
@@ -22394,33 +22169,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "2G",
-    "municipio": "Mossoró",
-    "lat": -5.184889,
-    "lon": -37.328583,
-    "data": "20/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.184889,
-    "lon": -37.328583,
-    "data": "20/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.184889,
-    "lon": -37.328583,
-    "data": "20/08/2013",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "2G",
     "municipio": "Patu",
     "lat": -6.103333,
     "lon": -37.636944,
@@ -24265,24 +24013,6 @@
   },
   {
     "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.215722,
-    "lon": -37.319639,
-    "data": "21/09/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Mossoró",
-    "lat": -5.215722,
-    "lon": -37.319639,
-    "data": "21/09/2018",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
     "tecnologia": "3G",
     "municipio": "Jundiá",
     "lat": -6.27624,
@@ -24896,6 +24626,15 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
+    "municipio": "São Miguel do Gostoso",
+    "lat": -5.12444,
+    "lon": -35.63444,
+    "data": "22/06/2011",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
     "municipio": "São Miguel do Gostoso",
     "lat": -5.12444,
     "lon": -35.63444,
@@ -26379,6 +26118,33 @@
     "nova": false
   },
   {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Mossoró",
+    "lat": -5.171947,
+    "lon": -37.376406,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "4G",
+    "municipio": "Natal",
+    "lat": -5.841939,
+    "lon": -35.211183,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
+    "operadora": "Vivo",
+    "tecnologia": "5G",
+    "municipio": "Natal",
+    "lat": -5.841939,
+    "lon": -35.211183,
+    "data": "23/12/2026",
+    "nova": true
+  },
+  {
     "operadora": "TIM",
     "tecnologia": "2G",
     "municipio": "Patu",
@@ -27056,24 +26822,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "3G",
-    "municipio": "Mossoró",
-    "lat": -5.17194,
-    "lon": -37.34222,
-    "data": "25/06/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
-    "municipio": "Mossoró",
-    "lat": -5.17194,
-    "lon": -37.34222,
-    "data": "25/06/2015",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "3G",
     "municipio": "Natal",
     "lat": -5.8014,
     "lon": -35.22956,
@@ -27128,15 +26876,6 @@
   {
     "operadora": "TIM",
     "tecnologia": "4G",
-    "municipio": "Macau",
-    "lat": -5.111967,
-    "lon": -36.639736,
-    "data": "25/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "4G",
     "municipio": "Natal",
     "lat": -5.818611,
     "lon": -35.240028,
@@ -27149,15 +26888,6 @@
     "municipio": "Natal",
     "lat": -5.818611,
     "lon": -35.240028,
-    "data": "25/10/2024",
-    "nova": false
-  },
-  {
-    "operadora": "TIM",
-    "tecnologia": "5G",
-    "municipio": "Natal",
-    "lat": -5.725806,
-    "lon": -35.275278,
     "data": "25/10/2024",
     "nova": false
   },
@@ -28005,7 +27735,7 @@
     "lat": -5.1993,
     "lon": -37.37524,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "TIM",
@@ -28014,7 +27744,7 @@
     "lat": -5.1993,
     "lon": -37.37524,
     "data": "26/12/2025",
-    "nova": true
+    "nova": false
   },
   {
     "operadora": "Claro",
@@ -31389,6 +31119,42 @@
     "lat": -6.1087222,
     "lon": -35.9107194,
     "data": "29/11/2021",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "3G",
+    "municipio": "Mossoró",
+    "lat": -5.207389,
+    "lon": -37.30475,
+    "data": "29/11/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Mossoró",
+    "lat": -5.215722,
+    "lon": -37.319639,
+    "data": "29/11/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "4G",
+    "municipio": "Mossoró",
+    "lat": -5.207389,
+    "lon": -37.30475,
+    "data": "29/11/2024",
+    "nova": false
+  },
+  {
+    "operadora": "TIM",
+    "tecnologia": "5G",
+    "municipio": "Mossoró",
+    "lat": -5.215722,
+    "lon": -37.319639,
+    "data": "29/11/2024",
     "nova": false
   },
   {
